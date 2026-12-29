@@ -1,0 +1,30 @@
+; HigraOSg (HigraOS의 Godot판). 엔트리 무대 480×270을 2배로 쓴다.
+config_version=5
+
+[application]
+
+config/name="HigraOSg"
+config/version="0.5.0g"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+
+UI="*res://scripts/ui.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/ui_font.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
