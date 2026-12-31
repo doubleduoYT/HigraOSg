@@ -1,0 +1,4702 @@
+{
+"셸": {
+"en": "Shell",
+"ja": "シェル",
+"zh": "终端"
+},
+"음악": {
+"en": "Music",
+"ja": "ミュージック",
+"zh": "音乐"
+},
+"전화": {
+"en": "Phone",
+"ja": "電話",
+"zh": "电话"
+},
+"문자": {
+"en": "Messages",
+"ja": "メッセージ",
+"zh": "短信"
+},
+"설정": {
+"en": "Settings",
+"ja": "設定",
+"zh": "设置"
+},
+"전원": {
+"en": "Power",
+"ja": "電源",
+"zh": "电源"
+},
+"계산기": {
+"en": "Calculator",
+"ja": "電卓",
+"zh": "计算器"
+},
+"시계": {
+"en": "Clock",
+"ja": "時計",
+"zh": "时钟"
+},
+"메모": {
+"en": "Notes",
+"ja": "メモ",
+"zh": "备忘录"
+},
+"파일": {
+"en": "Files",
+"ja": "ファイル",
+"zh": "文件"
+},
+"날씨": {
+"en": "Weather",
+"ja": "天気",
+"zh": "天气"
+},
+"그림판": {
+"en": "Paint",
+"ja": "ペイント",
+"zh": "画板"
+},
+"별 받기": {
+"en": "Star Catch",
+"ja": "星キャッチ",
+"zh": "接星星"
+},
+"오전": {
+"en": "AM",
+"ja": "午前",
+"zh": "上午"
+},
+"오후": {
+"en": "PM",
+"ja": "午後",
+"zh": "下午"
+},
+"시작": {
+"en": "Start",
+"ja": "スタート",
+"zh": "开始"
+},
+"정지": {
+"en": "Stop",
+"ja": "ストップ",
+"zh": "停止"
+},
+"초기화": {
+"en": "Reset",
+"ja": "リセット",
+"zh": "重置"
+},
+"취소": {
+"en": "Cancel",
+"ja": "キャンセル",
+"zh": "取消"
+},
+"스톱워치": {
+"en": "Stopwatch",
+"ja": "ストップウォッチ",
+"zh": "秒表"
+},
+"타이머": {
+"en": "Timer",
+"ja": "タイマー",
+"zh": "计时器"
+},
+"+1분": {
+"en": "+1 min",
+"ja": "+1分",
+"zh": "+1分钟"
+},
+"+10초": {
+"en": "+10 s",
+"ja": "+10秒",
+"zh": "+10秒"
+},
+"시간이 다 됐어요": {
+"en": "Time's up",
+"ja": "時間になりました",
+"zh": "时间到了"
+},
+"오류": {
+"en": "Error",
+"ja": "エラー",
+"zh": "错误"
+},
+"(비어 있음)": {
+"en": "(empty)",
+"ja": "(空)",
+"zh": "(空)"
+},
+"◀ 위로": {
+"en": "◀ Up",
+"ja": "◀ 上へ",
+"zh": "◀ 上一级"
+},
+"고치는 중…": {
+"en": "Editing…",
+"ja": "編集中…",
+"zh": "编辑中…"
+},
+"모두 지우기": {
+"en": "Clear all",
+"ja": "すべて消去",
+"zh": "全部清除"
+},
+"저장 못 함 (폴더)": {
+"en": "Can't save (folder)",
+"ja": "保存できません (フォルダ)",
+"zh": "无法保存 (文件夹)"
+},
+"저장됨": {
+"en": "Saved",
+"ja": "保存しました",
+"zh": "已保存"
+},
+"대화가 없어요": {
+"en": "No messages yet",
+"ja": "メッセージはありません",
+"zh": "还没有消息"
+},
+"문자 입력 (100자까지)": {
+"en": "Type a message (up to 100)",
+"ja": "メッセージを入力 (100文字まで)",
+"zh": "输入消息 (最多100字)"
+},
+"보내기": {
+"en": "Send",
+"ja": "送信",
+"zh": "发送"
+},
+"가상 안내": {
+"en": "Virtual Guide",
+"ja": "バーチャル案内",
+"zh": "虚拟向导"
+},
+"가상 테스트": {
+"en": "Virtual Test",
+"ja": "バーチャルテスト",
+"zh": "虚拟测试"
+},
+"HigraOSg에 오신 것을 환영해요! 문자를 보내 보세요.": {
+"en": "Welcome to HigraOSg! Try sending a message.",
+"ja": "HigraOSgへようこそ！メッセージを送ってみてください。",
+"zh": "欢迎使用 HigraOSg！试着发条消息吧。"
+},
+"가상 안내입니다. 셸에서 help를 입력하면 명령을 볼 수 있어요.": {
+"en": "This is the virtual guide. Type help in the shell to see the commands.",
+"ja": "バーチャル案内です。シェルで help と入力するとコマンドが見られます。",
+"zh": "这里是虚拟向导。在终端输入 help 可以查看命令。"
+},
+"HGSoft입니다. HigraOSg를 써 주셔서 고마워요!": {
+"en": "This is HGSoft. Thanks for using HigraOSg!",
+"ja": "HGSoftです。HigraOSgを使ってくれてありがとう！",
+"zh": "这里是 HGSoft。感谢使用 HigraOSg！"
+},
+"받았어요: ": {
+"en": "Got it: ",
+"ja": "受け取りました: ",
+"zh": "收到: "
+},
+"%d초": {
+"en": "%d s",
+"ja": "%d秒",
+"zh": "%d秒"
+},
+"기록이 없어요": {
+"en": "No calls yet",
+"ja": "履歴はありません",
+"zh": "没有通话记录"
+},
+"번호를 누르거나 연락처를 고르세요": {
+"en": "Dial a number or pick a contact",
+"ja": "番号を押すか連絡先を選んでください",
+"zh": "拨号或选择联系人"
+},
+"연결 안 됨": {
+"en": "No answer",
+"ja": "応答なし",
+"zh": "无人接听"
+},
+"연결 중…": {
+"en": "Calling…",
+"ja": "発信中…",
+"zh": "呼叫中…"
+},
+"연락처": {
+"en": "Contacts",
+"ja": "連絡先",
+"zh": "联系人"
+},
+"종료": {
+"en": "End",
+"ja": "終了",
+"zh": "挂断"
+},
+"지우기": {
+"en": "Delete",
+"ja": "削除",
+"zh": "删除"
+},
+"최근 기록": {
+"en": "Recent calls",
+"ja": "最近の履歴",
+"zh": "最近通话"
+},
+"통화": {
+"en": "Call",
+"ja": "発信",
+"zh": "拨打"
+},
+"통화 중 %02d:%02d": {
+"en": "In call %02d:%02d",
+"ja": "通話中 %02d:%02d",
+"zh": "通话中 %02d:%02d"
+},
+"다시 시작": {
+"en": "Restart",
+"ja": "再起動",
+"zh": "重新启动"
+},
+"로그아웃": {
+"en": "Log out",
+"ja": "ログアウト",
+"zh": "注销"
+},
+"잠금": {
+"en": "Lock",
+"ja": "ロック",
+"zh": "锁定"
+},
+"전원 끄기": {
+"en": "Power off",
+"ja": "電源を切る",
+"zh": "关机"
+},
+"화면": {
+"en": "Display",
+"ja": "画面",
+"zh": "显示"
+},
+"홈 위젯": {
+"en": "Home widgets",
+"ja": "ホームウィジェット",
+"zh": "主屏幕小部件"
+},
+"24시간 시계": {
+"en": "24-hour clock",
+"ja": "24時間表示",
+"zh": "24小时制"
+},
+"애니메이션": {
+"en": "Animations",
+"ja": "アニメーション",
+"zh": "动画"
+},
+"바탕화면": {
+"en": "Wallpaper",
+"ja": "壁紙",
+"zh": "壁纸"
+},
+"소리": {
+"en": "Sound",
+"ja": "サウンド",
+"zh": "声音"
+},
+"효과음": {
+"en": "Sound effects",
+"ja": "効果音",
+"zh": "音效"
+},
+"정보": {
+"en": "About",
+"ja": "情報",
+"zh": "关于"
+},
+"언어": {
+"en": "Language",
+"ja": "言語",
+"zh": "语言"
+},
+"● 켜짐": {
+"en": "● On",
+"ja": "● オン",
+"zh": "● 开"
+},
+"○ 꺼짐": {
+"en": "○ Off",
+"ja": "○ オフ",
+"zh": "○ 关"
+},
+"홈 화면 오른쪽 위의 시계·날씨 위젯을 보이거나 숨겨요": {
+"en": "Show or hide the clock and weather widgets on the home screen",
+"ja": "ホーム画面右上の時計・天気ウィジェットを表示/非表示",
+"zh": "显示或隐藏主屏幕右上方的时钟和天气小部件"
+},
+"트레이·위젯·시계 앱의 시각을 13:05처럼 보여요": {
+"en": "Show times like 13:05 in the tray, widgets and Clock",
+"ja": "トレイ・ウィジェット・時計の時刻を13:05のように表示",
+"zh": "托盘、小部件和时钟以 13:05 的方式显示时间"
+},
+"창을 열고 닫고 줄일 때 움직이는 효과를 켜거나 꺼요": {
+"en": "Turn window open, close and minimize animations on or off",
+"ja": "ウィンドウを開く・閉じる・最小化するときの動きをオン/オフ",
+"zh": "开关窗口打开、关闭和最小化时的动画"
+},
+"창 열기·닫기, 알림, 잠금 소리를 켜거나 꺼요": {
+"en": "Turn window, notification and lock sounds on or off",
+"ja": "ウィンドウ・通知・ロックの音をオン/オフ",
+"zh": "开关窗口、通知和锁定的声音"
+},
+"화면에 보이는 글의 언어": {
+"en": "Language of the text on screen",
+"ja": "画面に表示する文字の言語",
+"zh": "屏幕文字的语言"
+},
+"파일·설정 초기화": {
+"en": "Reset files and settings",
+"ja": "ファイルと設定をリセット",
+"zh": "重置文件和设置"
+},
+"셸·메모의 파일과 설정을 처음 상태로 되돌려요 (두 번 눌러 확인)": {
+"en": "Restore shell and notes files and settings to the start (press twice)",
+"ja": "シェル・メモのファイルと設定を最初の状態に戻します (2回押して確認)",
+"zh": "将终端、备忘录的文件和设置恢复初始状态 (按两次确认)"
+},
+"정말 초기화할까요? 한 번 더 누르세요": {
+"en": "Really reset? Press again",
+"ja": "本当にリセットしますか？もう一度押してください",
+"zh": "确定要重置吗？请再按一次"
+},
+"초기화했어요": {
+"en": "Reset done",
+"ja": "リセットしました",
+"zh": "已重置"
+},
+"파일과 설정을 처음 상태로 되돌렸어요": {
+"en": "Files and settings were reset",
+"ja": "ファイルと設定を最初の状態に戻しました",
+"zh": "文件和设置已恢复初始状态"
+},
+"개발사 HGSoft · Godot %s": {
+"en": "Developer HGSoft · Godot %s",
+"ja": "開発 HGSoft · Godot %s",
+"zh": "开发商 HGSoft · Godot %s"
+},
+"하늘·보라 (기본)": {
+"en": "Sky & violet (default)",
+"ja": "空・紫 (標準)",
+"zh": "天空·紫 (默认)"
+},
+"푸른 물결": {
+"en": "Blue waves",
+"ja": "青い波",
+"zh": "蓝色波浪"
+},
+"노을": {
+"en": "Sunset",
+"ja": "夕焼け",
+"zh": "晚霞"
+},
+"숲": {
+"en": "Forest",
+"ja": "森",
+"zh": "森林"
+},
+"별": {
+"en": "Stars",
+"ja": "星空",
+"zh": "星空"
+},
+"밤": {
+"en": "Night",
+"ja": "夜",
+"zh": "夜晚"
+},
+"내 그림": {
+"en": "My picture",
+"ja": "マイ画像",
+"zh": "我的图片"
+},
+"내 그림 고르기…": {
+"en": "Choose my picture…",
+"ja": "画像を選ぶ…",
+"zh": "选择图片…"
+},
+"내 그림으로 바탕화면 만들기…": {
+"en": "Use my own picture…",
+"ja": "自分の画像を壁紙に…",
+"zh": "用自己的图片作壁纸…"
+},
+"바탕화면 그림 고르기": {
+"en": "Choose a wallpaper picture",
+"ja": "壁紙の画像を選ぶ",
+"zh": "选择壁纸图片"
+},
+"그림을 읽지 못했어요": {
+"en": "Couldn't read the picture",
+"ja": "画像を読み込めませんでした",
+"zh": "无法读取图片"
+},
+"테마": {
+"en": "Theme",
+"ja": "テーマ",
+"zh": "主题"
+},
+"강조색": {
+"en": "Accent color",
+"ja": "アクセントカラー",
+"zh": "强调色"
+},
+"창·독·단추의 색과 강조색 (새로 여는 앱부터 모두 바뀌어요)": {
+"en": "Window, dock and button colors and the accent (newly opened apps change fully)",
+"ja": "ウィンドウ・ドック・ボタンの色とアクセント (新しく開くアプリから完全に変わります)",
+"zh": "窗口、程序坞、按钮颜色和强调色 (新打开的应用完全生效)"
+},
+"남색 (기본)": {
+"en": "Navy (default)",
+"ja": "ネイビー (標準)",
+"zh": "藏青 (默认)"
+},
+"검정": {
+"en": "Black",
+"ja": "ブラック",
+"zh": "黑色"
+},
+"보라": {
+"en": "Purple",
+"ja": "パープル",
+"zh": "紫色"
+},
+"주황": {
+"en": "Orange",
+"ja": "オレンジ",
+"zh": "橙色"
+},
+"하늘": {
+"en": "Sky",
+"ja": "スカイ",
+"zh": "天蓝"
+},
+"초록": {
+"en": "Green",
+"ja": "グリーン",
+"zh": "绿色"
+},
+"분홍": {
+"en": "Pink",
+"ja": "ピンク",
+"zh": "粉色"
+},
+"세로 모드": {
+"en": "Portrait mode",
+"ja": "縦向きモード",
+"zh": "竖屏模式"
+},
+"화면을 세로(540×960)로 써요. 휴대폰은 세로로 돌아가요 (바꾸면 열린 창은 닫혀요)": {
+"en": "Use the screen upright (540×960). Phones rotate to portrait (open windows close)",
+"ja": "画面を縦向き(540×960)で使います。スマホは縦に回転します (切り替えると開いたウィンドウは閉じます)",
+"zh": "以竖屏 (540×960) 使用。手机会转为竖屏 (切换时会关闭已打开的窗口)"
+},
+"사용자": {
+"en": "User",
+"ja": "ユーザー",
+"zh": "用户"
+},
+"이름": {
+"en": "Name",
+"ja": "名前",
+"zh": "名字"
+},
+"환영 화면·셸 프롬프트에 보이는 이름 (16자까지)": {
+"en": "Name shown on the welcome screen and shell prompt (up to 16)",
+"ja": "ようこそ画面とシェルに表示する名前 (16文字まで)",
+"zh": "欢迎界面和终端提示符显示的名字 (最多16字)"
+},
+"HGAIM 모델로 대화": {
+"en": "Chat with the HGAIM model",
+"ja": "HGAIMモデルで会話",
+"zh": "使用 HGAIM 模型对话"
+},
+"HGAIMeow 모델이 기기 안에서 답해요 (처음 쓸 때 불러오고, 메모리 약 250MB). 끄면 간단한 규칙으로만 답해요": {
+"en": "The HGAIMeow model answers on this device (loaded on first use, about 250 MB of memory). Off: simple rules only",
+"ja": "HGAIMeowモデルが端末内で答えます (初回に読み込み、メモリ約250MB)。オフにすると簡単なルールだけで答えます",
+"zh": "HGAIMeow 模型在本机回答 (首次使用时加载，内存约 250MB)。关闭后只用简单规则回答"
+},
+"내일": {
+"en": "Tomorrow",
+"ja": "明日",
+"zh": "明天"
+},
+"모레": {
+"en": "Day after",
+"ja": "明後日",
+"zh": "后天"
+},
+"오늘": {
+"en": "Today",
+"ja": "今日",
+"zh": "今天"
+},
+"정보 없음": {
+"en": "No data",
+"ja": "情報なし",
+"zh": "无数据"
+},
+"인터넷에 연결되면 보여요": {
+"en": "Shown when online",
+"ja": "オンラインになると表示されます",
+"zh": "联网后显示"
+},
+"최저 %d° / 최고 %d°": {
+"en": "Low %d° / High %d°",
+"ja": "最低 %d° / 最高 %d°",
+"zh": "最低 %d° / 最高 %d°"
+},
+"날씨 정보 없음": {
+"en": "No weather data",
+"ja": "天気情報なし",
+"zh": "无天气信息"
+},
+"서울 날씨": {
+"en": "Seoul weather",
+"ja": "ソウルの天気",
+"zh": "首尔天气"
+},
+"맑음": {
+"en": "Clear",
+"ja": "晴れ",
+"zh": "晴"
+},
+"구름조금": {
+"en": "Partly cloudy",
+"ja": "晴れ時々曇り",
+"zh": "少云"
+},
+"흐림": {
+"en": "Cloudy",
+"ja": "曇り",
+"zh": "阴"
+},
+"눈비": {
+"en": "Sleet",
+"ja": "みぞれ",
+"zh": "雨夹雪"
+},
+"눈": {
+"en": "Snow",
+"ja": "雪",
+"zh": "雪"
+},
+"뇌우": {
+"en": "Thunderstorm",
+"ja": "雷雨",
+"zh": "雷雨"
+},
+"소나기": {
+"en": "Showers",
+"ja": "にわか雨",
+"zh": "阵雨"
+},
+"비": {
+"en": "Rain",
+"ja": "雨",
+"zh": "雨"
+},
+"서울": {
+"en": "Seoul",
+"ja": "ソウル",
+"zh": "首尔"
+},
+"부산": {
+"en": "Busan",
+"ja": "釜山",
+"zh": "釜山"
+},
+"대구": {
+"en": "Daegu",
+"ja": "大邱",
+"zh": "大邱"
+},
+"인천": {
+"en": "Incheon",
+"ja": "仁川",
+"zh": "仁川"
+},
+"광주": {
+"en": "Gwangju",
+"ja": "光州",
+"zh": "光州"
+},
+"대전": {
+"en": "Daejeon",
+"ja": "大田",
+"zh": "大田"
+},
+"울산": {
+"en": "Ulsan",
+"ja": "蔚山",
+"zh": "蔚山"
+},
+"세종": {
+"en": "Sejong",
+"ja": "世宗",
+"zh": "世宗"
+},
+"강원": {
+"en": "Gangwon",
+"ja": "江原",
+"zh": "江原"
+},
+"제주": {
+"en": "Jeju",
+"ja": "済州",
+"zh": "济州"
+},
+"%s님, 반가워요!": {
+"en": "Nice to see you, %s!",
+"ja": "%sさん、ようこそ！",
+"zh": "%s，欢迎回来！"
+},
+"아무 곳이나 밀어서 잠금 풀기": {
+"en": "Swipe anywhere to unlock",
+"ja": "どこでもスワイプしてロック解除",
+"zh": "在任意位置滑动解锁"
+},
+"%s님이 로그아웃했어요\n\n화면을 누르거나 Space 키를 누르면 다시 로그인해요": {
+"en": "%s logged out\n\nTap the screen or press Space to log in again",
+"ja": "%sさんがログアウトしました\n\n画面をタップするか Space キーで再ログイン",
+"zh": "%s 已注销\n\n点击屏幕或按 Space 键重新登录"
+},
+"⏻\nHigraOSg의 전원이 꺼졌습니다.\n\n화면을 누르거나 Space 키를 누르면 다시 켜져요": {
+"en": "⏻\nHigraOSg is powered off.\n\nTap the screen or press Space to turn it on",
+"ja": "⏻\nHigraOSgの電源が切れました。\n\n画面をタップするか Space キーで起動します",
+"zh": "⏻\nHigraOSg 已关机。\n\n点击屏幕或按 Space 键开机"
+},
+"새해": {
+"en": "New Year",
+"ja": "新年",
+"zh": "新年"
+},
+"새해 복 많이 받으세요!": {
+"en": "Happy New Year!",
+"ja": "あけましておめでとう！",
+"zh": "新年快乐！"
+},
+"생일": {
+"en": "Birthday",
+"ja": "誕生日",
+"zh": "生日"
+},
+"오늘은 개발자의 생일입니다!": {
+"en": "Today is the developer's birthday!",
+"ja": "今日は開発者の誕生日です！",
+"zh": "今天是开发者的生日！"
+},
+"크리스마스": {
+"en": "Christmas",
+"ja": "クリスマス",
+"zh": "圣诞节"
+},
+"메리 크리스마스!": {
+"en": "Merry Christmas!",
+"ja": "メリークリスマス！",
+"zh": "圣诞快乐！"
+},
+"알림 센터": {
+"en": "Notifications",
+"ja": "通知センター",
+"zh": "通知中心"
+},
+"알림": {
+"en": "Notifications",
+"ja": "通知",
+"zh": "通知"
+},
+"새 알림이 없어요": {
+"en": "No new notifications",
+"ja": "新しい通知はありません",
+"zh": "没有新通知"
+},
+"창 모아 보기": {
+"en": "All windows",
+"ja": "ウィンドウ一覧",
+"zh": "窗口总览"
+},
+"열린 창이 없어요": {
+"en": "No open windows",
+"ja": "開いているウィンドウはありません",
+"zh": "没有打开的窗口"
+},
+"줄임": {
+"en": "minimized",
+"ja": "最小化",
+"zh": "已最小化"
+},
+"HGAIM": {
+"en": "HGAIM",
+"ja": "HGAIM",
+"zh": "HGAIM"
+},
+"⇄ 섞기": {
+"en": "⇄ Shuffle",
+"ja": "⇄ シャッフル",
+"zh": "⇄ 随机"
+},
+"≡ 목록": {
+"en": "≡ List",
+"ja": "≡ リスト",
+"zh": "≡ 列表"
+},
+"⇆ 전체": {
+"en": "⇆ All",
+"ja": "⇆ 全曲",
+"zh": "⇆ 全部"
+},
+"⇆ 한 곡": {
+"en": "⇆ One",
+"ja": "⇆ 1曲",
+"zh": "⇆ 单曲"
+},
+"→ 끔": {
+"en": "→ Off",
+"ja": "→ オフ",
+"zh": "→ 关"
+},
+"목록 반복": {
+"en": "Repeat all",
+"ja": "全曲リピート",
+"zh": "列表循环"
+},
+"한 곡 반복": {
+"en": "Repeat one",
+"ja": "1曲リピート",
+"zh": "单曲循环"
+},
+"반복 안 함": {
+"en": "No repeat",
+"ja": "リピートなし",
+"zh": "不循环"
+},
+"곡 섞기": {
+"en": "Shuffle",
+"ja": "シャッフル",
+"zh": "随机播放"
+},
+"지우개": {
+"en": "Eraser",
+"ja": "消しゴム",
+"zh": "橡皮擦"
+},
+"되돌리기": {
+"en": "Undo",
+"ja": "元に戻す",
+"zh": "撤销"
+},
+"저장": {
+"en": "Save",
+"ja": "保存",
+"zh": "保存"
+},
+"바탕화면으로": {
+"en": "Set wallpaper",
+"ja": "壁紙にする",
+"zh": "设为壁纸"
+},
+"그림을 저장하지 못했어요": {
+"en": "Couldn't save the picture",
+"ja": "絵を保存できませんでした",
+"zh": "无法保存图画"
+},
+"그림을 저장했어요": {
+"en": "Picture saved",
+"ja": "絵を保存しました",
+"zh": "图画已保存"
+},
+"그림을 바탕화면으로 했어요": {
+"en": "Picture set as wallpaper",
+"ja": "絵を壁紙にしました",
+"zh": "已设为壁纸"
+},
+"점수 %d": {
+"en": "Score %d",
+"ja": "スコア %d",
+"zh": "得分 %d"
+},
+"최고 %d": {
+"en": "Best %d",
+"ja": "ベスト %d",
+"zh": "最高 %d"
+},
+"끝! 점수 %d": {
+"en": "Game over! Score %d",
+"ja": "終了！スコア %d",
+"zh": "结束！得分 %d"
+},
+"눌러서 시작 · ←/→로 움직이기": {
+"en": "Tap to start · move with ←/→",
+"ja": "タップでスタート · ←/→で移動",
+"zh": "点击开始 · 用 ←/→ 移动"
+},
+"별은 받고, 먹구름은 피해요": {
+"en": "Catch the stars, dodge the storm clouds",
+"ja": "星をキャッチして、雨雲をよけよう",
+"zh": "接住星星，躲开乌云"
+},
+"HGAI에게 말 걸기": {
+"en": "Talk to HGAI",
+"ja": "HGAIに話しかける",
+"zh": "和 HGAI 说话"
+},
+"나: ": {
+"en": "Me: ",
+"ja": "わたし: ",
+"zh": "我: "
+},
+"안녕하세요! 저는 HGAI예요. '도움말'이라고 물어보면 제가 할 수 있는 걸 알려 드려요.": {
+"en": "Hi! I'm HGAI. Ask me for 'help' to see what I can do.",
+"ja": "こんにちは！HGAIです。「ヘルプ」と聞くと、できることを教えます。",
+"zh": "你好！我是 HGAI。问我“帮助”就能知道我会做什么。"
+},
+"0으로는 나눌 수 없어요.": {
+"en": "You can't divide by zero.",
+"ja": "0では割れません。",
+"zh": "不能除以 0。"
+},
+"안녕하세요! 오늘도 HigraOSg와 함께해요.": {
+"en": "Hello! Enjoy your day with HigraOSg.",
+"ja": "こんにちは！今日もHigraOSgと一緒に。",
+"zh": "你好！今天也和 HigraOSg 一起吧。"
+},
+"이런 걸 할 수 있어요: 지금 시각·날짜, 서울 날씨, 계산(예: 12*3+4), 앱 열기(예: 계산기 열어), 음악 틀어/멈춰, 메모해 줘 …, 5분 타이머, 소리 꺼 줘, 언어 영어로. 그 밖의 말은 HGAIM 모델이 대답해요.": {
+"en": "I can tell you the time, date and Seoul's weather, do math (12*3+4), open apps (open calculator), play or stop music, take a note …, set a 5 min timer, turn sound off, and switch the language (language English). Anything else is answered by the HGAIM model.",
+"ja": "できること: 時刻・日付、ソウルの天気、計算(例: 12*3+4)、アプリを開く(例: open calculator)、音楽の再生/停止、note …、5 min タイマー、サウンドオフ、language japanese。それ以外はHGAIMモデルが答えます。",
+"zh": "我能做: 时间日期、首尔天气、计算 (如 12*3+4)、打开应用 (如 open calculator)、播放/停止音乐、note …、5 min 计时器、关闭声音、切换语言 (language chinese)。其他问题由 HGAIM 模型回答。"
+},
+"지금은 %s예요.": {
+"en": "It's %s.",
+"ja": "今は%sです。",
+"zh": "现在是 %s。"
+},
+"오늘은 %s이에요.": {
+"en": "Today is %s.",
+"ja": "今日は%sです。",
+"zh": "今天是 %s。"
+},
+"지금은 날씨 정보를 받을 수 없어요. 인터넷에 연결되면 다시 물어봐 주세요.": {
+"en": "I can't get the weather right now. Ask me again when you're online.",
+"ja": "今は天気情報を取得できません。オンラインになったらまた聞いてください。",
+"zh": "现在无法获取天气。联网后再问我吧。"
+},
+"서울은 %s, 최저 %d° / 최고 %d°예요.": {
+"en": "Seoul: %s, low %d° / high %d°.",
+"ja": "ソウルは%s、最低 %d° / 最高 %d°です。",
+"zh": "首尔：%s，最低 %d° / 最高 %d°。"
+},
+"음악을 멈췄어요.": {
+"en": "Music stopped.",
+"ja": "音楽を止めました。",
+"zh": "音乐已停止。"
+},
+"다음 곡 '%s'로 넘겼어요.": {
+"en": "Skipped to '%s'.",
+"ja": "次の曲「%s」にしました。",
+"zh": "已切换到下一首“%s”。"
+},
+"'%s'를 틀었어요.": {
+"en": "Playing '%s'.",
+"ja": "「%s」を再生しました。",
+"zh": "正在播放“%s”。"
+},
+"%s 앱을 열었어요.": {
+"en": "Opened %s.",
+"ja": "%sを開きました。",
+"zh": "已打开%s。"
+},
+"개발자의 생일은 6월 25일이에요.": {
+"en": "The developer's birthday is June 25.",
+"ja": "開発者の誕生日は6月25日です。",
+"zh": "开发者的生日是6月25日。"
+},
+"저는 HigraOSg의 도우미 HGAI예요.": {
+"en": "I'm HGAI, the HigraOSg helper.",
+"ja": "HigraOSgのアシスタント、HGAIです。",
+"zh": "我是 HigraOSg 的助手 HGAI。"
+},
+"HigraOSg Beta %s예요. 엔트리판 HigraOS를 Godot으로 옮긴 판이에요.": {
+"en": "This is HigraOSg Beta %s, the Godot port of HigraOS.",
+"ja": "HigraOSg Beta %sです。HigraOSをGodotに移植した版です。",
+"zh": "这是 HigraOSg Beta %s，HigraOS 的 Godot 移植版。"
+},
+"천만에요!": {
+"en": "You're welcome!",
+"ja": "どういたしまして！",
+"zh": "不客气！"
+},
+"안녕히 가세요!": {
+"en": "Goodbye!",
+"ja": "さようなら！",
+"zh": "再见！"
+},
+"아직 그 말은 잘 모르겠어요. '도움말'이라고 물어보세요.": {
+"en": "I don't understand that yet. Try asking for 'help'.",
+"ja": "まだよく分かりません。「ヘルプ」と聞いてみてください。",
+"zh": "我还不太明白。试着问“帮助”吧。"
+},
+"간단 대화 (모델 꺼짐)": {
+"en": "Simple chat (model off)",
+"ja": "かんたん会話 (モデルオフ)",
+"zh": "简单对话 (模型已关闭)"
+},
+"HGAIM이 생각하는 중…": {
+"en": "HGAIM is thinking…",
+"ja": "HGAIMが考え中…",
+"zh": "HGAIM 正在思考…"
+},
+"HGAIM 불러오는 중…": {
+"en": "Loading HGAIM…",
+"ja": "HGAIMを読み込み中…",
+"zh": "正在加载 HGAIM…"
+},
+"HGAIM · 기기 안에서 실행": {
+"en": "HGAIM · running on this device",
+"ja": "HGAIM · 端末内で実行",
+"zh": "HGAIM · 在本机运行"
+},
+"HGAIM을 불러오지 못해 간단 대화로 답해요": {
+"en": "Couldn't load HGAIM, using simple chat",
+"ja": "HGAIMを読み込めないため、かんたん会話で答えます",
+"zh": "无法加载 HGAIM，改用简单对话"
+},
+"…(답을 만들지 못했어요)": {
+"en": "…(couldn't make an answer)",
+"ja": "…(答えを作れませんでした)",
+"zh": "…(没能生成回答)"
+},
+"잠깐만요, 아직 준비 중이에요.": {
+"en": "Just a moment, still getting ready.",
+"ja": "ちょっと待ってね、まだ準備中です。",
+"zh": "稍等，还在准备中。"
+},
+"메모에 '%s'를 적었어요.": {
+"en": "Noted '%s'.",
+"ja": "メモに「%s」を書きました。",
+"zh": "已在备忘录记下“%s”。"
+},
+"타이머를 취소했어요.": {
+"en": "Timer canceled.",
+"ja": "タイマーを取り消しました。",
+"zh": "已取消计时器。"
+},
+"%s 타이머를 맞췄어요. 시계 앱에서 볼 수 있어요.": {
+"en": "Set a %s timer. You can see it in Clock.",
+"ja": "%sのタイマーをセットしました。時計アプリで見られます。",
+"zh": "已设定 %s 的计时器，可以在时钟里查看。"
+},
+"%s을(를) 켰어요.": {
+"en": "Turned %s on.",
+"ja": "%sをオンにしました。",
+"zh": "已开启%s。"
+},
+"%s을(를) 껐어요.": {
+"en": "Turned %s off.",
+"ja": "%sをオフにしました。",
+"zh": "已关闭%s。"
+},
+"화면 언어를 %s(으)로 바꿨어요.": {
+"en": "Switched the language to %s.",
+"ja": "表示言語を%sにしました。",
+"zh": "界面语言已切换为%s。"
+},
+"%d시간": {
+"en": "%d h",
+"ja": "%d時間",
+"zh": "%d小时"
+},
+"%d분": {
+"en": "%d min",
+"ja": "%d分",
+"zh": "%d分钟"
+},
+"언어를 골라 주세요": {
+"en": "Choose your language",
+"ja": "言語を選んでください",
+"zh": "请选择语言"
+},
+"나중에 설정 › 언어에서 바꿀 수 있어요": {
+"en": "You can change it later in Settings › Language",
+"ja": "あとで 設定 › 言語 で変更できます",
+"zh": "之后可在 设置 › 语言 中更改"
+},
+"앱 인트로 애니메이션": {
+"en": "App intro animation",
+"ja": "アプリのイントロアニメーション",
+"zh": "应用开场动画"
+},
+"앱을 열 때 창 안에서 앱 아이콘이 떠올랐다 걷혀요 (애니메이션이 꺼져 있으면 함께 꺼져요)": {
+"en": "When an app opens, its icon rises in the window and fades away (off when Animations is off)",
+"ja": "アプリを開くとウィンドウ内にアイコンが浮かんで消えます(アニメーションがオフなら一緒にオフ)",
+"zh": "打开应用时图标会在窗口中浮现后淡出(关闭动画时一并关闭)"
+},
+"앱 인트로 길이": {
+"en": "App intro length",
+"ja": "イントロの長さ",
+"zh": "开场动画时长"
+},
+"짧게": {
+"en": "Short",
+"ja": "短め",
+"zh": "短"
+},
+"보통": {
+"en": "Normal",
+"ja": "ふつう",
+"zh": "普通"
+},
+"앱마다 처음 열 때만": {
+"en": "Only the first time each app opens",
+"ja": "アプリごとに最初だけ",
+"zh": "每个应用仅首次打开时"
+},
+"켠 뒤 같은 앱을 다시 열 때는 인트로 없이 바로 열어요": {
+"en": "After start-up, reopening the same app skips the intro",
+"ja": "起動後に同じアプリを開き直すとイントロなしで開きます",
+"zh": "开机后再次打开同一应用时跳过开场动画"
+},
+"앱 인트로": {
+"en": "App intro",
+"ja": "イントロ",
+"zh": "开场动画"
+},
+"설정 찾기": {
+"en": "Search settings",
+"ja": "設定を検索",
+"zh": "搜索设置"
+},
+"잠금 방식": {
+"en": "Lock type",
+"ja": "ロック方式",
+"zh": "锁定方式"
+},
+"밀어서 풀기": {
+"en": "Swipe",
+"ja": "スワイプ",
+"zh": "滑动解锁"
+},
+"패턴": {
+"en": "Pattern",
+"ja": "パターン",
+"zh": "图案"
+},
+"HigraOSg 안에서만 쓰는 잠금이에요 (진짜 보안은 아니에요). 잊으면 앱 데이터를 지워야 해요": {
+"en": "This lock only works inside HigraOSg (it is not real security). If you forget it, you have to clear the app data",
+"ja": "HigraOSg の中だけのロックです(本当のセキュリティではありません)。忘れたらアプリのデータを消す必要があります",
+"zh": "这只是 HigraOSg 内部的锁(并非真正的安全措施)。忘记后需要清除应用数据"
+},
+"PIN·패턴 바꾸기": {
+"en": "Change PIN or pattern",
+"ja": "PIN・パターンを変更",
+"zh": "更改 PIN 或图案"
+},
+"자동 잠금": {
+"en": "Auto-lock",
+"ja": "自動ロック",
+"zh": "自动锁定"
+},
+"끔": {
+"en": "Off",
+"ja": "オフ",
+"zh": "关闭"
+},
+"1분": {
+"en": "1 min",
+"ja": "1分",
+"zh": "1分钟"
+},
+"5분": {
+"en": "5 min",
+"ja": "5分",
+"zh": "5分钟"
+},
+"10분": {
+"en": "10 min",
+"ja": "10分",
+"zh": "10分钟"
+},
+"손대지 않으면 잠가요 (휴대폰은 앱이 뒤로 가도 잠가요)": {
+"en": "Locks when idle (on phones, also when the app goes to the background)",
+"ja": "操作しないとロックします(スマホはアプリが裏に回ってもロック)",
+"zh": "闲置时锁定(手机上应用切到后台也会锁定)"
+},
+"켤 때 잠금": {
+"en": "Lock at start-up",
+"ja": "起動時にロック",
+"zh": "开机时锁定"
+},
+"부팅·환영 화면 뒤에 잠금 화면부터 보여요": {
+"en": "Shows the lock screen right after boot and the welcome screen",
+"ja": "起動・ようこそ画面のあとロック画面から始まります",
+"zh": "开机和欢迎画面后先显示锁屏"
+},
+"잠금 화면 알림": {
+"en": "Lock screen notifications",
+"ja": "ロック画面の通知",
+"zh": "锁屏通知"
+},
+"보임": {
+"en": "Show",
+"ja": "表示",
+"zh": "显示"
+},
+"내용 숨김": {
+"en": "Hide content",
+"ja": "内容を隠す",
+"zh": "隐藏内容"
+},
+"안 보임": {
+"en": "Don't show",
+"ja": "表示しない",
+"zh": "不显示"
+},
+"잠금 화면 음악 조작": {
+"en": "Music controls on the lock screen",
+"ja": "ロック画面の音楽操作",
+"zh": "锁屏音乐控制"
+},
+"음악이 나오고 있으면 잠금 화면에서 넘기고 멈출 수 있어요": {
+"en": "While music plays you can skip or pause it from the lock screen",
+"ja": "音楽の再生中はロック画面から送り・停止ができます",
+"zh": "播放音乐时可在锁屏切歌或暂停"
+},
+"잠금·풀기 소리": {
+"en": "Lock and unlock sounds",
+"ja": "ロック・解除の音",
+"zh": "锁定与解锁音效"
+},
+"지금 %s을 입력하세요": {
+"en": "Enter your current %s",
+"ja": "今の%sを入力してください",
+"zh": "请输入当前%s"
+},
+"새 PIN (4–6자리)": {
+"en": "New PIN (4–6 digits)",
+"ja": "新しいPIN(4〜6桁)",
+"zh": "新 PIN(4–6 位)"
+},
+"새 패턴 (점 4개 이상)": {
+"en": "New pattern (4+ dots)",
+"ja": "新しいパターン(4点以上)",
+"zh": "新图案(至少 4 个点)"
+},
+"한 번 더": {
+"en": "Once more",
+"ja": "もう一度",
+"zh": "再来一次"
+},
+"서로 달라요. 처음부터 다시": {
+"en": "They don't match. Start again",
+"ja": "一致しません。最初からやり直してください",
+"zh": "两次不一致,请重新开始"
+},
+"잠금을 바꿨어요": {
+"en": "Lock changed",
+"ja": "ロックを変更しました",
+"zh": "已更改锁定"
+},
+"틀렸어요": {
+"en": "Wrong",
+"ja": "違います",
+"zh": "不正确"
+},
+"PIN을 입력하세요": {
+"en": "Enter PIN",
+"ja": "PINを入力",
+"zh": "输入 PIN"
+},
+"패턴을 그리세요": {
+"en": "Draw your pattern",
+"ja": "パターンを描いてください",
+"zh": "请绘制图案"
+},
+"잊었어요": {
+"en": "Forgot",
+"ja": "忘れた",
+"zh": "忘记了"
+},
+"PIN·패턴을 잊었으면 HigraOSg 데이터를 지워야 해요 (앱 정보 › 저장공간 또는 브라우저 사이트 데이터)": {
+"en": "If you forgot it, clear HigraOSg's data (App info › Storage, or the browser's site data)",
+"ja": "忘れた場合は HigraOSg のデータを消してください(アプリ情報 › ストレージ、またはブラウザのサイトデータ)",
+"zh": "忘记时请清除 HigraOSg 的数据(应用信息 › 存储,或浏览器网站数据)"
+},
+"너무 많이 틀렸어요. %d초 뒤에 다시 해 보세요": {
+"en": "Too many tries. Try again in %d s",
+"ja": "間違いが多すぎます。%d秒後にもう一度",
+"zh": "错误次数过多,请 %d 秒后再试"
+},
+"처음 설정 다시 하기": {
+"en": "Run first-time setup again",
+"ja": "初期設定をやり直す",
+"zh": "重新运行初始设置"
+},
+"이름·색·바탕화면·잠금·HGAI를 차례로 다시 골라요": {
+"en": "Pick your name, colors, wallpaper, lock and HGAI again",
+"ja": "名前・色・壁紙・ロック・HGAIを順に選び直します",
+"zh": "依次重新选择名字、颜色、壁纸、锁定和 HGAI"
+},
+"설정 내보내기": {
+"en": "Export settings",
+"ja": "設定を書き出す",
+"zh": "导出设置"
+},
+"설정을 파일 하나로 저장해요 (PIN·패턴은 빼고)": {
+"en": "Saves your settings as one file (without the PIN or pattern)",
+"ja": "設定をひとつのファイルに保存します(PIN・パターンは除く)",
+"zh": "将设置保存为一个文件(不含 PIN 或图案)"
+},
+"설정 가져오기…": {
+"en": "Import settings…",
+"ja": "設定を読み込む…",
+"zh": "导入设置…"
+},
+"내보낸 설정 파일을 불러와요": {
+"en": "Loads an exported settings file",
+"ja": "書き出した設定ファイルを読み込みます",
+"zh": "读取导出的设置文件"
+},
+"출처와 라이선스": {
+"en": "Credits and licenses",
+"ja": "クレジットとライセンス",
+"zh": "来源与许可"
+},
+"HigraOSg 그림·소리·로고": {
+"en": "HigraOSg art, sounds and logo",
+"ja": "HigraOSg の絵・音・ロゴ",
+"zh": "HigraOSg 图片、音效与标志"
+},
+"HGAIM 모델 (HGAIMeow)": {
+"en": "HGAIM model (HGAIMeow)",
+"ja": "HGAIM モデル(HGAIMeow)",
+"zh": "HGAIM 模型(HGAIMeow)"
+},
+"음악 4곡 (엔트리판)": {
+"en": "4 music tracks (Entry edition)",
+"ja": "音楽4曲(Entry版)",
+"zh": "4 首音乐(Entry 版)"
+},
+"다른 사람의 곡 — 사용 조건 확인 중 (docs/MUSIC.md)": {
+"en": "Songs by others — terms being checked (docs/MUSIC.md)",
+"ja": "他の人の曲 — 利用条件を確認中(docs/MUSIC.md)",
+"zh": "他人的歌曲 — 使用条款确认中(docs/MUSIC.md)"
+},
+"설정을 내보냈어요": {
+"en": "Settings exported",
+"ja": "設定を書き出しました",
+"zh": "已导出设置"
+},
+"설정 파일이 아니에요": {
+"en": "That isn't a settings file",
+"ja": "設定ファイルではありません",
+"zh": "这不是设置文件"
+},
+"설정 %d개를 불러왔어요": {
+"en": "Loaded %d settings",
+"ja": "設定を%d個読み込みました",
+"zh": "已导入 %d 项设置"
+},
+"뒤로": {
+"en": "Back",
+"ja": "戻る",
+"zh": "返回"
+},
+"건너뛰기": {
+"en": "Skip",
+"ja": "スキップ",
+"zh": "跳过"
+},
+"다음": {
+"en": "Next",
+"ja": "次へ",
+"zh": "下一步"
+},
+"시작하기": {
+"en": "Get started",
+"ja": "はじめる",
+"zh": "开始使用"
+},
+"이름이 뭐예요?": {
+"en": "What's your name?",
+"ja": "お名前は?",
+"zh": "你叫什么名字?"
+},
+"환영 화면과 셸에 보여요. 16자까지": {
+"en": "Shown on the welcome screen and in the shell. Up to 16 characters",
+"ja": "ようこそ画面とシェルに表示されます。16文字まで",
+"zh": "会显示在欢迎画面和终端中,最多 16 个字符"
+},
+"색을 골라요": {
+"en": "Pick your colors",
+"ja": "色を選びましょう",
+"zh": "选择颜色"
+},
+"고르면 바로 바뀌어요. 나중에 설정 › 화면에서도 바꿀 수 있어요": {
+"en": "Changes right away. You can change it later in Settings › Display",
+"ja": "選ぶとすぐ変わります。あとで 設定 › 画面 でも変更できます",
+"zh": "选择后立即生效,之后也可在 设置 › 显示 中更改"
+},
+"내 그림은 설정 › 화면에서 넣을 수 있어요": {
+"en": "You can add your own picture in Settings › Display",
+"ja": "自分の画像は 設定 › 画面 で追加できます",
+"zh": "可在 设置 › 显示 中添加自己的图片"
+},
+"HigraOSg 안에서만 쓰는 잠금이에요. 진짜 보안은 아니에요": {
+"en": "This lock only works inside HigraOSg. It isn't real security",
+"ja": "HigraOSg の中だけのロックです。本当のセキュリティではありません",
+"zh": "这只是 HigraOSg 内部的锁,并非真正的安全措施"
+},
+"PIN이나 패턴을 먼저 정하세요": {
+"en": "Set a PIN or pattern first",
+"ja": "先にPINかパターンを設定してください",
+"zh": "请先设置 PIN 或图案"
+},
+"PIN을 한 번 더 입력하세요": {
+"en": "Enter the PIN once more",
+"ja": "PINをもう一度入力してください",
+"zh": "请再次输入 PIN"
+},
+"PIN이 정해져 있어요. 바꾸려면 새로 입력하세요": {
+"en": "A PIN is set. Enter a new one to change it",
+"ja": "PINは設定済みです。変えるには新しく入力してください",
+"zh": "已设置 PIN,如需更改请输入新的"
+},
+"패턴을 한 번 더 그리세요": {
+"en": "Draw the pattern once more",
+"ja": "パターンをもう一度描いてください",
+"zh": "请再画一次图案"
+},
+"패턴이 정해져 있어요. 바꾸려면 새로 그리세요": {
+"en": "A pattern is set. Draw a new one to change it",
+"ja": "パターンは設定済みです。変えるには新しく描いてください",
+"zh": "已设置图案,如需更改请重新绘制"
+},
+"점을 4개 이상 이어 그리세요": {
+"en": "Connect at least 4 dots",
+"ja": "4つ以上の点をつないでください",
+"zh": "请连接至少 4 个点"
+},
+"정했어요": {
+"en": "Set",
+"ja": "設定しました",
+"zh": "已设置"
+},
+"HGAIMeow 모델로 대화해요. 끄면 간단한 규칙만 써서 가볍고 빨라요": {
+"en": "Chats with the HGAIMeow model. Off uses simple rules only, lighter and faster",
+"ja": "HGAIMeow モデルで会話します。オフにすると簡単なルールだけで軽く速くなります",
+"zh": "使用 HGAIMeow 模型聊天。关闭后只用简单规则,更轻更快"
+},
+"모델 켜기": {
+"en": "Use the model",
+"ja": "モデルを使う",
+"zh": "使用模型"
+},
+"규칙만": {
+"en": "Rules only",
+"ja": "ルールのみ",
+"zh": "仅规则"
+},
+"모델": {
+"en": "Model",
+"ja": "モデル",
+"zh": "模型"
+},
+"다 됐어요!": {
+"en": "All set!",
+"ja": "準備完了!",
+"zh": "全部完成!"
+},
+"모든 설정은 나중에 설정 앱에서 바꿀 수 있어요": {
+"en": "You can change everything later in the Settings app",
+"ja": "すべての設定はあとで設定アプリで変更できます",
+"zh": "所有设置之后都可在设置应用中更改"
+},
+"밝음": {
+"en": "Light",
+"ja": "ライト",
+"zh": "浅色"
+},
+"테마 예약": {
+"en": "Theme schedule",
+"ja": "テーマの予約",
+"zh": "主题定时"
+},
+"낮(7–19시)에는 밝은 테마, 밤에는 고른 테마를 써요": {
+"en": "Light theme in the day (7–19), your chosen theme at night",
+"ja": "昼(7〜19時)はライト、夜は選んだテーマ",
+"zh": "白天(7–19 点)用浅色主题,晚上用所选主题"
+},
+"글자 크기": {
+"en": "Text size",
+"ja": "文字サイズ",
+"zh": "文字大小"
+},
+"크게": {
+"en": "Large",
+"ja": "大きく",
+"zh": "大"
+},
+"아주 크게": {
+"en": "Extra large",
+"ja": "とても大きく",
+"zh": "特大"
+},
+"새로 여는 창부터 글자가 커져요": {
+"en": "Applies to windows you open next",
+"ja": "次に開くウィンドウから大きくなります",
+"zh": "从新打开的窗口开始生效"
+},
+"고대비": {
+"en": "High contrast",
+"ja": "ハイコントラスト",
+"zh": "高对比度"
+},
+"흐린 글과 테두리를 또렷하게 해요": {
+"en": "Makes faint text and borders clearer",
+"ja": "薄い文字と枠をくっきりさせます",
+"zh": "让浅色文字和边框更清晰"
+},
+"창 붙이기": {
+"en": "Window snapping",
+"ja": "ウィンドウのスナップ",
+"zh": "窗口贴靠"
+},
+"창을 화면 왼쪽·오른쪽 끝으로 끌면 반씩, 위로 끌면 가득 차요 (세로 모드는 위·아래 반)": {
+"en": "Drag a window to the left or right edge for half the screen, to the top to fill it (top/bottom halves in portrait)",
+"ja": "ウィンドウを左右の端へドラッグすると半分、上へで全画面(縦向きは上下半分)",
+"zh": "把窗口拖到左右边缘占半屏,拖到顶部全屏(竖屏为上下各半)"
+},
+"끌 때 투명하게": {
+"en": "See-through while dragging",
+"ja": "ドラッグ中は半透明",
+"zh": "拖动时半透明"
+},
+"창을 끄는 동안 살짝 투명해져 뒤가 보여요": {
+"en": "Windows turn slightly see-through while you drag them",
+"ja": "ドラッグ中のウィンドウが少し透けて後ろが見えます",
+"zh": "拖动窗口时会稍微透明,能看到后面"
+},
+"창 자리 잊기": {
+"en": "Forget window places",
+"ja": "ウィンドウの位置を忘れる",
+"zh": "忘记窗口位置"
+},
+"앱마다 기억한 창 위치·크기를 처음대로": {
+"en": "Resets the remembered position and size of each app's window",
+"ja": "アプリごとに覚えた位置とサイズを初期状態に",
+"zh": "重置每个应用记住的窗口位置和大小"
+},
+"창 자리를 처음대로 했어요": {
+"en": "Window places reset",
+"ja": "ウィンドウの位置を初期化しました",
+"zh": "已重置窗口位置"
+},
+"잠금 화면에서 HGAI에 묻기": {
+"en": "Ask HGAI on the lock screen",
+"ja": "ロック画面で HGAI に質問",
+"zh": "在锁屏上问 HGAI"
+},
+"시각·날짜·날씨·계산·간단한 대화만 답해요 (앱 열기·설정 바꾸기는 잠금을 풀어야 해요)": {
+"en": "Answers time, date, weather, maths and small talk only (unlock to open apps or change settings)",
+"ja": "時刻・日付・天気・計算・簡単な会話だけ答えます(アプリを開く・設定変更はロック解除後)",
+"zh": "只回答时间、日期、天气、计算和简单聊天(打开应用和更改设置需先解锁)"
+},
+"방해 금지": {
+"en": "Do not disturb",
+"ja": "おやすみモード",
+"zh": "勿扰模式"
+},
+"알림을 띄우지 않고 소리도 내지 않아요. 알림 센터에는 쌓여요": {
+"en": "No pop-ups or sounds. Notifications still collect in the notification center",
+"ja": "通知を表示せず音も鳴らしません。通知センターにはたまります",
+"zh": "不弹出也不响铃,通知仍保存在通知中心"
+},
+"밤에 방해 금지": {
+"en": "Do not disturb at night",
+"ja": "夜はおやすみモード",
+"zh": "夜间勿扰"
+},
+"22시부터 7시까지 저절로 방해 금지": {
+"en": "Automatically from 22:00 to 7:00",
+"ja": "22時から7時まで自動でおやすみモード",
+"zh": "22 点到 7 点自动开启勿扰"
+},
+"앱마다 알림": {
+"en": "Notifications per app",
+"ja": "アプリごとの通知",
+"zh": "按应用设置通知"
+},
+"전체 화면": {
+"en": "Full screen",
+"ja": "全画面",
+"zh": "全屏"
+},
+"열기": {
+"en": "Open",
+"ja": "開く",
+"zh": "打开"
+},
+"독에서 빼기": {
+"en": "Remove from dock",
+"ja": "ドックから外す",
+"zh": "从程序坞移除"
+},
+"독에 고정": {
+"en": "Pin to dock",
+"ja": "ドックに固定",
+"zh": "固定到程序坞"
+},
+"독이 가득 찼어요 (5개)": {
+"en": "The dock is full (5 apps)",
+"ja": "ドックがいっぱいです(5個)",
+"zh": "程序坞已满(5 个)"
+},
+"알림 켜기": {
+"en": "Turn on notifications",
+"ja": "通知をオン",
+"zh": "开启通知"
+},
+"알림 끄기": {
+"en": "Turn off notifications",
+"ja": "通知をオフ",
+"zh": "关闭通知"
+},
+"HGAI에게 물어보기 (지금 몇 시야?)": {
+"en": "Ask HGAI (what time is it?)",
+"ja": "HGAIに聞く(今何時?)",
+"zh": "问 HGAI(现在几点?)"
+},
+"잠금을 풀면 할 수 있어요.": {
+"en": "You can do that after unlocking.",
+"ja": "ロックを解除するとできます。",
+"zh": "解锁后才能这样做。"
+},
+"대화 기록 지우기": {
+"en": "Clear chat history",
+"ja": "会話履歴を消す",
+"zh": "清除聊天记录"
+},
+"HGAIM 받는 중… %d%%": {
+"en": "Downloading HGAIM… %d%%",
+"ja": "HGAIM をダウンロード中… %d%%",
+"zh": "正在下载 HGAIM… %d%%"
+},
+"(멈춤)": {
+"en": "(stopped)",
+"ja": "(停止)",
+"zh": "(已停止)"
+},
+"지난 대화": {
+"en": "Earlier chat",
+"ja": "以前の会話",
+"zh": "之前的对话"
+},
+"대화를 지웠어요.": {
+"en": "Chat cleared.",
+"ja": "会話を消しました。",
+"zh": "已清除对话。"
+},
+"멈추기": {
+"en": "Stop",
+"ja": "止める",
+"zh": "停止"
+},
+"+ 내 음악": {
+"en": "+ My music",
+"ja": "+ 自分の音楽",
+"zh": "+ 我的音乐"
+},
+"mp3·ogg 파일을 목록에 더해요 (목록에서 오른쪽 단추로 빼기)": {
+"en": "Adds an mp3 or ogg file to the list (right-click in the list to remove)",
+"ja": "mp3・ogg ファイルをリストに追加(リストで右クリックして削除)",
+"zh": "把 mp3 或 ogg 文件加入列表(在列表中右键移除)"
+},
+"mp3·ogg 파일만, 30MB까지 더할 수 있어요": {
+"en": "Only mp3 or ogg files up to 30 MB can be added",
+"ja": "追加できるのは 30MB までの mp3・ogg だけです",
+"zh": "只能添加 30MB 以内的 mp3 或 ogg 文件"
+},
+"내 음악": {
+"en": "My music",
+"ja": "自分の音楽",
+"zh": "我的音乐"
+},
+"그림판 그림.png": {
+"en": "Paint picture.png",
+"ja": "ペイントの絵.png",
+"zh": "画板图片.png"
+},
+"설정.json": {
+"en": "settings.json",
+"ja": "設定.json",
+"zh": "设置.json"
+},
+"기기 안의 파일 (읽기만)": {
+"en": "A file on this device (read-only)",
+"ja": "この端末のファイル(読み取り専用)",
+"zh": "设备上的文件(只读)"
+},
+"옮길 수 없어요 (같은 이름이 있거나 제 안으로)": {
+"en": "Can't move it (same name already there, or into itself)",
+"ja": "移動できません(同じ名前があるか、自分の中へ)",
+"zh": "无法移动(已有同名项目或移入自身)"
+},
+"달력": {
+"en": "Calendar",
+"ja": "カレンダー",
+"zh": "日历"
+},
+"사용 시간": {
+"en": "Screen time",
+"ja": "使用時間",
+"zh": "使用时间"
+},
+"작업 관리자": {
+"en": "Task manager",
+"ja": "タスクマネージャー",
+"zh": "任务管理器"
+},
+"자동화": {
+"en": "Automation",
+"ja": "自動化",
+"zh": "自动化"
+},
+"일": {
+"en": "Sun",
+"ja": "日",
+"zh": "日"
+},
+"월": {
+"en": "Mon",
+"ja": "月",
+"zh": "一"
+},
+"화": {
+"en": "Tue",
+"ja": "火",
+"zh": "二"
+},
+"수": {
+"en": "Wed",
+"ja": "水",
+"zh": "三"
+},
+"목": {
+"en": "Thu",
+"ja": "木",
+"zh": "四"
+},
+"금": {
+"en": "Fri",
+"ja": "金",
+"zh": "五"
+},
+"토": {
+"en": "Sat",
+"ja": "土",
+"zh": "六"
+},
+"%d년 %d월": {
+"en": "%d / %d",
+"ja": "%d年%d月",
+"zh": "%d年%d月"
+},
+"%d월 %d일": {
+"en": "%d/%d",
+"ja": "%d月%d日",
+"zh": "%d月%d日"
+},
+"일정 (시각은 비워도 돼요)": {
+"en": "Event (time is optional)",
+"ja": "予定(時刻は空でも OK)",
+"zh": "日程(时间可留空)"
+},
+"더하기": {
+"en": "Add",
+"ja": "追加",
+"zh": "添加"
+},
+"일정 없음": {
+"en": "No events",
+"ja": "予定なし",
+"zh": "没有日程"
+},
+"일정 지우기": {
+"en": "Delete event",
+"ja": "予定を消す",
+"zh": "删除日程"
+},
+"시각은 18:00처럼, 일정은 글로 적어요": {
+"en": "Write the time like 18:00 and the event as text",
+"ja": "時刻は 18:00 のように、予定は文字で",
+"zh": "时间写成 18:00 这样,日程用文字写"
+},
+"일정을 적어 주세요": {
+"en": "Write an event first",
+"ja": "予定を書いてください",
+"zh": "请先写日程"
+},
+"%s에": {
+"en": "At %s",
+"ja": "%s に",
+"zh": "%s 时"
+},
+"켤 때": {
+"en": "On start",
+"ja": "起動時",
+"zh": "开机时"
+},
+"%s 열 때": {
+"en": "When %s opens",
+"ja": "%s を開いたとき",
+"zh": "打开%s时"
+},
+"방해 금지 켜기": {
+"en": "Turn on Do not disturb",
+"ja": "おやすみモードをオン",
+"zh": "打开勿扰"
+},
+"방해 금지 끄기": {
+"en": "Turn off Do not disturb",
+"ja": "おやすみモードをオフ",
+"zh": "关闭勿扰"
+},
+"밝은 테마로": {
+"en": "Switch to light theme",
+"ja": "ライトテーマに",
+"zh": "切换到浅色主题"
+},
+"어두운 테마로": {
+"en": "Switch back to dark theme",
+"ja": "ダークテーマに",
+"zh": "切换回深色主题"
+},
+"음악 틀기": {
+"en": "Play music",
+"ja": "音楽を再生",
+"zh": "播放音乐"
+},
+"음악 멈추기": {
+"en": "Pause music",
+"ja": "音楽を止める",
+"zh": "暂停音乐"
+},
+"잠그기": {
+"en": "Lock",
+"ja": "ロック",
+"zh": "锁定"
+},
+"%s 열기": {
+"en": "Open %s",
+"ja": "%s を開く",
+"zh": "打开%s"
+},
+"알림: %s": {
+"en": "Notify: %s",
+"ja": "通知: %s",
+"zh": "通知:%s"
+},
+"5분 더": {
+"en": "5 more min",
+"ja": "あと5分",
+"zh": "再 5 分钟"
+},
+"%d시간 %d분": {
+"en": "%d h %d min",
+"ja": "%d時間%d分",
+"zh": "%d 小时 %d 分"
+},
+"1분 미만": {
+"en": "Under 1 min",
+"ja": "1分未満",
+"zh": "不到 1 分钟"
+},
+"앱·설정·파일·문자·일정 찾기": {
+"en": "Search apps, settings, files, messages, events",
+"ja": "アプリ・設定・ファイル・メッセージ・予定を検索",
+"zh": "搜索应用、设置、文件、短信、日程"
+},
+"앱": {
+"en": "App",
+"ja": "アプリ",
+"zh": "应用"
+},
+"설정에서 찾기": {
+"en": "Search in Settings",
+"ja": "設定で検索",
+"zh": "在设置中搜索"
+},
+"HGAI에게 묻기": {
+"en": "Ask HGAI",
+"ja": "HGAI に聞く",
+"zh": "问 HGAI"
+},
+"찾기": {
+"en": "Search",
+"ja": "検索",
+"zh": "搜索"
+},
+"비어 있음": {
+"en": "Empty",
+"ja": "空",
+"zh": "空"
+},
+"다가오는 일정 없음": {
+"en": "Nothing coming up",
+"ja": "これからの予定なし",
+"zh": "没有即将到来的日程"
+},
+"오늘 %s": {
+"en": "Today %s",
+"ja": "今日 %s",
+"zh": "今天 %s"
+},
+"아직 쓴 앱이 없어요": {
+"en": "No app used yet",
+"ja": "まだ使ったアプリはありません",
+"zh": "还没有使用过应用"
+},
+"앞으로 옮기기": {
+"en": "Move forward",
+"ja": "前へ移動",
+"zh": "前移"
+},
+"뒤로 옮기기": {
+"en": "Move back",
+"ja": "後ろへ移動",
+"zh": "后移"
+},
+"빼기": {
+"en": "Remove",
+"ja": "外す",
+"zh": "移除"
+},
+"오늘 많이 쓴 앱": {
+"en": "Most used today",
+"ja": "今日よく使ったアプリ",
+"zh": "今天常用的应用"
+},
+"하루 제한": {
+"en": "Daily limit",
+"ja": "1日の制限",
+"zh": "每日限制"
+},
+"제한 없음": {
+"en": "No limit",
+"ja": "制限なし",
+"zh": "不限制"
+},
+"HGAIM 내리기": {
+"en": "Unload HGAIM",
+"ja": "HGAIM を解放",
+"zh": "卸载 HGAIM"
+},
+"모델을 메모리에서 내려요 (다시 물으면 다시 불러와요)": {
+"en": "Frees the model from memory (it loads again when you ask)",
+"ja": "モデルをメモリから外します(また聞けば読み込みます)",
+"zh": "从内存卸载模型(再提问时会重新加载)"
+},
+"열린 창": {
+"en": "Open windows",
+"ja": "開いているウィンドウ",
+"zh": "已打开的窗口"
+},
+"화면 %d FPS · 메모리 %.0f MB · 켠 지 %s · HGAIM %s": {
+"en": "Screen %d FPS · Memory %.0f MB · Up %s · HGAIM %s",
+"ja": "画面 %d FPS · メモリ %.0f MB · 起動から %s · HGAIM %s",
+"zh": "画面 %d FPS · 内存 %.0f MB · 已运行 %s · HGAIM %s"
+},
+"쉬는 중": {
+"en": "idle",
+"ja": "待機中",
+"zh": "空闲"
+},
+"불러오는 중": {
+"en": "loading",
+"ja": "読み込み中",
+"zh": "加载中"
+},
+"올라와 있음": {
+"en": "loaded",
+"ja": "読み込み済み",
+"zh": "已加载"
+},
+"못 씀": {
+"en": "unavailable",
+"ja": "使えません",
+"zh": "不可用"
+},
+"앞으로": {
+"en": "Front",
+"ja": "前へ",
+"zh": "置前"
+},
+"닫기": {
+"en": "Close",
+"ja": "閉じる",
+"zh": "关闭"
+},
+"테마 팩 입히기…": {
+"en": "Apply theme pack…",
+"ja": "テーマパックを適用…",
+"zh": "应用主题包…"
+},
+"테마·강조색·바탕화면을 묶은 .zip을 불러와요": {
+"en": "Loads a .zip with a theme, accent color and wallpaper",
+"ja": "テーマ・アクセント色・壁紙をまとめた .zip を読み込みます",
+"zh": "加载包含主题、强调色和壁纸的 .zip"
+},
+"지금 모습을 테마 팩으로 저장": {
+"en": "Save current look as a theme pack",
+"ja": "今の見た目をテーマパックとして保存",
+"zh": "将当前外观保存为主题包"
+},
+"다른 기기나 친구에게 줄 수 있어요": {
+"en": "You can give it to another device or a friend",
+"ja": "別の端末や友だちに渡せます",
+"zh": "可以给其他设备或朋友"
+},
+"위젯 더 놓기": {
+"en": "More widgets",
+"ja": "ウィジェットを追加",
+"zh": "更多小组件"
+},
+"시계·날씨 아래에 2개까지 (위젯을 길게 누르면 옮기거나 빼요)": {
+"en": "Up to 2 below the clock and weather (long-press a widget to move or remove it)",
+"ja": "時計・天気の下に 2 つまで(長押しで移動・削除)",
+"zh": "时钟和天气下方最多 2 个(长按小组件可移动或移除)"
+},
+"위젯은 2개까지 더 놓을 수 있어요": {
+"en": "You can add up to 2 widgets",
+"ja": "追加できるウィジェットは 2 つまでです",
+"zh": "最多可添加 2 个小组件"
+},
+"진동": {
+"en": "Vibration",
+"ja": "バイブレーション",
+"zh": "振动"
+},
+"휴대폰에서 길게 누르기·잠금 풀기·PIN 틀림 때 살짝 떨려요": {
+"en": "On phones, buzzes lightly on long-press, unlock and a wrong PIN",
+"ja": "スマホで長押し・ロック解除・PIN 間違いのときに軽く振動",
+"zh": "在手机上长按、解锁和 PIN 错误时轻微振动"
+},
+"정한 시각에": {
+"en": "At a time",
+"ja": "決めた時刻に",
+"zh": "在指定时间"
+},
+"앱을 열 때": {
+"en": "When an app opens",
+"ja": "アプリを開いたとき",
+"zh": "打开应用时"
+},
+"규칙": {
+"en": "Rules",
+"ja": "ルール",
+"zh": "规则"
+},
+"이럴 때 → 이렇게. HGAI에게 \"밤 10시에 방해 금지 켜 줘\"라고 해도 만들어져요": {
+"en": "When this → do that. You can also tell HGAI \"turn on do not disturb at 10pm\"",
+"ja": "こんなとき → こうする。HGAI に「夜10時におやすみモードをオン」と言っても作れます",
+"zh": "当……→ 就……。也可以对 HGAI 说“晚上 10 点打开勿扰”"
+},
+"새 규칙": {
+"en": "New rule",
+"ja": "新しいルール",
+"zh": "新规则"
+},
+"만들기": {
+"en": "Create",
+"ja": "作成",
+"zh": "创建"
+},
+"시각은 22:00처럼 적어요": {
+"en": "Write the time like 22:00",
+"ja": "時刻は 22:00 のように書きます",
+"zh": "时间写成 22:00 这样"
+},
+"아직 규칙이 없어요": {
+"en": "No rules yet",
+"ja": "まだルールはありません",
+"zh": "还没有规则"
+},
+"전체 백업": {
+"en": "Full backup",
+"ja": "フルバックアップ",
+"zh": "完整备份"
+},
+"설정·파일·메모·달력·문자·HGAI 대화·그림을 파일 하나로 저장해요 (PIN·패턴, 내 음악 파일은 빼고)": {
+"en": "Saves settings, files, notes, calendar, messages, HGAI chat and pictures into one file (without PIN, pattern or your music files)",
+"ja": "設定・ファイル・メモ・カレンダー・メッセージ・HGAI の会話・絵を 1 つのファイルに保存(PIN・パターン・自分の音楽は除く)",
+"zh": "把设置、文件、备忘录、日历、短信、HGAI 对话和图片存成一个文件(不含 PIN、图案和自己的音乐)"
+},
+"백업에서 되살리기…": {
+"en": "Restore from backup…",
+"ja": "バックアップから復元…",
+"zh": "从备份恢复…"
+},
+"전체 백업 파일을 불러와 지금 것을 바꿔요": {
+"en": "Loads a full backup file and replaces what's here now",
+"ja": "フルバックアップを読み込んで今のものと置き換えます",
+"zh": "加载完整备份文件并替换当前内容"
+},
+"백업 파일이 아니에요": {
+"en": "That's not a backup file",
+"ja": "バックアップファイルではありません",
+"zh": "这不是备份文件"
+},
+"백업에서 되살렸어요 (%d묶음)": {
+"en": "Restored from backup (%d parts)",
+"ja": "バックアップから復元しました(%d 件)",
+"zh": "已从备份恢复(%d 部分)"
+},
+"테마 팩을 입혔어요: %s": {
+"en": "Theme pack applied: %s",
+"ja": "テーマパックを適用しました: %s",
+"zh": "已应用主题包:%s"
+},
+"테마 팩이 아니에요": {
+"en": "That's not a theme pack",
+"ja": "テーマパックではありません",
+"zh": "这不是主题包"
+},
+"새 메모": {
+"en": "New note",
+"ja": "新しいメモ",
+"zh": "新备忘录"
+},
+"가져오기": {
+"en": "Import",
+"ja": "取り込む",
+"zh": "导入"
+},
+"기기의 글 파일을 지금 폴더로 가져와요 (1MB까지)": {
+"en": "Brings a text file from the device into this folder (up to 1 MB)",
+"ja": "端末のテキストファイルをこのフォルダに取り込みます(1MB まで)",
+"zh": "把设备上的文本文件导入到此文件夹(最多 1MB)"
+},
+"메모로 열기": {
+"en": "Open in Notes",
+"ja": "メモで開く",
+"zh": "用备忘录打开"
+},
+"내보내기": {
+"en": "Export",
+"ja": "書き出す",
+"zh": "导出"
+},
+"바탕화면에 놓기": {
+"en": "Add to desktop",
+"ja": "デスクトップに置く",
+"zh": "放到桌面"
+},
+"바탕화면에서 빼기": {
+"en": "Remove from desktop",
+"ja": "デスクトップから外す",
+"zh": "从桌面移除"
+},
+"1MB보다 큰 파일은 가져올 수 없어요": {
+"en": "Files over 1 MB can't be imported",
+"ja": "1MB を超えるファイルは取り込めません",
+"zh": "无法导入超过 1MB 的文件"
+},
+"글 파일만 가져올 수 있어요": {
+"en": "Only text files can be imported",
+"ja": "取り込めるのはテキストファイルだけです",
+"zh": "只能导入文本文件"
+},
+"가져왔어요: %s": {
+"en": "Imported: %s",
+"ja": "取り込みました: %s",
+"zh": "已导入:%s"
+},
+"%s은 일정이 없어요.": {
+"en": "Nothing on %s.",
+"ja": "%sは予定がありません。",
+"zh": "%s没有日程。"
+},
+"%s 일정: ": {
+"en": "%s: ",
+"ja": "%sの予定: ",
+"zh": "%s的日程:"
+},
+"자동화 규칙을 만들었어요: %s": {
+"en": "Made an automation rule: %s",
+"ja": "自動化ルールを作りました: %s",
+"zh": "已创建自动化规则:%s"
+},
+"안전 모드": {
+"en": "Safe mode",
+"ja": "セーフモード",
+"zh": "安全模式"
+},
+"%s이 망가져서 처음 값으로 켰어요 (망가진 파일은 .bad로 남겼어요)": {
+"en": "The %s was damaged, so HigraOSg started with defaults (the damaged file was kept as .bad)",
+"ja": "%sが壊れていたので初期値で起動しました(壊れたファイルは .bad で残しました)",
+"zh": "%s已损坏,已用默认值启动(损坏的文件保留为 .bad)"
+},
+"파일 시스템": {
+"en": "file system",
+"ja": "ファイルシステム",
+"zh": "文件系统"
+},
+"설정 파일": {
+"en": "settings file",
+"ja": "設定ファイル",
+"zh": "设置文件"
+},
+"파일이 없어요 (옮겼거나 지웠어요)": {
+"en": "File not found (moved or deleted)",
+"ja": "ファイルがありません(移動または削除済み)",
+"zh": "找不到文件(已移动或删除)"
+},
+"오늘 정한 %s 시간을 넘었어요": {
+"en": "You're over today's %s limit",
+"ja": "今日の %s の制限時間を超えました",
+"zh": "已超过今天%s的限制"
+},
+"오늘 %s을 %s 썼어요. 잠깐 쉬어 가요": {
+"en": "You used %s for %s today. Take a short break",
+"ja": "今日は %s を %s 使いました。少し休みましょう",
+"zh": "今天已使用%s %s。休息一下吧"
+},
+"한 번 더 누르면 나가요": {
+"en": "Press again to exit",
+"ja": "もう一度押すと終了します",
+"zh": "再按一次退出"
+},
+"새 창": {
+"en": "New window",
+"ja": "新しいウィンドウ",
+"zh": "新窗口"
+},
+"바로 가기는 8개까지 놓을 수 있어요": {
+"en": "You can place up to 8 shortcuts",
+"ja": "ショートカットは 8 個まで置けます",
+"zh": "最多可放 8 个快捷方式"
+},
+"답장": {
+"en": "Reply",
+"ja": "返信",
+"zh": "回复"
+},
+"읽음": {
+"en": "Mark read",
+"ja": "既読",
+"zh": "标为已读"
+},
+"사진": {
+"en": "Photos",
+"ja": "フォト",
+"zh": "照片"
+},
+"주": {
+"en": "Week",
+"ja": "週",
+"zh": "周"
+},
+"달": {
+"en": "Month",
+"ja": "月",
+"zh": "月"
+},
+"주 보기 / 달 보기": {
+"en": "Week view / month view",
+"ja": "週表示 / 月表示",
+"zh": "周视图 / 月视图"
+},
+"되풀이": {
+"en": "Repeat",
+"ja": "繰り返し",
+"zh": "重复"
+},
+"안 함": {
+"en": "Never",
+"ja": "しない",
+"zh": "不重复"
+},
+"매일": {
+"en": "Daily",
+"ja": "毎日",
+"zh": "每天"
+},
+"매주": {
+"en": "Weekly",
+"ja": "毎週",
+"zh": "每周"
+},
+"매월": {
+"en": "Monthly",
+"ja": "毎月",
+"zh": "每月"
+},
+"매년": {
+"en": "Yearly",
+"ja": "毎年",
+"zh": "每年"
+},
+"*.txt, *.md, *.json, *.csv, *.log ; 글 파일": {
+"en": "*.txt, *.md, *.json, *.csv, *.log ; Text files",
+"ja": "*.txt, *.md, *.json, *.csv, *.log ; テキストファイル",
+"zh": "*.txt, *.md, *.json, *.csv, *.log ; 文本文件"
+},
+"날짜": {
+"en": "Date",
+"ja": "日付",
+"zh": "日期"
+},
+"크기": {
+"en": "Size",
+"ja": "サイズ",
+"zh": "大小"
+},
+"정렬": {
+"en": "Sort",
+"ja": "並べ替え",
+"zh": "排序"
+},
+"이름 바꾸기": {
+"en": "Rename",
+"ja": "名前を変更",
+"zh": "重命名"
+},
+"휴지통으로": {
+"en": "Move to trash",
+"ja": "ゴミ箱へ",
+"zh": "移到回收站"
+},
+"되살리기": {
+"en": "Restore",
+"ja": "元に戻す",
+"zh": "还原"
+},
+"바꾸기": {
+"en": "Change",
+"ja": "変更",
+"zh": "更改"
+},
+"휴지통 비우기": {
+"en": "Empty trash",
+"ja": "ゴミ箱を空にする",
+"zh": "清空回收站"
+},
+"휴지통을 비웠어요": {
+"en": "Trash emptied",
+"ja": "ゴミ箱を空にしました",
+"zh": "已清空回收站"
+},
+"30일이 지나면 저절로 비워져요": {
+"en": "Emptied automatically after 30 days",
+"ja": "30日たつと自動で空になります",
+"zh": "30天后自动清空"
+},
+"휴지통": {
+"en": "Trash",
+"ja": "ゴミ箱",
+"zh": "回收站"
+},
+"이름을 바꿀 수 없어요 (빈 이름·/ 들어감·같은 이름)": {
+"en": "Can't rename (empty, contains / or name taken)",
+"ja": "名前を変更できません (空・/ を含む・同じ名前)",
+"zh": "无法重命名 (为空、含 / 或重名)"
+},
+"이 파일은 지울 수 없어요": {
+"en": "This file can't be deleted",
+"ja": "このファイルは削除できません",
+"zh": "无法删除此文件"
+},
+"휴지통으로 옮겼어요: %s": {
+"en": "Moved to trash: %s",
+"ja": "ゴミ箱へ移動しました: %s",
+"zh": "已移到回收站: %s"
+},
+"되살렸어요: %s": {
+"en": "Restored: %s",
+"ja": "元に戻しました: %s",
+"zh": "已还原: %s"
+},
+"언제 무슨 일정인지 알려 주세요. 예: 내일 3시 치과 일정 넣어 줘": {
+"en": "Tell me when and what. e.g. add dentist tomorrow at 3pm",
+"ja": "いつ何の予定か教えてください。例: 明日3時に歯医者の予定を入れて",
+"zh": "请告诉我时间和内容。例: 明天3点加牙医日程"
+},
+"일정을 넣었어요: %s": {
+"en": "Event added: %s",
+"ja": "予定を入れました: %s",
+"zh": "已添加日程: %s"
+},
+"잠글 때": {
+"en": "When locking",
+"ja": "ロック時",
+"zh": "锁定时"
+},
+"잠금을 풀 때": {
+"en": "When unlocking",
+"ja": "ロック解除時",
+"zh": "解锁时"
+},
+"곡을 받는 중… %d%%": {
+"en": "Downloading song… %d%%",
+"ja": "曲をダウンロード中… %d%%",
+"zh": "正在下载歌曲… %d%%"
+},
+"곡을 받지 못했어요. 인터넷 연결을 확인해 주세요": {
+"en": "Couldn't download the song. Check your connection",
+"ja": "曲をダウンロードできませんでした。接続を確認してください",
+"zh": "无法下载歌曲。请检查网络连接"
+},
+"맨 위에 고정": {
+"en": "Pin to top",
+"ja": "一番上に固定",
+"zh": "置顶"
+},
+"메모 찾기": {
+"en": "Find in notes",
+"ja": "メモを検索",
+"zh": "查找备忘录"
+},
+"□ 할 일": {
+"en": "□ To-do",
+"ja": "□ ToDo",
+"zh": "□ 待办"
+},
+"이 줄을 할 일로 (앞의 □를 누르면 체크)": {
+"en": "Make this line a to-do (tap the □ to check)",
+"ja": "この行をToDoに (□を押すとチェック)",
+"zh": "将此行设为待办 (点 □ 勾选)"
+},
+"화면 돌리면 따라가기": {
+"en": "Follow screen rotation",
+"ja": "画面の回転に合わせる",
+"zh": "跟随屏幕旋转"
+},
+"휴대폰·웹에서 기기를 돌리면 가로·세로 모드를 저절로 바꿔요 (바뀔 때 열린 창은 닫혀요)": {
+"en": "On phone and web, switches landscape/portrait when you rotate (open windows close when it switches)",
+"ja": "スマホ・Webで端末を回すと横・縦モードを自動で切り替えます (切り替え時に開いたウィンドウは閉じます)",
+"zh": "在手机和网页上旋转设备时自动切换横竖模式 (切换时会关闭打开的窗口)"
+},
+"테마 팩 만들기": {
+"en": "Make a theme pack",
+"ja": "テーマパックを作る",
+"zh": "制作主题包"
+},
+"지금 테마·강조색·글자 크기·내 바탕화면·바꾼 아이콘과 효과음을 .zip 하나로 (다른 기기나 친구에게 줄 수 있어요)": {
+"en": "Your theme, accent, text size, wallpaper, custom icons and sounds in one .zip (share it with other devices or friends)",
+"ja": "今のテーマ・アクセント色・文字サイズ・壁紙・変えたアイコンと効果音を .zip ひとつに (他の端末や友達に渡せます)",
+"zh": "将当前主题、强调色、字号、壁纸、自定义图标和音效打包成一个 .zip (可分享给其他设备或朋友)"
+},
+"팩 이름": {
+"en": "Pack name",
+"ja": "パック名",
+"zh": "主题包名称"
+},
+"*.zip ; 테마 팩": {
+"en": "*.zip ; Theme pack",
+"ja": "*.zip ; テーマパック",
+"zh": "*.zip ; 主题包"
+},
+"바꾼 아이콘·효과음 지우기": {
+"en": "Remove custom icons and sounds",
+"ja": "変えたアイコン・効果音を消す",
+"zh": "移除自定义图标和音效"
+},
+"테마 팩으로 바꾼 앱 아이콘과 효과음을 기본으로 되돌려요": {
+"en": "Returns app icons and sounds changed by theme packs to the defaults",
+"ja": "テーマパックで変えたアプリアイコンと効果音を元に戻します",
+"zh": "将主题包更改的应用图标和音效恢复默认"
+},
+"아이콘과 효과음을 기본으로 되돌렸어요": {
+"en": "Icons and sounds reset to default",
+"ja": "アイコンと効果音を元に戻しました",
+"zh": "已将图标和音效恢复默认"
+},
+"글 파일 열기": {
+"en": "Open text files with",
+"ja": "テキストファイルを開くアプリ",
+"zh": "打开文本文件"
+},
+"파일 앱에서 보기": {
+"en": "View in Files",
+"ja": "ファイルアプリで見る",
+"zh": "在文件中查看"
+},
+"바탕화면 바로 가기·찾기에서 글 파일을 열 때": {
+"en": "When opening text files from desktop shortcuts or search",
+"ja": "デスクトップのショートカット・検索からテキストファイルを開くとき",
+"zh": "从桌面快捷方式或搜索打开文本文件时"
+},
+"앱마다": {
+"en": "Per app",
+"ja": "アプリごと",
+"zh": "按应用"
+},
+"데이터를 지우면 그 앱이 처음처럼 돼요 (되돌릴 수 없어요)": {
+"en": "Clearing data resets that app (can't be undone)",
+"ja": "データを消すとそのアプリは最初の状態に戻ります (元に戻せません)",
+"zh": "清除数据后该应用会恢复初始状态 (无法撤销)"
+},
+"데이터 지우기": {
+"en": "Clear data",
+"ja": "データを消去",
+"zh": "清除数据"
+},
+"%s 데이터를 지웠어요": {
+"en": "Cleared %s data",
+"ja": "%s のデータを消去しました",
+"zh": "已清除 %s 的数据"
+},
+"물어보지 않음": {
+"en": "Not asked yet",
+"ja": "まだ確認していません",
+"zh": "尚未询问"
+},
+"길게 누르기 시간": {
+"en": "Long-press time",
+"ja": "長押しの時間",
+"zh": "长按时间"
+},
+"짧게 (0.4초)": {
+"en": "Short (0.4 s)",
+"ja": "短い (0.4秒)",
+"zh": "短 (0.4秒)"
+},
+"보통 (0.5초)": {
+"en": "Normal (0.5 s)",
+"ja": "普通 (0.5秒)",
+"zh": "普通 (0.5秒)"
+},
+"길게 (0.7초)": {
+"en": "Long (0.7 s)",
+"ja": "長い (0.7秒)",
+"zh": "长 (0.7秒)"
+},
+"아이콘·바로 가기·위젯을 길게 눌러 메뉴를 열 때": {
+"en": "For opening menus by long-pressing icons, shortcuts and widgets",
+"ja": "アイコン・ショートカット・ウィジェットを長押ししてメニューを開くとき",
+"zh": "长按图标、快捷方式、小组件打开菜单时"
+},
+"평일": {
+"en": "Weekdays",
+"ja": "平日",
+"zh": "工作日"
+},
+"주말": {
+"en": "Weekends",
+"ja": "週末",
+"zh": "周末"
+},
+"앱 열기": {
+"en": "Open app",
+"ja": "アプリを開く",
+"zh": "打开应用"
+},
+"알림 보내기": {
+"en": "Send notification",
+"ja": "通知を送る",
+"zh": "发送通知"
+},
+"알림 글": {
+"en": "Notification text",
+"ja": "通知の文",
+"zh": "通知内容"
+},
+"알림 글을 적어 주세요": {
+"en": "Type the notification text",
+"ja": "通知の文を入力してください",
+"zh": "请输入通知内容"
+},
+"새 버전 확인": {
+"en": "Check for updates",
+"ja": "新しいバージョンを確認",
+"zh": "检查更新"
+},
+"하루 한 번 공개 저장소의 최신 릴리스를 보고 새 버전이 있으면 알려 줘요 (GitHub에 접속)": {
+"en": "Once a day, checks the public repo's latest release and tells you about new versions (connects to GitHub)",
+"ja": "1日1回、公開リポジトリの最新リリースを見て新しいバージョンを知らせます (GitHubに接続)",
+"zh": "每天一次查看公开仓库的最新发布，有新版本时通知 (连接 GitHub)"
+},
+"집중 모드": {
+"en": "Focus mode",
+"ja": "集中モード",
+"zh": "专注模式"
+},
+"집중하는 동안 고른 앱만 열리고 알림은 조용해요": {
+"en": "While focusing, only chosen apps open and notifications stay quiet",
+"ja": "集中中は選んだアプリだけ開き、通知は静かになります",
+"zh": "专注时只能打开所选应用，通知保持安静"
+},
+"쉬는 시간 알림": {
+"en": "Break reminder",
+"ja": "休憩のお知らせ",
+"zh": "休息提醒"
+},
+"%d분마다": {
+"en": "Every %d min",
+"ja": "%d分ごと",
+"zh": "每 %d 分钟"
+},
+"끝내기": {
+"en": "End",
+"ja": "終了",
+"zh": "结束"
+},
+"%s 남음": {
+"en": "%s left",
+"ja": "残り %s",
+"zh": "剩余 %s"
+},
+"%d번 실행": {
+"en": "ran %d times",
+"ja": "%d回実行",
+"zh": "已运行 %d 次"
+},
+"%d분 동안 계속 썼어요. 눈을 쉬어 주세요": {
+"en": "You've been on for %d min. Give your eyes a rest",
+"ja": "%d分間使い続けています。目を休めましょう",
+"zh": "已连续使用 %d 分钟。让眼睛休息一下吧"
+},
+"새 버전 %s이 나왔어요": {
+"en": "New version %s is out",
+"ja": "新しいバージョン %s が出ました",
+"zh": "新版本 %s 已发布"
+},
+"보러 가기": {
+"en": "View",
+"ja": "見に行く",
+"zh": "去看看"
+},
+"지금은 %s을(를) 열 수 없어요 (%s 남음)": {
+"en": "Can't open %s right now (%s left)",
+"ja": "今は %s を開けません (残り %s)",
+"zh": "现在无法打开 %s (剩余 %s)"
+},
+"집중 끝내기": {
+"en": "End focus",
+"ja": "集中を終える",
+"zh": "结束专注"
+},
+"집중 모드가 끝났어요": {
+"en": "Focus mode ended",
+"ja": "集中モードが終わりました",
+"zh": "专注模式已结束"
+},
+"◀ 모두": {
+"en": "◀ All",
+"ja": "◀ すべて",
+"zh": "◀ 全部"
+},
+"*.png, *.jpg, *.jpeg, *.webp ; 그림": {
+"en": "*.png, *.jpg, *.jpeg, *.webp ; Images",
+"ja": "*.png, *.jpg, *.jpeg, *.webp ; 画像",
+"zh": "*.png, *.jpg, *.jpeg, *.webp ; 图片"
+},
+"내 바탕화면": {
+"en": "My wallpaper",
+"ja": "自分の壁紙",
+"zh": "我的壁纸"
+},
+"그림판 그림": {
+"en": "Paint picture",
+"ja": "ペイントの絵",
+"zh": "画板作品"
+},
+"사진 %d장": {
+"en": "%d photos",
+"ja": "写真 %d 枚",
+"zh": "%d 张照片"
+},
+"바탕화면으로 했어요": {
+"en": "Set as wallpaper",
+"ja": "壁紙にしました",
+"zh": "已设为壁纸"
+},
+"8MB보다 큰 그림은 가져올 수 없어요": {
+"en": "Images over 8 MB can't be imported",
+"ja": "8MBより大きい画像は取り込めません",
+"zh": "无法导入超过 8 MB 的图片"
+},
+"그림 파일이 아니에요": {
+"en": "Not an image file",
+"ja": "画像ファイルではありません",
+"zh": "不是图片文件"
+},
+"기기 파일 읽기": {
+"en": "Read device files",
+"ja": "端末のファイルを読む",
+"zh": "读取设备文件"
+},
+"권한이 꺼져 있어요. 설정 › 앱에서 켤 수 있어요": {
+"en": "Permission is off. Turn it on in Settings › Apps",
+"ja": "権限がオフです。設定 › アプリでオンにできます",
+"zh": "权限已关闭。可在 设置 › 应用 中开启"
+},
+"%s에서 %s을(를) 허용할까요?": {
+"en": "Allow %s to %s?",
+"ja": "%s に %s を許可しますか?",
+"zh": "允许 %s %s 吗?"
+},
+"허용 안 함": {
+"en": "Don't allow",
+"ja": "許可しない",
+"zh": "不允许"
+},
+"허용": {
+"en": "Allow",
+"ja": "許可",
+"zh": "允许"
+},
+"할 일": {
+"en": "To-do",
+"ja": "ToDo",
+"zh": "待办"
+},
+"녹음기": {
+"en": "Recorder",
+"ja": "ボイスレコーダー",
+"zh": "录音机"
+},
+"할 일 — 누르면 끝냈어요": {
+"en": "To-do — tap to mark done",
+"ja": "ToDo — 押すと完了",
+"zh": "待办 — 点一下完成"
+},
+"*.txt, *.md, *.json, *.csv, *.log, *.png, *.jpg, *.jpeg, *.webp, *.mp3, *.ogg ; 글·그림·음악": {
+"en": "*.txt, *.md, *.json, *.csv, *.log, *.png, *.jpg, *.jpeg, *.webp, *.mp3, *.ogg ; Text, images, music",
+"ja": "*.txt, *.md, *.json, *.csv, *.log, *.png, *.jpg, *.jpeg, *.webp, *.mp3, *.ogg ; テキスト・画像・音楽",
+"zh": "*.txt, *.md, *.json, *.csv, *.log, *.png, *.jpg, *.jpeg, *.webp, *.mp3, *.ogg ; 文本、图片、音乐"
+},
+"일정·할 일도: 내일 3시 치과 일정 넣어 줘, 그거 모레로 옮겨 줘, 할 일 더해 줘 보고서, 보고서 다 했어, 오늘 어때?": {
+"en": "Events and to-dos too: add dentist tomorrow 3pm, move it to the day after, add to-do report, report done, how's my day?",
+"ja": "予定とToDoも: 明日3時に歯医者の予定を入れて、それを明後日に移して、ToDoに報告書を追加、報告書終わった、今日はどう?",
+"zh": "日程和待办也行: 明天3点加牙医日程、把它挪到后天、添加待办 报告、报告做完了、今天怎么样?"
+},
+"남은 할 일이 없어요.": {
+"en": "No to-dos left.",
+"ja": "残りのToDoはありません。",
+"zh": "没有剩余的待办。"
+},
+"할 일 %d개: ": {
+"en": "%d to-dos: ",
+"ja": "ToDo %d件: ",
+"zh": "待办 %d 项: "
+},
+"날씨 %s %d°/%d°": {
+"en": "Weather %s %d°/%d°",
+"ja": "天気 %s %d°/%d°",
+"zh": "天气 %s %d°/%d°"
+},
+"일정 %d개": {
+"en": "%d events",
+"ja": "予定 %d件",
+"zh": "日程 %d 个"
+},
+"오늘까지 할 일 %d개": {
+"en": "%d to-dos due today",
+"ja": "今日までのToDo %d件",
+"zh": "今天到期待办 %d 项"
+},
+"어제 %s 썼어요": {
+"en": "Used %s yesterday",
+"ja": "昨日は %s 使いました",
+"zh": "昨天用了 %s"
+},
+"오늘 요약: ": {
+"en": "Today: ",
+"ja": "今日のまとめ: ",
+"zh": "今日概要: "
+},
+"무엇을 찾을지 알려 주세요. 예: 우유 적은 메모 찾아 줘": {
+"en": "Tell me what to find. e.g. find notes with milk",
+"ja": "何を探すか教えてください。例: 牛乳と書いたメモを探して",
+"zh": "请告诉我要找什么。例: 找写了牛奶的备忘录"
+},
+"'%s'가 들어간 메모가 없어요.": {
+"en": "No notes contain '%s'.",
+"ja": "'%s' を含むメモはありません。",
+"zh": "没有包含\"%s\"的备忘录。"
+},
+"메모에서 찾았어요: ": {
+"en": "Found in notes: ",
+"ja": "メモで見つけました: ",
+"zh": "在备忘录中找到: "
+},
+"무슨 할 일인지 알려 주세요. 예: 내일까지 보고서 할 일 더해 줘": {
+"en": "Tell me the to-do. e.g. add to-do report by tomorrow",
+"ja": "どんなToDoか教えてください。例: 明日までに報告書をToDoに追加して",
+"zh": "请告诉我待办内容。例: 添加待办 明天前交报告"
+},
+"할 일에 넣었어요: %s": {
+"en": "Added to-do: %s",
+"ja": "ToDoに入れました: %s",
+"zh": "已添加待办: %s"
+},
+"그런 할 일을 못 찾았어요.": {
+"en": "Couldn't find that to-do.",
+"ja": "そのToDoは見つかりませんでした。",
+"zh": "找不到这个待办。"
+},
+"잘했어요! 다음은 %s이에요.": {
+"en": "Nice! Next one is %s.",
+"ja": "よくできました! 次は %s です。",
+"zh": "做得好! 下一次是 %s。"
+},
+"잘했어요! '%s'를 끝냈어요.": {
+"en": "Nice! '%s' is done.",
+"ja": "よくできました! '%s' を完了しました。",
+"zh": "做得好! \"%s\" 已完成。"
+},
+"언제로 옮길지 알려 주세요. 예: 그거 모레로 옮겨 줘": {
+"en": "Tell me when to move it. e.g. move it to the day after tomorrow",
+"ja": "いつに移すか教えてください。例: それを明後日に移して",
+"zh": "请告诉我挪到什么时候。例: 把它挪到后天"
+},
+"할 일 '%s'의 마감을 %s로 옮겼어요.": {
+"en": "Moved to-do '%s' to %s.",
+"ja": "ToDo '%s' の期限を %s に移しました。",
+"zh": "已将待办\"%s\"的截止日挪到 %s。"
+},
+"옮길 일정을 못 찾았어요. 일정 이름을 같이 말해 주세요.": {
+"en": "Couldn't find the event to move. Please say its name too.",
+"ja": "移す予定が見つかりません。予定の名前も言ってください。",
+"zh": "找不到要挪动的日程。请一起说出日程名称。"
+},
+"'%s' 일정을 %s(으)로 옮겼어요.": {
+"en": "Moved '%s' to %s.",
+"ja": "予定 '%s' を %s に移しました。",
+"zh": "已将日程\"%s\"挪到 %s。"
+},
+"할 일 '%s'를 지웠어요.": {
+"en": "Deleted to-do '%s'.",
+"ja": "ToDo '%s' を削除しました。",
+"zh": "已删除待办\"%s\"。"
+},
+"지울 일정을 못 찾았어요.": {
+"en": "Couldn't find the event to delete.",
+"ja": "削除する予定が見つかりません。",
+"zh": "找不到要删除的日程。"
+},
+"'%s' 일정을 지웠어요.": {
+"en": "Deleted event '%s'.",
+"ja": "予定 '%s' を削除しました。",
+"zh": "已删除日程\"%s\"。"
+},
+"%s 타이머를 다시 맞췄어요.": {
+"en": "Set the %s timer again.",
+"ja": "%s のタイマーをもう一度セットしました。",
+"zh": "已重新设置 %s 计时器。"
+},
+"휴지통을 비웠어요 (%d개).": {
+"en": "Emptied the trash (%d).",
+"ja": "ゴミ箱を空にしました (%d件)。",
+"zh": "已清空回收站 (%d 个)。"
+},
+"집중 모드가 켜져 있지 않아요.": {
+"en": "Focus mode isn't on.",
+"ja": "集中モードはオンではありません。",
+"zh": "专注模式未开启。"
+},
+"집중 모드를 끝냈어요.": {
+"en": "Focus mode ended.",
+"ja": "集中モードを終えました。",
+"zh": "已结束专注模式。"
+},
+"%d분 동안 집중 모드를 켰어요. 정한 앱만 열려요.": {
+"en": "Focus mode on for %d min. Only chosen apps will open.",
+"ja": "%d分間 集中モードをオンにしました。選んだアプリだけ開きます。",
+"zh": "已开启 %d 分钟专注模式。只能打开所选应用。"
+},
+"바탕화면으로 할 그림이 없어요. 사진 앱에서 그림을 가져오거나 그림판에서 그려 보세요.": {
+"en": "No picture to use. Import one in Photos or draw in Paint.",
+"ja": "壁紙にする画像がありません。フォトで取り込むかペイントで描いてみて。",
+"zh": "没有可用作壁纸的图片。请在照片中导入或在画板中画一张。"
+},
+"바탕화면을 바꿨어요.": {
+"en": "Wallpaper changed.",
+"ja": "壁紙を変えました。",
+"zh": "已更换壁纸。"
+},
+"손님 모드 끝내기": {
+"en": "End guest mode",
+"ja": "ゲストモードを終了",
+"zh": "结束访客模式"
+},
+"손님 모드": {
+"en": "Guest mode",
+"ja": "ゲストモード",
+"zh": "访客模式"
+},
+"접근성": {
+"en": "Accessibility",
+"ja": "アクセシビリティ",
+"zh": "无障碍"
+},
+"열려 있던 창 되살리기": {
+"en": "Reopen windows",
+"ja": "開いていたウィンドウを復元",
+"zh": "恢复打开的窗口"
+},
+"다시 켜면 끄기 전에 열려 있던 창을 다시 열어요 (데스크톱 자리도)": {
+"en": "Reopens the windows you had open last time (on the same desktops)",
+"ja": "次に起動したとき、前に開いていたウィンドウを開き直します (デスクトップも)",
+"zh": "重新开机时打开上次打开的窗口 (包括所在桌面)"
+},
+"위젯 크기": {
+"en": "Widget size",
+"ja": "ウィジェットのサイズ",
+"zh": "小组件大小"
+},
+"작게": {
+"en": "Small",
+"ja": "小さく",
+"zh": "小"
+},
+"크게 (세 줄)": {
+"en": "Large (3 lines)",
+"ja": "大きく (3行)",
+"zh": "大 (3 行)"
+},
+"더 놓는 위젯(음악·메모·달력·사용 시간·할 일)": {
+"en": "Extra widgets (music, notes, calendar, screen time, to-do)",
+"ja": "追加ウィジェット (音楽・メモ・カレンダー・使用時間・ToDo)",
+"zh": "额外小组件 (音乐、备忘录、日历、使用时间、待办)"
+},
+"잠금 화면 시계": {
+"en": "Lock screen clock",
+"ja": "ロック画面の時計",
+"zh": "锁屏时钟"
+},
+"가운데": {
+"en": "Center",
+"ja": "中央",
+"zh": "居中"
+},
+"왼쪽": {
+"en": "Left",
+"ja": "左",
+"zh": "左侧"
+},
+"오늘 일정·할 일 개수": {
+"en": "Today's event and to-do count",
+"ja": "今日の予定・ToDoの数",
+"zh": "今日日程和待办数量"
+},
+"잠금 화면 시계 아래에 개수만 보여요 (내용은 잠금을 풀어야 보여요)": {
+"en": "Shows only the counts under the lock screen clock (unlock to see details)",
+"ja": "ロック画面の時計の下に数だけ表示 (内容はロック解除後)",
+"zh": "仅在锁屏时钟下显示数量 (解锁后才能看到内容)"
+},
+"가장 크게": {
+"en": "Largest",
+"ja": "最大",
+"zh": "最大"
+},
+"고대비 테마 쓰기": {
+"en": "Use high-contrast theme",
+"ja": "ハイコントラストテーマを使う",
+"zh": "使用高对比度主题"
+},
+"검정 바탕에 흰 글·노란 강조 (화면 › 테마에서 바꿀 수 있어요)": {
+"en": "White text and yellow accents on black (change it in Display › Theme)",
+"ja": "黒地に白い文字・黄色の強調 (画面 › テーマで変更可)",
+"zh": "黑底白字、黄色强调 (可在 显示 › 主题 中更改)"
+},
+"움직임 줄이기": {
+"en": "Reduce motion",
+"ja": "視差効果を減らす",
+"zh": "减弱动态效果"
+},
+"창 움직임을 짧게 하고, 아이콘이 음악에 맞춰 튀거나 커지는 효과를 꺼요": {
+"en": "Shortens window motion and turns off icons bouncing to music or growing",
+"ja": "ウィンドウの動きを短くし、アイコンが音楽に合わせて跳ねたり大きくなる効果をオフ",
+"zh": "缩短窗口动画，并关闭图标随音乐跳动或放大的效果"
+},
+"키보드로 쓰기": {
+"en": "Keyboard navigation",
+"ja": "キーボードで操作",
+"zh": "键盘操作"
+},
+"단추를 Tab으로 옮겨 다니고 Enter·Space로 눌러요 (고른 단추에 테두리). 새로 여는 창부터": {
+"en": "Move between buttons with Tab, press with Enter or Space (focused button gets an outline). For newly opened windows",
+"ja": "Tabでボタンを移動しEnter・Spaceで押します (選んだボタンに枠)。新しく開くウィンドウから",
+"zh": "用 Tab 在按钮间移动，用 Enter 或空格按下 (选中按钮有边框)。从新打开的窗口起生效"
+},
+"키보드 단축키": {
+"en": "Keyboard shortcuts",
+"ja": "キーボードショートカット",
+"zh": "键盘快捷键"
+},
+"앱 목록": {
+"en": "App list",
+"ja": "アプリ一覧",
+"zh": "应用列表"
+},
+"창 닫기": {
+"en": "Close window",
+"ja": "ウィンドウを閉じる",
+"zh": "关闭窗口"
+},
+"창 왼쪽·오른쪽 반": {
+"en": "Window to left or right half",
+"ja": "ウィンドウを左・右半分に",
+"zh": "窗口放到左半或右半"
+},
+"그림 파일 열기": {
+"en": "Open image files with",
+"ja": "画像ファイルを開くアプリ",
+"zh": "打开图片文件"
+},
+"파일 앱에서 그림(png·jpg·webp)을 가져올 때. 음악 파일은 음악 앱으로 가요": {
+"en": "When importing images (png, jpg, webp) in Files. Music files go to Music",
+"ja": "ファイルアプリで画像 (png・jpg・webp) を取り込むとき。音楽ファイルは音楽アプリへ",
+"zh": "在文件中导入图片 (png、jpg、webp) 时。音乐文件会进入音乐"
+},
+"권한 기록": {
+"en": "Permission history",
+"ja": "権限の履歴",
+"zh": "权限记录"
+},
+"최근에 앱이 마이크·기기 파일을 쓴 때": {
+"en": "When apps recently used the mic or device files",
+"ja": "最近アプリがマイク・端末のファイルを使ったとき",
+"zh": "最近应用使用麦克风或设备文件的时间"
+},
+"아직 기록이 없어요": {
+"en": "No history yet",
+"ja": "まだ履歴がありません",
+"zh": "还没有记录"
+},
+"누를 때마다 켜짐 → 조용히(소리·띄우기 없이 알림 센터에만) → 꺼짐": {
+"en": "Each tap: On → Quiet (no sound or pop-up, notification center only) → Off",
+"ja": "押すたびに オン → 静か (音・ポップアップなし、通知センターのみ) → オフ",
+"zh": "每按一次: 开 → 静音 (无声音和弹窗，仅在通知中心) → 关"
+},
+"◐ 조용히": {
+"en": "◐ Quiet",
+"ja": "◐ 静か",
+"zh": "◐ 静音"
+},
+"할 일 %d개": {
+"en": "%d to-dos",
+"ja": "ToDo %d件",
+"zh": "待办 %d 项"
+},
+"지난 것 %d개": {
+"en": "%d overdue",
+"ja": "期限切れ %d件",
+"zh": "已过期 %d 项"
+},
+"할 일이 없어요": {
+"en": "No to-dos",
+"ja": "ToDoはありません",
+"zh": "没有待办"
+},
+"데스크톱": {
+"en": "Desktop",
+"ja": "デスクトップ",
+"zh": "桌面"
+},
+"데스크톱 %d": {
+"en": "Desktop %d",
+"ja": "デスクトップ %d",
+"zh": "桌面 %d"
+},
+"손님 모드예요. 나가면 손님이 만든 파일과 설정은 지워져요": {
+"en": "You're in guest mode. Files and settings made by the guest are erased on exit",
+"ja": "ゲストモードです。終了するとゲストが作ったファイルと設定は消えます",
+"zh": "这是访客模式。退出后访客创建的文件和设置都会被清除"
+},
+"손님 모드에서는 %s을(를) 열 수 없어요": {
+"en": "%s can't be opened in guest mode",
+"ja": "ゲストモードでは %s を開けません",
+"zh": "访客模式下无法打开 %s"
+},
+"마이크": {
+"en": "Microphone",
+"ja": "マイク",
+"zh": "麦克风"
+},
+"오늘 일정 %d개": {
+"en": "%d events today",
+"ja": "今日の予定 %d件",
+"zh": "今日日程 %d 个"
+},
+"다음 데스크톱으로 보내기": {
+"en": "Send to next desktop",
+"ja": "次のデスクトップへ送る",
+"zh": "移到下一个桌面"
+},
+"● 녹음": {
+"en": "● Record",
+"ja": "● 録音",
+"zh": "● 录音"
+},
+"▶ 듣기": {
+"en": "▶ Play",
+"ja": "▶ 再生",
+"zh": "▶ 播放"
+},
+"■ 멈추기": {
+"en": "■ Stop",
+"ja": "■ 停止",
+"zh": "■ 停止"
+},
+"녹음 중…": {
+"en": "Recording…",
+"ja": "録音中…",
+"zh": "录音中…"
+},
+"소리가 들어오지 않았어요. 마이크와 권한을 확인해 주세요": {
+"en": "No sound came in. Check the microphone and permission",
+"ja": "音が入りませんでした。マイクと権限を確認してください",
+"zh": "没有录到声音。请检查麦克风和权限"
+},
+"녹음": {
+"en": "Recording",
+"ja": "録音",
+"zh": "录音"
+},
+"저장하지 못했어요": {
+"en": "Couldn't save",
+"ja": "保存できませんでした",
+"zh": "无法保存"
+},
+"저장했어요: %s": {
+"en": "Saved: %s",
+"ja": "保存しました: %s",
+"zh": "已保存: %s"
+},
+"녹음이 없어요. ● 녹음을 눌러 보세요": {
+"en": "No recordings. Try ● Record",
+"ja": "録音はありません。● 録音を押してみて",
+"zh": "还没有录音。试试按 ● 录音"
+},
+"같은 이름이 있어요": {
+"en": "That name is taken",
+"ja": "同じ名前があります",
+"zh": "已有同名文件"
+},
+"오늘까지": {
+"en": "Due today",
+"ja": "今日まで",
+"zh": "今天到期"
+},
+"끝낸 것": {
+"en": "Done",
+"ja": "完了",
+"zh": "已完成"
+},
+"끝낸 것 지우기": {
+"en": "Clear done",
+"ja": "完了を削除",
+"zh": "清除已完成"
+},
+"%d개를 지웠어요": {
+"en": "Deleted %d",
+"ja": "%d件を削除しました",
+"zh": "已删除 %d 项"
+},
+"할 일 (예: 내일까지 보고서)": {
+"en": "To-do (e.g. report by tomorrow)",
+"ja": "ToDo (例: 明日までに報告書)",
+"zh": "待办 (例: 明天前交报告)"
+},
+"마감일": {
+"en": "Due date",
+"ja": "期限",
+"zh": "截止日期"
+},
+"끝냈어요": {
+"en": "Done",
+"ja": "完了",
+"zh": "完成"
+},
+"다시 할 일로": {
+"en": "Back to to-do",
+"ja": "ToDoに戻す",
+"zh": "改回待办"
+},
+"오늘까지 할 일이 없어요": {
+"en": "Nothing due today",
+"ja": "今日までのToDoはありません",
+"zh": "今天没有到期的待办"
+},
+"끝낸 것이 없어요": {
+"en": "Nothing done yet",
+"ja": "完了したものはありません",
+"zh": "还没有已完成的"
+},
+"남은 할 일 %d개": {
+"en": "%d to-dos left",
+"ja": "残りのToDo %d件",
+"zh": "剩余待办 %d 项"
+},
+"다음은 %s": {
+"en": "Next: %s",
+"ja": "次は %s",
+"zh": "下一次: %s"
+},
+"마감일은 2027-01-05처럼 적어 주세요": {
+"en": "Write the due date like 2027-01-05",
+"ja": "期限は 2027-01-05 のように入力してください",
+"zh": "截止日期请写成 2027-01-05 这样"
+},
+"(지남)": {
+"en": "(overdue)",
+"ja": "(期限切れ)",
+"zh": "(已过期)"
+},
+"어느 날까지인지 알려 주세요. 예: 크리스마스까지 며칠 남았어?": {
+"en": "Tell me which day. e.g. how many days until Christmas?",
+"ja": "どの日までか教えてください。例: クリスマスまであと何日?",
+"zh": "请告诉我是哪一天。例: 离圣诞节还有几天?"
+},
+"%s은 바로 오늘이에요!": {
+"en": "%s is today!",
+"ja": "%s は今日です!",
+"zh": "%s 就是今天!"
+},
+"%s은 %d일 지났어요.": {
+"en": "%s was %d days ago.",
+"ja": "%s は %d日前でした。",
+"zh": "%s 已经过去 %d 天了。"
+},
+"%s까지 %d일 남았어요.": {
+"en": "Until %s: %d days left.",
+"ja": "%s まであと %d日です。",
+"zh": "离 %s 还有 %d 天。"
+},
+"요일": {
+"en": "day",
+"ja": "曜日",
+"zh": "星期"
+},
+"(%d일 뒤)": {
+"en": "(in %d days)",
+"ja": "(%d日後)",
+"zh": "(%d 天后)"
+},
+"(%d일 전)": {
+"en": "(%d days ago)",
+"ja": "(%d日前)",
+"zh": "(%d 天前)"
+},
+"%d년 %d월 %d일 %s이에요.": {
+"en": "%d/%d/%d is a %s.",
+"ja": "%d年%d月%d日 %sです。",
+"zh": "是 %d年%d月%d日 %s。"
+},
+"할 일 '%s'를 %s로 미뤘어요.": {
+"en": "Postponed to-do '%s' to %s.",
+"ja": "ToDo '%s' を %s に延ばしました。",
+"zh": "已将待办\"%s\"推迟到 %s。"
+},
+"무엇을 미룰지 알려 주세요. 예: 보고서 하루 미뤄 줘": {
+"en": "Tell me what to postpone. e.g. postpone report a day",
+"ja": "何を延ばすか教えてください。例: 報告書を1日延ばして",
+"zh": "请告诉我要推迟什么。例: 报告推迟一天"
+},
+"새 앨범 이름": {
+"en": "New album name",
+"ja": "新しいアルバム名",
+"zh": "新相册名称"
+},
+"앨범 지우기": {
+"en": "Delete album",
+"ja": "アルバムを削除",
+"zh": "删除相册"
+},
+"앨범만 지우고 사진은 남아요": {
+"en": "Only the album is deleted; photos stay",
+"ja": "アルバムだけ削除し、写真は残ります",
+"zh": "只删除相册，照片会保留"
+},
+"앨범에 넣기": {
+"en": "Add to album",
+"ja": "アルバムに追加",
+"zh": "加入相册"
+},
+"이 앨범은 비어 있어요. 사진을 크게 보고 \"앨범에 넣기\"를 눌러요": {
+"en": "This album is empty. Open a photo and tap \"Add to album\"",
+"ja": "このアルバムは空です。写真を開いて「アルバムに追加」を押してください",
+"zh": "这个相册是空的。打开照片后点\"加入相册\""
+},
+"모든 사진": {
+"en": "All photos",
+"ja": "すべての写真",
+"zh": "所有照片"
+},
+"+ 새 앨범": {
+"en": "+ New album",
+"ja": "+ 新しいアルバム",
+"zh": "+ 新相册"
+},
+"'%s' 앨범에 넣었어요": {
+"en": "Added to album '%s'",
+"ja": "アルバム '%s' に追加しました",
+"zh": "已加入相册\"%s\""
+},
+"'%s' 앨범에서 뺐어요": {
+"en": "Removed from album '%s'",
+"ja": "アルバム '%s' から外しました",
+"zh": "已从相册\"%s\"移除"
+},
+"먼저 위 목록에서 \"+ 새 앨범\"으로 앨범을 만들어요": {
+"en": "First make an album with \"+ New album\" in the list above",
+"ja": "まず上の一覧の「+ 新しいアルバム」でアルバムを作ってください",
+"zh": "请先在上方列表用\"+ 新相册\"创建相册"
+},
+"메모에 붙이기": {
+"en": "Attach to note",
+"ja": "メモに貼る",
+"zh": "附到备忘录"
+},
+"그 녹음이 없어요 (지웠거나 이름을 바꿨어요)": {
+"en": "That recording is gone (deleted or renamed)",
+"ja": "その録音はありません (削除したか名前を変えました)",
+"zh": "找不到这个录音 (已删除或改名)"
+},
+"메모에 붙였어요": {
+"en": "Attached to note",
+"ja": "メモに貼りました",
+"zh": "已附到备忘录"
+},
+"메모에 붙였어요: %s": {
+"en": "Attached to note: %s",
+"ja": "メモに貼りました: %s",
+"zh": "已附到备忘录: %s"
+},
+"메모 열기": {
+"en": "Open notes",
+"ja": "メモを開く",
+"zh": "打开备忘录"
+},
+"유리 효과": {
+"en": "Glass effect",
+"ja": "ガラス効果",
+"zh": "玻璃效果"
+},
+"창·독 뒤가 흐리게 비쳐요. 화면이 느려지면 저절로 꺼지고, 움직임 줄이기를 켜면 쉬어요": {
+"en": "Windows and the dock show a blurred background. Turns off by itself if the screen gets slow, and pauses with Reduce motion",
+"ja": "ウィンドウとドックの後ろがぼかして透けます。画面が遅くなると自動でオフ、視差効果を減らすとお休み",
+"zh": "窗口和程序坞背后会模糊透出。画面变慢时会自动关闭，开启减弱动态效果时暂停"
+},
+"2027-01-05 또는 2027-01-05 09:00 (시각을 적으면 그때 알려요)": {
+"en": "2027-01-05 or 2027-01-05 09:00 (with a time, you get a reminder then)",
+"ja": "2027-01-05 または 2027-01-05 09:00 (時刻を書くとその時に通知)",
+"zh": "2027-01-05 或 2027-01-05 09:00 (写上时间会在那时提醒)"
+},
+"데스크톱 모아 보기": {
+"en": "Desktop overview",
+"ja": "デスクトップ一覧",
+"zh": "桌面总览"
+},
+"창을 다른 칸으로 끌어서 옮겨요": {
+"en": "Drag a window to another column to move it",
+"ja": "ウィンドウを別の列へドラッグして移動",
+"zh": "把窗口拖到别的栏即可移动"
+},
+"빈 데스크톱": {
+"en": "Empty desktop",
+"ja": "空のデスクトップ",
+"zh": "空桌面"
+},
+"앱 찾기": {
+"en": "Find apps",
+"ja": "アプリを検索",
+"zh": "查找应用"
+},
+"화면이 느려서 유리 효과를 껐어요 (설정 › 화면에서 다시 켤 수 있어요)": {
+"en": "The screen was slow, so the glass effect was turned off (turn it back on in Settings › Display)",
+"ja": "画面が遅いのでガラス効果をオフにしました (設定 › 画面で再びオンにできます)",
+"zh": "画面变慢，已关闭玻璃效果 (可在 设置 › 显示 中重新开启)"
+},
+"사진·그림 읽기": {
+"en": "Read photos and images",
+"ja": "写真・画像の読み取り",
+"zh": "读取照片和图片"
+},
+"기기에서 권한을 허용하지 않았어요. 휴대폰 설정 › 앱 › HigraOSg에서 켤 수 있어요": {
+"en": "The device permission was not granted. You can turn it on in phone Settings › Apps › HigraOSg",
+"ja": "端末で権限が許可されませんでした。スマホの設定 › アプリ › HigraOSg でオンにできます",
+"zh": "设备未授予权限。可在手机 设置 › 应用 › HigraOSg 中开启"
+},
+"앱·설정·파일·일정 찾기 · > 명령 · 12*3": {
+"en": "Find apps, settings, files, events · > commands · 12*3",
+"ja": "アプリ・設定・ファイル・予定を検索 · > コマンド · 12*3",
+"zh": "查找应用、设置、文件、日程 · > 命令 · 12*3"
+},
+"HGAI에게 시키기": {
+"en": "Ask HGAI to do it",
+"ja": "HGAIに頼む",
+"zh": "让 HGAI 去做"
+},
+"누르면 복사": {
+"en": "Tap to copy",
+"ja": "押すとコピー",
+"zh": "点按复制"
+},
+"계산": {
+"en": "Calculation",
+"ja": "計算",
+"zh": "计算"
+},
+"복사했어요: %s": {
+"en": "Copied: %s",
+"ja": "コピーしました: %s",
+"zh": "已复制: %s"
+},
+"할 일에 넣기": {
+"en": "Add to to-do",
+"ja": "ToDoに追加",
+"zh": "加入待办"
+},
+"명령": {
+"en": "Command",
+"ja": "コマンド",
+"zh": "命令"
+},
+"끄기": {
+"en": "off",
+"ja": "オフ",
+"zh": "关闭"
+},
+"켜기": {
+"en": "on",
+"ja": "オン",
+"zh": "开启"
+},
+"고대비 테마": {
+"en": "High-contrast theme",
+"ja": "ハイコントラストテーマ",
+"zh": "高对比度主题"
+},
+"다음 테마": {
+"en": "Next theme",
+"ja": "次のテーマ",
+"zh": "下一个主题"
+},
+"데스크톱 %d로 가기": {
+"en": "Go to desktop %d",
+"ja": "デスクトップ %d へ",
+"zh": "前往桌面 %d"
+},
+"모든 창 닫기": {
+"en": "Close all windows",
+"ja": "すべてのウィンドウを閉じる",
+"zh": "关闭所有窗口"
+},
+"집중 모드 끝내기": {
+"en": "End focus mode",
+"ja": "集中モードを終了",
+"zh": "结束专注模式"
+},
+"집중 모드 25분": {
+"en": "Focus mode 25 min",
+"ja": "集中モード 25分",
+"zh": "专注模式 25 分钟"
+},
+"바탕화면 바꾸기": {
+"en": "Change wallpaper",
+"ja": "壁紙を変える",
+"zh": "更换壁纸"
+},
+"하루 요약": {
+"en": "Daily summary",
+"ja": "今日のまとめ",
+"zh": "今日概要"
+},
+"모두 보기": {
+"en": "Show all",
+"ja": "すべて表示",
+"zh": "全部显示"
+},
+"일요일": {
+"en": "Sunday",
+"ja": "日曜日",
+"zh": "星期日"
+},
+"월요일": {
+"en": "Monday",
+"ja": "月曜日",
+"zh": "星期一"
+},
+"화요일": {
+"en": "Tuesday",
+"ja": "火曜日",
+"zh": "星期二"
+},
+"수요일": {
+"en": "Wednesday",
+"ja": "水曜日",
+"zh": "星期三"
+},
+"목요일": {
+"en": "Thursday",
+"ja": "木曜日",
+"zh": "星期四"
+},
+"금요일": {
+"en": "Friday",
+"ja": "金曜日",
+"zh": "星期五"
+},
+"토요일": {
+"en": "Saturday",
+"ja": "土曜日",
+"zh": "星期六"
+},
+"가계부": {
+"en": "Budget",
+"ja": "家計簿",
+"zh": "记账本"
+},
+"알람": {
+"en": "Alarm",
+"ja": "アラーム",
+"zh": "闹钟"
+},
+"맞춘 알람이 없어요": {
+"en": "No alarms set",
+"ja": "アラームはありません",
+"zh": "没有设置闹钟"
+},
+"맞춘 알람이 없어요.": {
+"en": "No alarms set.",
+"ja": "アラームはありません。",
+"zh": "没有设置闹钟。"
+},
+"HGAIM 받기 (약 37MB)": {
+"en": "Get HGAIM (about 37MB)",
+"ja": "HGAIM を取得 (約37MB)",
+"zh": "下载 HGAIM (约 37MB)"
+},
+"[보낸 글] ": {
+"en": "[Shared] ",
+"ja": "[共有] ",
+"zh": "[分享] "
+},
+"간단 대화 · HGAIM은 받으면 써요": {
+"en": "Simple chat · HGAIM works once downloaded",
+"ja": "簡単な会話 · HGAIM は取得すると使えます",
+"zh": "简单对话 · 下载后可用 HGAIM"
+},
+"알람 %d개: ": {
+"en": "%d alarms: ",
+"ja": "アラーム %d件: ",
+"zh": "%d 个闹钟: "
+},
+"꺼짐": {
+"en": "off",
+"ja": "オフ",
+"zh": "关"
+},
+"켜짐": {
+"en": "on",
+"ja": "オン",
+"zh": "开"
+},
+"식비": {
+"en": "Food",
+"ja": "食費",
+"zh": "餐饮"
+},
+"교통": {
+"en": "Transport",
+"ja": "交通",
+"zh": "交通"
+},
+"쇼핑": {
+"en": "Shopping",
+"ja": "買い物",
+"zh": "购物"
+},
+"생활": {
+"en": "Living",
+"ja": "生活",
+"zh": "生活"
+},
+"여가": {
+"en": "Leisure",
+"ja": "レジャー",
+"zh": "休闲"
+},
+"기타": {
+"en": "Other",
+"ja": "その他",
+"zh": "其他"
+},
+"수입": {
+"en": "Income",
+"ja": "収入",
+"zh": "收入"
+},
+"이번 달": {
+"en": "This month",
+"ja": "今月",
+"zh": "本月"
+},
+"지난달": {
+"en": "Last month",
+"ja": "先月",
+"zh": "上个月"
+},
+"%s 쓴 돈 %s, 들어온 돈 %s.": {
+"en": "%s: spent %s, received %s.",
+"ja": "%s: 支出 %s、収入 %s。",
+"zh": "%s：支出 %s，收入 %s。"
+},
+"예산이 %s 남았어요.": {
+"en": "%s of the budget left.",
+"ja": "予算が %s 残っています。",
+"zh": "预算还剩 %s。"
+},
+"예산을 %s 넘었어요.": {
+"en": "Over budget by %s.",
+"ja": "予算を %s 超えました。",
+"zh": "超出预算 %s。"
+},
+"가장 많이 쓴 곳은 %s예요.": {
+"en": "You spent the most on %s.",
+"ja": "一番多く使ったのは %s です。",
+"zh": "花得最多的是 %s。"
+},
+"얼마인지 알려 주세요. 예: 점심 8000원 썼어": {
+"en": "Tell me how much. e.g. spent 8000 won on lunch",
+"ja": "金額を教えてください。例: 昼ごはんに8000ウォン使った",
+"zh": "请告诉我金额。例: 午饭花了 8000 韩元"
+},
+"이번 달 예산이 %s 남았어요.": {
+"en": "%s of this month's budget left.",
+"ja": "今月の予算が %s 残っています。",
+"zh": "本月预算还剩 %s。"
+},
+"이번 달 예산을 %s 넘었어요.": {
+"en": "This month is over budget by %s.",
+"ja": "今月の予算を %s 超えました。",
+"zh": "本月超出预算 %s。"
+},
+"가계부에 적었어요: %s %s": {
+"en": "Added to Budget: %s %s",
+"ja": "家計簿に記録しました: %s %s",
+"zh": "已记入记账本: %s %s"
+},
+"알람 %d개를 모두 지웠어요.": {
+"en": "Deleted all %d alarms.",
+"ja": "アラーム %d件をすべて削除しました。",
+"zh": "已删除全部 %d 个闹钟。"
+},
+"몇 시 알람인지 알려 주세요. 예: 7시 알람 꺼 줘": {
+"en": "Tell me which alarm. e.g. turn off the 7 o'clock alarm",
+"ja": "何時のアラームか教えてください。例: 7時のアラームを消して",
+"zh": "请告诉我是几点的闹钟。例: 关掉 7 点的闹钟"
+},
+"%s 알람을 지웠어요.": {
+"en": "Deleted the %s alarm.",
+"ja": "%s のアラームを削除しました。",
+"zh": "已删除 %s 的闹钟。"
+},
+"%s 알람이 없어요.": {
+"en": "There is no %s alarm.",
+"ja": "%s のアラームはありません。",
+"zh": "没有 %s 的闹钟。"
+},
+"몇 시에 깨울지 알려 주세요. 예: 내일 아침 7시에 깨워 줘": {
+"en": "Tell me when to wake you. e.g. wake me at 7 tomorrow morning",
+"ja": "何時に起こすか教えてください。例: 明日の朝7時に起こして",
+"zh": "请告诉我几点叫醒你。例: 明天早上 7 点叫醒我"
+},
+"알람을 맞췄어요: %s": {
+"en": "Alarm set: %s",
+"ja": "アラームをセットしました: %s",
+"zh": "闹钟已设置: %s"
+},
+"되풀이 일정 '%s'를 찾지 못했어요.": {
+"en": "Couldn't find the repeating event '%s'.",
+"ja": "繰り返し予定「%s」が見つかりません。",
+"zh": "找不到重复日程“%s”。"
+},
+"어떤 되풀이 일정인지 알려 주세요. 예: 매주 회의 이제 안 해": {
+"en": "Tell me which repeating event. e.g. no more weekly meeting",
+"ja": "どの繰り返し予定か教えてください。例: 毎週の会議はもうやめる",
+"zh": "请告诉我是哪个重复日程。例: 每周会议不开了"
+},
+"몇 시로 바꿀지 알려 주세요. 예: 매주 회의 10시로 바꿔 줘": {
+"en": "Tell me the new time. e.g. move the weekly meeting to 10",
+"ja": "何時に変えるか教えてください。例: 毎週の会議を10時に変えて",
+"zh": "请告诉我改到几点。例: 把每周会议改到 10 点"
+},
+"되풀이 일정 '%s'를 %s로 바꿨어요.": {
+"en": "Moved the repeating event '%s' to %s.",
+"ja": "繰り返し予定「%s」を %s に変えました。",
+"zh": "已把重复日程“%s”改到 %s。"
+},
+"되풀이 일정 '%s'를 지웠어요. (%s)": {
+"en": "Deleted the repeating event '%s'. (%s)",
+"ja": "繰り返し予定「%s」を削除しました。(%s)",
+"zh": "已删除重复日程“%s”。(%s)"
+},
+"고른 글(없으면 메모 전체)을 다른 앱으로": {
+"en": "Send the selected text (or the whole note) to another app",
+"ja": "選んだ文字(なければメモ全体)を他のアプリへ",
+"zh": "把选中的文字(没有则整篇)发送到其他应用"
+},
+"휴대폰 알림": {
+"en": "Phone notifications",
+"ja": "スマホ通知",
+"zh": "手机通知"
+},
+"HigraOSg가 꺼져 있거나 뒤에 있어도 일정·할 일·알람·타이머를 휴대폰 알림으로 알려요": {
+"en": "Events, to-dos, alarms and timers come as phone notifications even when HigraOSg is closed or in the background",
+"ja": "HigraOSg が閉じていても裏にあっても、予定・やること・アラーム・タイマーをスマホ通知で知らせます",
+"zh": "即使 HigraOSg 已关闭或在后台，也会用手机通知提醒日程、待办、闹钟和计时器"
+},
+"이번 달 %s 씀": {
+"en": "%s spent this month",
+"ja": "今月 %s 使用",
+"zh": "本月已花 %s"
+},
+"예산 %s 남음": {
+"en": "%s budget left",
+"ja": "予算残り %s",
+"zh": "预算剩 %s"
+},
+"예산 %s 넘음": {
+"en": "%s over budget",
+"ja": "予算超過 %s",
+"zh": "超出预算 %s"
+},
+"들어온 돈 %s": {
+"en": "Income %s",
+"ja": "収入 %s",
+"zh": "收入 %s"
+},
+"클립보드": {
+"en": "Clipboard",
+"ja": "クリップボード",
+"zh": "剪贴板"
+},
+"창 메뉴": {
+"en": "Window menu",
+"ja": "ウィンドウメニュー",
+"zh": "窗口菜单"
+},
+"항상 위에 두기": {
+"en": "Always on top",
+"ja": "常に手前に表示",
+"zh": "始终置顶"
+},
+"화면 나누기": {
+"en": "Split screen",
+"ja": "画面分割",
+"zh": "分屏"
+},
+"다음 데스크톱으로": {
+"en": "Move to next desktop",
+"ja": "次のデスクトップへ",
+"zh": "移到下一个桌面"
+},
+"복사한 글이 없어요": {
+"en": "Nothing copied yet",
+"ja": "コピーした文字はありません",
+"zh": "还没有复制的内容"
+},
+"누르면 끄기": {
+"en": "Tap to turn off",
+"ja": "押すとオフ",
+"zh": "点按关闭"
+},
+"누르면 켜기": {
+"en": "Tap to turn on",
+"ja": "押すとオン",
+"zh": "点按开启"
+},
+"클립보드 기록": {
+"en": "Clipboard history",
+"ja": "クリップボード履歴",
+"zh": "剪贴板历史"
+},
+"한 번": {
+"en": "Once",
+"ja": "1回",
+"zh": "一次"
+},
+"%s 알람": {
+"en": "%s alarm",
+"ja": "%s のアラーム",
+"zh": "%s 闹钟"
+},
+"%d분 뒤에": {
+"en": "In %d min",
+"ja": "%d分後に",
+"zh": "%d 分钟后"
+},
+"날마다": {
+"en": "Every day",
+"ja": "毎日",
+"zh": "每天"
+},
+"금액": {
+"en": "Amount",
+"ja": "金額",
+"zh": "金额"
+},
+"내용 (예: 점심 8000원)": {
+"en": "Memo (e.g. lunch 8000)",
+"ja": "内容 (例: 昼ごはん 8000ウォン)",
+"zh": "内容 (例: 午饭 8000)"
+},
+"적기": {
+"en": "Add",
+"ja": "記録",
+"zh": "记下"
+},
+"한 달 예산": {
+"en": "Monthly budget",
+"ja": "月の予算",
+"zh": "每月预算"
+},
+"없음": {
+"en": "None",
+"ja": "なし",
+"zh": "无"
+},
+"정하기": {
+"en": "Set",
+"ja": "設定",
+"zh": "设定"
+},
+"한 달 예산을 %s으로 정했어요": {
+"en": "Monthly budget set to %s",
+"ja": "月の予算を %s にしました",
+"zh": "每月预算已设为 %s"
+},
+"한 달 예산을 없앴어요": {
+"en": "Monthly budget removed",
+"ja": "月の予算をなくしました",
+"zh": "已取消每月预算"
+},
+"금액을 적어 주세요": {
+"en": "Enter an amount",
+"ja": "金額を入力してください",
+"zh": "请输入金额"
+},
+"%s · %s 적었어요": {
+"en": "Added %s · %s",
+"ja": "%s · %s を記録しました",
+"zh": "已记下 %s · %s"
+},
+"쓴 돈 %s": {
+"en": "Spent %s",
+"ja": "支出 %s",
+"zh": "支出 %s"
+},
+"이 달에 적은 것이 없어요": {
+"en": "Nothing recorded this month",
+"ja": "この月の記録はありません",
+"zh": "这个月没有记录"
+},
+"%d월": {
+"en": "Month %d",
+"ja": "%d月",
+"zh": "%d月"
+},
+"♥ 묻기": {
+"en": "♥ Ask",
+"ja": "♥ 質問",
+"zh": "♥ 提问"
+},
+"HGAI에게 이 앱 내용으로 묻기": {
+"en": "Ask HGAI about this app's contents",
+"ja": "このアプリの内容について HGAI に聞く",
+"zh": "就本应用内容问 HGAI"
+},
+"예: 이거 요약해 줘": {
+"en": "e.g. summarize this",
+"ja": "例: これを要約して",
+"zh": "例: 总结一下"
+},
+"예: 오늘 거 뭐 있어?": {
+"en": "e.g. what's for today?",
+"ja": "例: 今日は何がある?",
+"zh": "例: 今天有什么?"
+},
+"예: 이번 달 얼마 썼어?": {
+"en": "e.g. how much did I spend this month?",
+"ja": "例: 今月いくら使った?",
+"zh": "例: 这个月花了多少?"
+},
+"비어 있어서 요약할 게 없어요.": {
+"en": "It's empty, so there's nothing to summarize.",
+"ja": "空なので要約するものがありません。",
+"zh": "内容为空，没有可总结的。"
+},
+"%d줄이에요.": {
+"en": "%d lines.",
+"ja": "%d行です。",
+"zh": "共 %d 行。"
+},
+"안 한 일 %d개.": {
+"en": "%d to-dos left.",
+"ja": "未完了 %d件。",
+"zh": "未完成 %d 项。"
+},
+"자주 나온 말: %s.": {
+"en": "Frequent words: %s.",
+"ja": "よく出る言葉: %s。",
+"zh": "常见词: %s。"
+},
+"처음: %s": {
+"en": "Starts with: %s",
+"ja": "最初: %s",
+"zh": "开头: %s"
+},
+"%d글자예요.": {
+"en": "%d characters.",
+"ja": "%d文字です。",
+"zh": "共 %d 个字。"
+},
+"그건 HGAI 앱에서 물어봐 주세요.": {
+"en": "Please ask that in the HGAI app.",
+"ja": "それは HGAI アプリで聞いてください。",
+"zh": "这个请在 HGAI 应用里问。"
+},
+"이번 달 예산 %s을 넘었어요": {
+"en": "Over this month's budget of %s",
+"ja": "今月の予算 %s を超えました",
+"zh": "已超出本月预算 %s"
+},
+"이번 달 예산의 80%%를 썼어요 (%s 남음)": {
+"en": "Used 80%% of this month's budget (%s left)",
+"ja": "今月の予算の80%%を使いました (残り %s)",
+"zh": "已用掉本月预算的 80%% (剩 %s)"
+},
+"여기에 놓기": {
+"en": "Drop here",
+"ja": "ここにドロップ",
+"zh": "拖放到这里"
+},
+"할 일로": {
+"en": "To to-do",
+"ja": "やることへ",
+"zh": "转为待办"
+},
+"복사": {
+"en": "Copy",
+"ja": "コピー",
+"zh": "复制"
+},
+"사진에 넣기": {
+"en": "Add to Photos",
+"ja": "写真に追加",
+"zh": "添加到照片"
+},
+"문자: %s": {
+"en": "Message: %s",
+"ja": "メッセージ: %s",
+"zh": "短信: %s"
+},
+"문자로 보냈어요": {
+"en": "Sent as a message",
+"ja": "メッセージで送りました",
+"zh": "已作为短信发送"
+},
+"메모로 열었어요": {
+"en": "Opened in Notes",
+"ja": "メモで開きました",
+"zh": "已在便签中打开"
+},
+"복사했어요": {
+"en": "Copied",
+"ja": "コピーしました",
+"zh": "已复制"
+},
+"HGAI에게 보냈어요": {
+"en": "Sent to HGAI",
+"ja": "HGAI に送りました",
+"zh": "已发送给 HGAI"
+},
+"사진에 넣었어요": {
+"en": "Added to Photos",
+"ja": "写真に追加しました",
+"zh": "已添加到照片"
+},
+"보내지 못했어요": {
+"en": "Couldn't send",
+"ja": "送れませんでした",
+"zh": "发送失败"
+},
+"일기": {
+"en": "Diary",
+"ja": "日記",
+"zh": "日记"
+},
+"고정 지출 (매달 저절로 적힘)": {
+"en": "Fixed expenses (added every month)",
+"ja": "固定支出(毎月自動で記入)",
+"zh": "固定支出(每月自动记入)"
+},
+"%d일 %s %s": {
+"en": "Day %d %s %s",
+"ja": "%d日 %s %s",
+"zh": "%d 日 %s %s"
+},
+"폴더": {
+"en": "Folder",
+"ja": "フォルダ",
+"zh": "文件夹"
+},
+"최근": {
+"en": "Recent",
+"ja": "最近",
+"zh": "最近"
+},
+"☆ 즐겨찾기": {
+"en": "☆ Favorite",
+"ja": "☆ お気に入り",
+"zh": "☆ 收藏"
+},
+"고르기": {
+"en": "Select",
+"ja": "選択",
+"zh": "选择"
+},
+"여러 파일을 골라 한 번에 옮기기·지우기·보내기": {
+"en": "Pick several files to move, delete or send at once",
+"ja": "複数のファイルを選んでまとめて移動・削除・送信",
+"zh": "选择多个文件一次移动、删除或发送"
+},
+"옮기기": {
+"en": "Move",
+"ja": "移動",
+"zh": "移动"
+},
+"즐겨찾기": {
+"en": "Favorites",
+"ja": "お気に入り",
+"zh": "收藏"
+},
+"최근 연 파일이 없어요": {
+"en": "No recently opened files",
+"ja": "最近開いたファイルはありません",
+"zh": "没有最近打开的文件"
+},
+"☆을 눌러 즐겨찾기에 넣어요": {
+"en": "Press ☆ to add favorites",
+"ja": "☆ を押してお気に入りに追加",
+"zh": "点 ☆ 加入收藏"
+},
+"가져온 사진이 없어요": {
+"en": "No imported photos",
+"ja": "取り込んだ写真はありません",
+"zh": "没有导入的照片"
+},
+"%d개를 옮겼어요": {
+"en": "Moved %d items",
+"ja": "%d 個を移動しました",
+"zh": "已移动 %d 项"
+},
+"%d개를 휴지통으로 옮겼어요": {
+"en": "Moved %d items to the trash",
+"ja": "%d 個をゴミ箱に移動しました",
+"zh": "已将 %d 项移到回收站"
+},
+"파일 %d개": {
+"en": "%d files",
+"ja": "ファイル %d 個",
+"zh": "%d 个文件"
+},
+"일정": {
+"en": "Events",
+"ja": "予定",
+"zh": "日程"
+},
+"할일": {
+"en": "To-dos",
+"ja": "やること",
+"zh": "待办"
+},
+"돈": {
+"en": "Money",
+"ja": "お金",
+"zh": "钱"
+},
+"날씨는 날씨 앱을 열면 받아요": {
+"en": "Open the Weather app to get the weather",
+"ja": "天気は天気アプリを開くと取得します",
+"zh": "打开天气应用即可获取天气"
+},
+"달력 열기": {
+"en": "Open Calendar",
+"ja": "カレンダーを開く",
+"zh": "打开日历"
+},
+"알람 %d개": {
+"en": "%d alarms",
+"ja": "アラーム %d 件",
+"zh": "%d 个闹钟"
+},
+"알람 다 끄기": {
+"en": "Turn off all alarms",
+"ja": "アラームを全部オフ",
+"zh": "关闭所有闹钟"
+},
+"가계부 열기": {
+"en": "Open Budget",
+"ja": "家計簿を開く",
+"zh": "打开记账"
+},
+"이번 주 생일: %s": {
+"en": "Birthdays this week: %s",
+"ja": "今週の誕生日: %s",
+"zh": "本周生日: %s"
+},
+"'%s' 루틴에 할 것이 없어요.": {
+"en": "The '%s' routine has nothing in it.",
+"ja": "「%s」ルーティンには何もありません。",
+"zh": "“%s”例程里没有内容。"
+},
+"%s 루틴: ": {
+"en": "%s routine: ",
+"ja": "%s ルーティン: ",
+"zh": "%s 例程: "
+},
+"놓친 알림이 없어요": {
+"en": "No missed notifications",
+"ja": "見逃した通知はありません",
+"zh": "没有错过的通知"
+},
+"놓친 알림 %d개": {
+"en": "%d missed notifications",
+"ja": "見逃した通知 %d 件",
+"zh": "错过的通知 %d 条"
+},
+"알림 센터 열기": {
+"en": "Open notification center",
+"ja": "通知センターを開く",
+"zh": "打开通知中心"
+},
+"마지막: %s — %s": {
+"en": "Latest: %s — %s",
+"ja": "最後: %s — %s",
+"zh": "最新: %s — %s"
+},
+"루틴이 없어요. 예: 아침 루틴 만들어 줘 날씨 일정 할 일": {
+"en": "No routines. e.g. make a morning routine with weather, events, to-dos",
+"ja": "ルーティンがありません。例: 朝のルーティンを作って 天気 予定 やること",
+"zh": "没有例程。例: 做一个早晨例程 天气 日程 待办"
+},
+"루틴: %s": {
+"en": "Routines: %s",
+"ja": "ルーティン: %s",
+"zh": "例程: %s"
+},
+"루틴 이름을 알려 주세요. 예: 아침 루틴 만들어 줘 날씨 일정 할 일": {
+"en": "Tell me the routine's name. e.g. make a morning routine with weather, events, to-dos",
+"ja": "ルーティンの名前を教えてください。例: 朝のルーティンを作って 天気 予定 やること",
+"zh": "请告诉我例程名称。例: 做一个早晨例程 天气 日程 待办"
+},
+"무엇을 넣을지 알려 주세요: 날씨·일정·할 일·알람·가계부·생일·알림": {
+"en": "Tell me what to include: weather, events, to-dos, alarms, budget, birthdays, notifications",
+"ja": "何を入れるか教えてください: 天気・予定・やること・アラーム・家計簿・誕生日・通知",
+"zh": "请告诉我要包含什么: 天气、日程、待办、闹钟、记账、生日、通知"
+},
+"'%s' 루틴을 만들었어요: %s": {
+"en": "Made the '%s' routine: %s",
+"ja": "「%s」ルーティンを作りました: %s",
+"zh": "已创建“%s”例程: %s"
+},
+"'%s' 루틴이 없어요.": {
+"en": "There's no '%s' routine.",
+"ja": "「%s」ルーティンはありません。",
+"zh": "没有“%s”例程。"
+},
+"'%s' 루틴을 지웠어요.": {
+"en": "Deleted the '%s' routine.",
+"ja": "「%s」ルーティンを消しました。",
+"zh": "已删除“%s”例程。"
+},
+"'%s' 루틴이 없어요. 있는 루틴: %s": {
+"en": "There's no '%s' routine. Routines: %s",
+"ja": "「%s」ルーティンはありません。あるもの: %s",
+"zh": "没有“%s”例程。现有例程: %s"
+},
+"이번 달은 %s, 지난달은 %s 썼어요. %s 더 썼어요.": {
+"en": "You spent %s this month and %s last month: %s more.",
+"ja": "今月は %s、先月は %s 使いました。%s 多く使いました。",
+"zh": "本月花了 %s,上月花了 %s,多花了 %s。"
+},
+"이번 달은 %s, 지난달은 %s 썼어요. %s 덜 썼어요.": {
+"en": "You spent %s this month and %s last month: %s less.",
+"ja": "今月は %s、先月は %s 使いました。%s 少なく使いました。",
+"zh": "本月花了 %s,上月花了 %s,少花了 %s。"
+},
+"이번 달과 지난달 모두 %s 썼어요.": {
+"en": "You spent %s both this month and last month.",
+"ja": "今月も先月も %s 使いました。",
+"zh": "本月和上月都花了 %s。"
+},
+"고정 지출": {
+"en": "Fixed expense",
+"ja": "固定支出",
+"zh": "固定支出"
+},
+"고정 지출이 없어요. 예: 매달 25일 월세 50만원 나가": {
+"en": "No fixed expenses. e.g. rent 500,000 won goes out on the 25th every month",
+"ja": "固定支出はありません。例: 毎月25日に家賃50万ウォン",
+"zh": "没有固定支出。例: 每月 25 日房租 50 万韩元"
+},
+"고정 지출: %s": {
+"en": "Fixed expenses: %s",
+"ja": "固定支出: %s",
+"zh": "固定支出: %s"
+},
+"고정 지출 '%s'를 지웠어요.": {
+"en": "Deleted the fixed expense '%s'.",
+"ja": "固定支出「%s」を消しました。",
+"zh": "已删除固定支出“%s”。"
+},
+"어떤 고정 지출인지 알려 주세요.": {
+"en": "Tell me which fixed expense.",
+"ja": "どの固定支出か教えてください。",
+"zh": "请告诉我是哪项固定支出。"
+},
+"며칠에 얼마인지 알려 주세요. 예: 매달 25일 월세 50만원 나가": {
+"en": "Tell me the day and amount. e.g. rent 500,000 won goes out on the 25th every month",
+"ja": "何日にいくらか教えてください。例: 毎月25日に家賃50万ウォン",
+"zh": "请告诉我日期和金额。例: 每月 25 日房租 50 万韩元"
+},
+"매달 %d일에 %s %s를 가계부에 적을게요.": {
+"en": "On day %d of every month I'll add %s %s to the budget.",
+"ja": "毎月 %d 日に %s %s を家計簿に記入します。",
+"zh": "每月 %d 日会把 %s %s 记入账本。"
+},
+"'%s' 연락처가 없어요.": {
+"en": "No contact '%s'.",
+"ja": "「%s」の連絡先はありません。",
+"zh": "没有“%s”的联系人。"
+},
+"전화하기": {
+"en": "Call",
+"ja": "電話する",
+"zh": "打电话"
+},
+"문자 보내기": {
+"en": "Send message",
+"ja": "メッセージを送る",
+"zh": "发短信"
+},
+"한 달 안에 생일인 사람이 없어요.": {
+"en": "No birthdays in the next month.",
+"ja": "1か月以内に誕生日の人はいません。",
+"zh": "一个月内没有人过生日。"
+},
+"다가오는 생일: %s": {
+"en": "Upcoming birthdays: %s",
+"ja": "近づく誕生日: %s",
+"zh": "即将到来的生日: %s"
+},
+"일기 열기": {
+"en": "Open Diary",
+"ja": "日記を開く",
+"zh": "打开日记"
+},
+"오늘 일기에 적었어요: %s": {
+"en": "Added to today's diary: %s",
+"ja": "今日の日記に書きました: %s",
+"zh": "已写入今天的日记: %s"
+},
+"↻ 돌리기": {
+"en": "↻ Rotate",
+"ja": "↻ 回転",
+"zh": "↻ 旋转"
+},
+"⇆ 뒤집기": {
+"en": "⇆ Flip",
+"ja": "⇆ 反転",
+"zh": "⇆ 翻转"
+},
+"밝게": {
+"en": "Brighter",
+"ja": "明るく",
+"zh": "调亮"
+},
+"어둡게": {
+"en": "Darker",
+"ja": "暗く",
+"zh": "调暗"
+},
+"흑백": {
+"en": "Black & white",
+"ja": "白黒",
+"zh": "黑白"
+},
+"□ 정사각형으로 자르기": {
+"en": "□ Crop to square",
+"ja": "□ 正方形に切り抜く",
+"zh": "□ 裁成正方形"
+},
+"가장자리 자르기": {
+"en": "Trim edges",
+"ja": "端を切る",
+"zh": "裁掉边缘"
+},
+"편집": {
+"en": "Edit",
+"ja": "編集",
+"zh": "编辑"
+},
+"새 사진으로 저장": {
+"en": "Save as new photo",
+"ja": "新しい写真として保存",
+"zh": "另存为新照片"
+},
+"편집: %s": {
+"en": "Editing: %s",
+"ja": "編集: %s",
+"zh": "编辑: %s"
+},
+" 편집": {
+"en": " edited",
+"ja": " 編集",
+"zh": " 编辑"
+},
+"새 사진으로 저장했어요: %s": {
+"en": "Saved as a new photo: %s",
+"ja": "新しい写真として保存しました: %s",
+"zh": "已另存为新照片: %s"
+},
+"사용자 바꾸기": {
+"en": "Switch user",
+"ja": "ユーザー切り替え",
+"zh": "切换用户"
+},
+"사용자 프로필 여러 명 바꾸기 더하기": {
+"en": "Users profiles multiple switch add",
+"ja": "ユーザー プロフィール 複数 切り替え 追加",
+"zh": "用户 资料 多个 切换 添加"
+},
+"사람마다 설정·메모·달력·할 일·가계부·일기·연락처를 따로 써요 (사진·음악·녹음·문자는 함께). 3명까지, 전원 메뉴에서 바꿔요": {
+"en": "Each person has their own settings, notes, calendar, to-dos, budget, diary and contacts (photos, music, recordings and messages are shared). Up to 3; switch from the power menu",
+"ja": "人ごとに設定・メモ・カレンダー・やること・家計簿・日記・連絡先を分けます(写真・音楽・録音・メッセージは共有)。3人まで、電源メニューで切り替え",
+"zh": "每个人分开使用设置、便签、日历、待办、记账、日记和联系人(照片、音乐、录音、短信共用)。最多 3 人,在电源菜单中切换"
+},
+"새 사용자 이름": {
+"en": "New user's name",
+"ja": "新しいユーザー名",
+"zh": "新用户名"
+},
+"사용자를 지웠어요": {
+"en": "User removed",
+"ja": "ユーザーを削除しました",
+"zh": "已删除用户"
+},
+"이름을 적어 주세요 (3명까지, 손님 모드에서는 안 돼요)": {
+"en": "Enter a name (up to 3 users, not in guest mode)",
+"ja": "名前を入力してください(3人まで、ゲストモードでは不可)",
+"zh": "请输入名字(最多 3 人,访客模式下不可用)"
+},
+"사용자를 더했어요: %s": {
+"en": "User added: %s",
+"ja": "ユーザーを追加しました: %s",
+"zh": "已添加用户: %s"
+},
+"HigraOSg가 꺼져 있거나 뒤에 있어도 일정·할 일·알람·타이머를 휴대폰 알림으로 알려요. 휴대폰을 다시 켜도 남아요": {
+"en": "Events, to-dos, alarms and timers notify you on the phone even when HigraOSg is closed or in the background. They survive a restart",
+"ja": "HigraOSg が閉じていても予定・やること・アラーム・タイマーをスマホの通知で知らせます。再起動しても残ります",
+"zh": "即使 HigraOSg 关闭或在后台,也会用手机通知提醒日程、待办、闹钟和计时器。重启手机后仍保留"
+},
+"정확한 알람 허용 알람 늦음": {
+"en": "Exact alarms allow late alarms",
+"ja": "正確なアラーム 許可 遅れ",
+"zh": "精确闹钟 允许 延迟"
+},
+"정확한 알람": {
+"en": "Exact alarms",
+"ja": "正確なアラーム",
+"zh": "精确闹钟"
+},
+"허용하러 가기": {
+"en": "Go allow",
+"ja": "許可しに行く",
+"zh": "去允许"
+},
+"허용하지 않으면 휴대폰 알림이 몇 분 늦을 수 있어요": {
+"en": "Without it, phone notifications may be a few minutes late",
+"ja": "許可しないとスマホの通知が数分遅れることがあります",
+"zh": "不允许的话手机通知可能会晚几分钟"
+},
+"저장 공간 용량 지우기 정리": {
+"en": "Storage space usage clear clean",
+"ja": "ストレージ 容量 削除 整理",
+"zh": "存储 空间 清除 整理"
+},
+"저장 공간": {
+"en": "Storage",
+"ja": "ストレージ",
+"zh": "存储空间"
+},
+"다시 재기": {
+"en": "Measure again",
+"ja": "もう一度測る",
+"zh": "重新计算"
+},
+"백업 비밀번호 잠그기 암호": {
+"en": "Backup password lock encrypt",
+"ja": "バックアップ パスワード ロック 暗号",
+"zh": "备份 密码 加密"
+},
+"백업 비밀번호": {
+"en": "Backup password",
+"ja": "バックアップのパスワード",
+"zh": "备份密码"
+},
+"비우면 잠그지 않음": {
+"en": "Leave empty for no lock",
+"ja": "空欄ならロックしない",
+"zh": "留空则不加密"
+},
+"적으면 전체 백업을 이 비밀번호로 잠가요 (AES-256). 되살릴 때도 같은 비밀번호를 적어요. 잊으면 열 수 없어요": {
+"en": "If set, full backups are locked with this password (AES-256). Enter the same password to restore. If you forget it, the backup can't be opened",
+"ja": "入力すると全体バックアップをこのパスワードでロックします(AES-256)。復元時も同じパスワードを入力します。忘れると開けません",
+"zh": "填写后,完整备份会用这个密码加密(AES-256)。恢复时也要输入同一密码。忘记就无法打开"
+},
+"모두 %s": {
+"en": "Total %s",
+"ja": "合計 %s",
+"zh": "共 %s"
+},
+"%s 비웠어요": {
+"en": "Freed %s",
+"ja": "%s 空けました",
+"zh": "已释放 %s"
+},
+"추천: '%s'를 지우면 %s 비워져요": {
+"en": "Tip: clearing '%s' frees %s",
+"ja": "おすすめ: 「%s」を消すと %s 空きます",
+"zh": "建议: 清除“%s”可释放 %s"
+},
+"잠긴 백업이에요. 백업 비밀번호 칸에 비밀번호를 적고 다시 불러와요": {
+"en": "This backup is locked. Enter the password in the backup password box and load it again",
+"ja": "ロックされたバックアップです。バックアップのパスワード欄に入力してもう一度読み込んでください",
+"zh": "这是加密备份。请在备份密码栏输入密码后重新载入"
+},
+"비밀번호가 틀렸거나 백업 파일이 망가졌어요": {
+"en": "Wrong password, or the backup file is damaged",
+"ja": "パスワードが違うか、バックアップファイルが壊れています",
+"zh": "密码错误,或备份文件已损坏"
+},
+"인터넷": {
+"en": "Internet",
+"ja": "インターネット",
+"zh": "互联网"
+},
+"오프라인이라 받을 수 없어요. 인터넷이 되면 다시 해 봐요": {
+"en": "You're offline, so it can't be downloaded. Try again when you're online",
+"ja": "オフラインなのでダウンロードできません。インターネットにつながったらもう一度",
+"zh": "当前离线,无法下载。联网后再试"
+},
+"사용자 더하기…": {
+"en": "Add user…",
+"ja": "ユーザーを追加…",
+"zh": "添加用户…"
+},
+"%s(으)로 바꿨어요": {
+"en": "Switched to %s",
+"ja": "%s に切り替えました",
+"zh": "已切换到 %s"
+},
+"알림에서 끝낸 할 일을 표시했어요": {
+"en": "Marked to-dos you finished from notifications",
+"ja": "通知で完了したやることをチェックしました",
+"zh": "已勾选在通知中完成的待办"
+},
+"이 둘을 묶음으로 저장": {
+"en": "Save these two as a group",
+"ja": "この2つをグループとして保存",
+"zh": "将这两个保存为组合"
+},
+"작은 창으로": {
+"en": "To mini window",
+"ja": "ミニウィンドウに",
+"zh": "变成小窗"
+},
+"묶음 열기: %s": {
+"en": "Open group: %s",
+"ja": "グループを開く: %s",
+"zh": "打开组合: %s"
+},
+"작은 창: 음악": {
+"en": "Mini window: Music",
+"ja": "ミニウィンドウ: 音楽",
+"zh": "小窗: 音乐"
+},
+"작은 창: 시계": {
+"en": "Mini window: Clock",
+"ja": "ミニウィンドウ: 時計",
+"zh": "小窗: 时钟"
+},
+"단축키 안내": {
+"en": "Keyboard shortcuts",
+"ja": "ショートカット一覧",
+"zh": "快捷键说明"
+},
+"사용자 바꾸기: %s": {
+"en": "Switch user: %s",
+"ja": "ユーザー切り替え: %s",
+"zh": "切换用户: %s"
+},
+"아침": {
+"en": "Morning",
+"ja": "朝",
+"zh": "早晨"
+},
+"저녁": {
+"en": "Evening",
+"ja": "夜",
+"zh": "晚上"
+},
+"나": {
+"en": "Me",
+"ja": "自分",
+"zh": "我"
+},
+"묶음으로 저장했어요. 명령 막대(Ctrl+/)에서 열 수 있어요": {
+"en": "Saved as a group. Open it from the command bar (Ctrl+/)",
+"ja": "グループとして保存しました。コマンドバー(Ctrl+/)から開けます",
+"zh": "已保存为组合,可在命令栏(Ctrl+/)打开"
+},
+"이름·번호 찾기": {
+"en": "Search name or number",
+"ja": "名前・番号を検索",
+"zh": "搜索姓名或号码"
+},
+"생일 (MM-DD)": {
+"en": "Birthday (MM-DD)",
+"ja": "誕生日 (MM-DD)",
+"zh": "生日 (MM-DD)"
+},
+"손님 모드에서는 연락처를 더할 수 없어요": {
+"en": "Contacts can't be added in guest mode",
+"ja": "ゲストモードでは連絡先を追加できません",
+"zh": "访客模式下不能添加联系人"
+},
+"생일은 3-15처럼 월-일로 적어 주세요": {
+"en": "Write the birthday as month-day, like 3-15",
+"ja": "誕生日は 3-15 のように月-日で入力してください",
+"zh": "生日请写成月-日,例如 3-15"
+},
+"이름과 번호를 적어 주세요": {
+"en": "Enter a name and number",
+"ja": "名前と番号を入力してください",
+"zh": "请输入姓名和号码"
+},
+"더했어요: %s": {
+"en": "Added: %s",
+"ja": "追加しました: %s",
+"zh": "已添加: %s"
+},
+"연락처가 없어요": {
+"en": "No contacts",
+"ja": "連絡先がありません",
+"zh": "没有联系人"
+},
+"다가오는 생일": {
+"en": "Upcoming birthdays",
+"ja": "近づく誕生日",
+"zh": "即将到来的生日"
+},
+"가상 연락처 (답장을 해요)": {
+"en": "Virtual contact (replies)",
+"ja": "仮想の連絡先(返信します)",
+"zh": "虚拟联系人(会回复)"
+},
+"◀ 목록": {
+"en": "◀ List",
+"ja": "◀ 一覧",
+"zh": "◀ 列表"
+},
+"지웠어요": {
+"en": "Deleted",
+"ja": "消しました",
+"zh": "已删除"
+},
+"오늘 있었던 일을 적어요": {
+"en": "Write about your day",
+"ja": "今日あったことを書きましょう",
+"zh": "写下今天发生的事"
+},
+"한 달 요약": {
+"en": "Month summary",
+"ja": "1か月のまとめ",
+"zh": "月度总结"
+},
+"생일: %s": {
+"en": "Birthday: %s",
+"ja": "誕生日: %s",
+"zh": "生日: %s"
+},
+"아주 좋음": {
+"en": "Great",
+"ja": "とても良い",
+"zh": "非常好"
+},
+"좋음": {
+"en": "Good",
+"ja": "良い",
+"zh": "好"
+},
+"별로": {
+"en": "Meh",
+"ja": "いまいち",
+"zh": "一般般"
+},
+"힘듦": {
+"en": "Hard",
+"ja": "つらい",
+"zh": "辛苦"
+},
+"이 달에 쓴 일기가 없어요.": {
+"en": "No diary entries this month.",
+"ja": "今月の日記はありません。",
+"zh": "这个月没有写日记。"
+},
+"%d일 썼어요. 가장 많은 기분은 '%s'(%d일)이에요.": {
+"en": "You wrote on %d days. Most common mood: '%s' (%d days).",
+"ja": "%d 日書きました。一番多い気分は「%s」(%d 日)です。",
+"zh": "写了 %d 天。最常见的心情是“%s”(%d 天)。"
+},
+"자주 쓴 말: %s.": {
+"en": "Frequent words: %s.",
+"ja": "よく書いた言葉: %s。",
+"zh": "常写的词: %s。"
+},
+"가장 좋았던 날: %s.": {
+"en": "Best day: %s.",
+"ja": "一番良かった日: %s。",
+"zh": "最好的一天: %s。"
+},
+"힘든 날이 많았네요. 푹 쉬어요.": {
+"en": "Lots of hard days. Get some good rest.",
+"ja": "つらい日が多かったですね。ゆっくり休んでください。",
+"zh": "辛苦的日子不少,好好休息吧。"
+},
+"재생 중": {
+"en": "Playing",
+"ja": "再生中",
+"zh": "播放中"
+},
+"멈춤": {
+"en": "Paused",
+"ja": "停止中",
+"zh": "已暂停"
+},
+"런처 열기·닫기": {
+"en": "Open or close the launcher",
+"ja": "ランチャーを開く・閉じる",
+"zh": "打开或关闭启动器"
+},
+"명령 막대": {
+"en": "Command bar",
+"ja": "コマンドバー",
+"zh": "命令栏"
+},
+"창 모아 보기 (Tab으로 고르기)": {
+"en": "Window overview (Tab to choose)",
+"ja": "ウィンドウ一覧(Tab で選択)",
+"zh": "窗口总览(用 Tab 选择)"
+},
+"앞 창 닫기": {
+"en": "Close the front window",
+"ja": "前面のウィンドウを閉じる",
+"zh": "关闭最前面的窗口"
+},
+"앞 창을 왼쪽·오른쪽 반으로": {
+"en": "Snap the front window to the left or right half",
+"ja": "前面のウィンドウを左右半分に",
+"zh": "把最前面的窗口贴到左半或右半"
+},
+"뒤로 가기": {
+"en": "Go back",
+"ja": "戻る",
+"zh": "返回"
+},
+"데스크톱 바꾸기 (Shift: 앞 창도 함께)": {
+"en": "Switch desktop (Shift: take the front window)",
+"ja": "デスクトップ切り替え(Shift: 前のウィンドウも一緒に)",
+"zh": "切换桌面(Shift: 带上最前面的窗口)"
+},
+"런처·찾기 닫기": {
+"en": "Close the launcher or search",
+"ja": "ランチャー・検索を閉じる",
+"zh": "关闭启动器或搜索"
+},
+"두 손가락 위로 · 아래로": {
+"en": "Two fingers up · down",
+"ja": "2本指で上・下",
+"zh": "双指上滑 · 下滑"
+},
+"창 모아 보기 · 알림 센터": {
+"en": "Window overview · notification center",
+"ja": "ウィンドウ一覧・通知センター",
+"zh": "窗口总览 · 通知中心"
+},
+"세로 모드 아래 가장자리에서 위로": {
+"en": "Portrait mode: swipe up from the bottom edge",
+"ja": "縦向きで下端から上へ",
+"zh": "竖屏时从底边上滑"
+},
+"단축키": {
+"en": "Shortcuts",
+"ja": "ショートカット",
+"zh": "快捷键"
+},
+"손가락": {
+"en": "Touch",
+"ja": "タッチ",
+"zh": "触控"
+},
+"세로": {
+"en": "Portrait",
+"ja": "縦向き",
+"zh": "竖屏"
+},
+"받은 음악": {
+"en": "Downloaded music",
+"ja": "ダウンロードした音楽",
+"zh": "已下载的音乐"
+},
+"HGAIM 모델 (받은 것)": {
+"en": "HGAIM model (downloaded)",
+"ja": "HGAIM モデル(ダウンロード済み)",
+"zh": "HGAIM 模型(已下载)"
+},
+"사용자 프로필": {
+"en": "User profiles",
+"ja": "ユーザープロフィール",
+"zh": "用户资料"
+},
+"파일·설정": {
+"en": "Files and settings",
+"ja": "ファイル・設定",
+"zh": "文件与设置"
+},
+"문자·HGAI 대화·사용 시간": {
+"en": "Messages, HGAI chats, screen time",
+"ja": "メッセージ・HGAI の会話・利用時間",
+"zh": "短信、HGAI 对话、使用时间"
+},
+"음악 Luminous": {
+"en": "Music: Luminous",
+"ja": "音楽 Luminous",
+"zh": "音乐 Luminous"
+}
+}

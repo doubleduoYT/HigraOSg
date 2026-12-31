@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-web:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import
+        run: godot --headless --import || true
+      - name: Tests
+        run: godot --headless --path . res://tests/run_tests.tscn
+      - name: Web export
+        run: |
+          mkdir -p ~/.local/share/godot/export_templates
+          ln -sf /root/.local/share/godot/export_templates/4.3.stable ~/.local/share/godot/export_templates/4.3.stable || true
+          mkdir -p build/web && touch build/.gdignore
+          godot --headless --export-release "Web" build/web/index.html
+          mkdir -p build/web/hgaim && cp assets/hgaim/*.bin build/web/hgaim/   # 웹은 모델을 처음 쓸 때 받는다
+          if command -v python3; then python3 tools/pwa_shortcuts.py build/web; fi   # 홈 화면 아이콘 바로 가기 (HGAI·달력·메모)
+          mkdir -p build/web/music build/web/fonts && cp assets/music/*.mp3 build/web/music/ && cp assets/fonts/NotoSansSC.ttf build/web/fonts/   # 음악·중국어 글꼴도 처음 쓸 때
+      - name: Web size check
+        # 첫 로딩(index.pck + index.wasm)이 너무 커지지 않게: 합쳐 55MB를 넘으면 실패 (v1.1.0g 약 46MB — 음악·중국어 글꼴은 따로 받음)
+        run: |
+          total=$(( $(stat -c %s build/web/index.pck) + $(stat -c %s build/web/index.wasm) ))
+          echo "first load: $((total / 1048576)) MB"
+          test "$total" -lt $((55 * 1048576))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: higraosg-web
+          path: build/web
+
+  layout:
+    # 가려지는 단추 검사: 글꼴 크기를 제대로 재려면 화면이 있어야 해서 xvfb + 소프트웨어 OpenGL
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install xvfb
+        run: apt-get update && apt-get install -y xvfb libgl1-mesa-dri xauth
+      - name: Import
+        run: godot --headless --import || true
+      - name: Layout check
+        env:
+          GALLIUM_DRIVER: softpipe
+        run: xvfb-run -a -s "-screen 0 1280x720x24" godot --path . --fixed-fps 60 --resolution 960x540 --rendering-driver opengl3 res://tests/layout_check.tscn

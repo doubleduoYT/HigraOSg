@@ -11,14 +11,15 @@ var _hist_i := -1
 
 
 func _ready() -> void:
+	core.load_history()
 	var bg := Panel.new()
-	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
+	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	bg.add_theme_stylebox_override("panel", UI.box(UI.TERMINAL_BG, 8))
 	add_child(bg)
 
 	out = RichTextLabel.new()
 	out.name = "Output"
-	out.set_anchors_preset(Control.PRESET_FULL_RECT)
+	out.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	out.offset_left = 8
 	out.offset_top = 6
 	out.offset_right = -8
@@ -89,6 +90,10 @@ func submit(line: String) -> void:
 
 
 func _on_key(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_TAB:
+		tab_complete()
+		input.accept_event()
+		return
 	# 위·아래 화살표로 이전 명령 (엔트리판에는 없던 편의)
 	if event is InputEventKey and event.pressed and core.history.size() > 0:
 		if event.keycode == KEY_UP:
@@ -105,6 +110,14 @@ func _on_key(event: InputEvent) -> void:
 		input.text = core.history[_hist_i]
 		input.caret_column = input.text.length()
 		input.accept_event()
+
+
+func tab_complete() -> void:
+	var r := core.complete(input.text)
+	if r.hint != "":
+		out.add_text(core.prompt() + input.text + "\n" + r.hint + "\n")
+	input.text = r.line
+	input.caret_column = input.text.length()
 
 
 func text() -> String:

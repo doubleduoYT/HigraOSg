@@ -1,0 +1,46 @@
+name: Publish release
+
+# builds 브랜치의 <tag>/ 폴더에 있는 파일을 같은 태그의 릴리스(초안이어도 됨)에 첨부하고 게시한다.
+# Actions 탭의 Run workflow로, 또는 API(workflow_dispatch)로 실행.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "릴리스 태그 (builds 브랜치의 폴더 이름)"
+        required: true
+        default: "v0.6.0g"
+      publish:
+        description: "초안을 게시까지 할지"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: builds
+      - name: Check files
+        run: |
+          cd "$TAG"
+          ls -la
+          sha256sum -c SHA256SUMS.txt
+      - name: Attach files
+        run: |
+          gh release view "$TAG" --json name,isDraft,isPrerelease
+          gh release upload "$TAG" "$TAG"/*.apk "$TAG"/*.zip "$TAG"/SHA256SUMS.txt --clobber
+          if [ -f "$TAG/release-notes-$TAG.md" ]; then
+            gh release edit "$TAG" --notes-file "$TAG/release-notes-$TAG.md"
+          fi
+      - name: Publish
+        if: ${{ inputs.publish }}
+        run: gh release edit "$TAG" --draft=false

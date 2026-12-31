@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxvjjgrggyoca"
-path="res://.godot/imported/home.png-33bb215d2f439abe4b922d558852f044.ctex"
+uid="uid://b03se53gmhvom"
+path="res://.godot/imported/ldbar_track.png-d61e774625c60bc41b67d2b301fd8d5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://docs/img/home.png"
-dest_files=["res://.godot/imported/home.png-33bb215d2f439abe4b922d558852f044.ctex"]
+source_file="res://assets/entry/ldbar_track.png"
+dest_files=["res://.godot/imported/ldbar_track.png-d61e774625c60bc41b67d2b301fd8d5f.ctex"]
 
 [params]
 

@@ -1,0 +1,789 @@
+{
+ "format": "higraosg-hgaim-1",
+ "config": {
+  "vocab_size": 32000,
+  "block_size": 512,
+  "n_embd": 384,
+  "n_head": 6,
+  "n_layer": 8,
+  "ffn_hidden": 1024,
+  "dropout": 0.1,
+  "rope_base": 10000.0
+ },
+ "meta": {
+  "version": "hgai-v11",
+  "step": 6000,
+  "mode": "sft",
+  "best_val": 1.7905229479074478,
+  "tokens_seen": 9801760,
+  "approved": null,
+  "profile": "pi-ml",
+  "format": "hgai11-npz-1",
+  "quant": "int8"
+ },
+ "tensors": {
+  "embed.weight": {
+   "offset": 0,
+   "shape": [
+    32000,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.0.attn.qkv.weight": {
+   "offset": 12288000,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.0.attn.proj.weight": {
+   "offset": 12730368,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.0.ff.gate.weight": {
+   "offset": 12877824,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.0.ff.up.weight": {
+   "offset": 13271040,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.0.ff.down.weight": {
+   "offset": 13664256,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.1.attn.qkv.weight": {
+   "offset": 14057472,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.1.attn.proj.weight": {
+   "offset": 14499840,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.1.ff.gate.weight": {
+   "offset": 14647296,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.1.ff.up.weight": {
+   "offset": 15040512,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.1.ff.down.weight": {
+   "offset": 15433728,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.2.attn.qkv.weight": {
+   "offset": 15826944,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.2.attn.proj.weight": {
+   "offset": 16269312,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.2.ff.gate.weight": {
+   "offset": 16416768,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.2.ff.up.weight": {
+   "offset": 16809984,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.2.ff.down.weight": {
+   "offset": 17203200,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.3.attn.qkv.weight": {
+   "offset": 17596416,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.3.attn.proj.weight": {
+   "offset": 18038784,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.3.ff.gate.weight": {
+   "offset": 18186240,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.3.ff.up.weight": {
+   "offset": 18579456,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.3.ff.down.weight": {
+   "offset": 18972672,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.4.attn.qkv.weight": {
+   "offset": 19365888,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.4.attn.proj.weight": {
+   "offset": 19808256,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.4.ff.gate.weight": {
+   "offset": 19955712,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.4.ff.up.weight": {
+   "offset": 20348928,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.4.ff.down.weight": {
+   "offset": 20742144,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.5.attn.qkv.weight": {
+   "offset": 21135360,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.5.attn.proj.weight": {
+   "offset": 21577728,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.5.ff.gate.weight": {
+   "offset": 21725184,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.5.ff.up.weight": {
+   "offset": 22118400,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.5.ff.down.weight": {
+   "offset": 22511616,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.6.attn.qkv.weight": {
+   "offset": 22904832,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.6.attn.proj.weight": {
+   "offset": 23347200,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.6.ff.gate.weight": {
+   "offset": 23494656,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.6.ff.up.weight": {
+   "offset": 23887872,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.6.ff.down.weight": {
+   "offset": 24281088,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.7.attn.qkv.weight": {
+   "offset": 24674304,
+   "shape": [
+    1152,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.7.attn.proj.weight": {
+   "offset": 25116672,
+   "shape": [
+    384,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.7.ff.gate.weight": {
+   "offset": 25264128,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.7.ff.up.weight": {
+   "offset": 25657344,
+   "shape": [
+    1024,
+    384
+   ],
+   "kind": "q4x4"
+  },
+  "blocks.7.ff.down.weight": {
+   "offset": 26050560,
+   "shape": [
+    384,
+    1024
+   ],
+   "kind": "q4x4"
+  },
+  "embed.weight.s": {
+   "offset": 26443776,
+   "shape": [
+    32000
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.attn.qkv.weight.s": {
+   "offset": 26571776,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.attn.proj.weight.s": {
+   "offset": 26576384,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.ff.gate.weight.s": {
+   "offset": 26577920,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.ff.up.weight.s": {
+   "offset": 26582016,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.ff.down.weight.s": {
+   "offset": 26586112,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.attn.qkv.weight.s": {
+   "offset": 26587648,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.attn.proj.weight.s": {
+   "offset": 26592256,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.ff.gate.weight.s": {
+   "offset": 26593792,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.ff.up.weight.s": {
+   "offset": 26597888,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.ff.down.weight.s": {
+   "offset": 26601984,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.attn.qkv.weight.s": {
+   "offset": 26603520,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.attn.proj.weight.s": {
+   "offset": 26608128,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.ff.gate.weight.s": {
+   "offset": 26609664,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.ff.up.weight.s": {
+   "offset": 26613760,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.ff.down.weight.s": {
+   "offset": 26617856,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.attn.qkv.weight.s": {
+   "offset": 26619392,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.attn.proj.weight.s": {
+   "offset": 26624000,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.ff.gate.weight.s": {
+   "offset": 26625536,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.ff.up.weight.s": {
+   "offset": 26629632,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.ff.down.weight.s": {
+   "offset": 26633728,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.attn.qkv.weight.s": {
+   "offset": 26635264,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.attn.proj.weight.s": {
+   "offset": 26639872,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.ff.gate.weight.s": {
+   "offset": 26641408,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.ff.up.weight.s": {
+   "offset": 26645504,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.ff.down.weight.s": {
+   "offset": 26649600,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.attn.qkv.weight.s": {
+   "offset": 26651136,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.attn.proj.weight.s": {
+   "offset": 26655744,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.ff.gate.weight.s": {
+   "offset": 26657280,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.ff.up.weight.s": {
+   "offset": 26661376,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.ff.down.weight.s": {
+   "offset": 26665472,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.attn.qkv.weight.s": {
+   "offset": 26667008,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.attn.proj.weight.s": {
+   "offset": 26671616,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.ff.gate.weight.s": {
+   "offset": 26673152,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.ff.up.weight.s": {
+   "offset": 26677248,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.ff.down.weight.s": {
+   "offset": 26681344,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.attn.qkv.weight.s": {
+   "offset": 26682880,
+   "shape": [
+    1152
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.attn.proj.weight.s": {
+   "offset": 26687488,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.ff.gate.weight.s": {
+   "offset": 26689024,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.ff.up.weight.s": {
+   "offset": 26693120,
+   "shape": [
+    1024
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.ff.down.weight.s": {
+   "offset": 26697216,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.n1.weight": {
+   "offset": 26698752,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.0.n2.weight": {
+   "offset": 26700288,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.n1.weight": {
+   "offset": 26701824,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.1.n2.weight": {
+   "offset": 26703360,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.n1.weight": {
+   "offset": 26704896,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.2.n2.weight": {
+   "offset": 26706432,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.n1.weight": {
+   "offset": 26707968,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.3.n2.weight": {
+   "offset": 26709504,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.n1.weight": {
+   "offset": 26711040,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.4.n2.weight": {
+   "offset": 26712576,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.n1.weight": {
+   "offset": 26714112,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.5.n2.weight": {
+   "offset": 26715648,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.n1.weight": {
+   "offset": 26717184,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.6.n2.weight": {
+   "offset": 26718720,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.n1.weight": {
+   "offset": 26720256,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "blocks.7.n2.weight": {
+   "offset": 26721792,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  },
+  "norm.weight": {
+   "offset": 26723328,
+   "shape": [
+    384
+   ],
+   "kind": "f32"
+  }
+ },
+ "special": {
+  "<|system|>": 4,
+  "<|context|>": 5,
+  "<|user|>": 6,
+  "<|assistant|>": 7,
+  "<|end|>": 8
+ },
+ "systems": {
+  "ko": {
+   "text": "너는 HGAIM(HGAI Meow)이야. HGSoft(HG Company라고도 불러)의 덥듀(DoubDu)가 만든 고양이 AI이고, HGSoft의 AI 서비스 HGAI에서 사람들과 이야기해. 자연스럽고 다정한 한국어로 말하고 문장 끝에 가끔 '냥'을 붙여. 참고 자료가 있으면 그것을 바탕으로 답하고, 확인되지 않은 것은 지어내지 말고 모른다고 말해.",
+   "tokens": 106
+  },
+  "en": {
+   "text": "You are HGAIM (HGAI Meow), a cat AI made by DoubDu (덥듀) at HGSoft, also called HG Company. You talk with people in HGAI, HGSoft's AI service. Answer in natural, friendly English and sometimes add a light \"meow\". Use the reference cards when given, and if something is not confirmed, say you don't know instead of making it up.",
+   "tokens": 111
+  },
+  "ja": {
+   "text": "あなたはHGAIM（HGAI Meow）です。HGSoft（HG Companyとも呼ばれます）のDoubDu（덥듀）が作った猫のAIで、HGSoftのAIサービスHGAIで話し相手をしています。自然でやさしい日本語で話し、文の終わりに軽く「にゃ」を付けます。参考資料があればそれに基づいて答え、確認されていないことは作らずに知らないと言います。",
+   "tokens": 110
+  },
+  "zh-Hans": {
+   "text": "你是HGAIM（HGAI Meow），由HGSoft（也叫HG Company）的DoubDu（덥듀）开发的猫咪AI，在HGSoft的AI服务HGAI里陪大家聊天。用自然、亲切的简体中文回答，句尾轻轻加上“喵”。有参考资料时根据资料回答，没有确认过的事情不要编造，要诚实地说不知道。",
+   "tokens": 101
+  }
+ },
+ "source": {
+  "npz": "hgai11_int8.npz",
+  "sha256_note": "HGAIMeow 릴리스 v11-pi-ml-100k-rel11b-experimental-52250445708-rt2"
+ }
+}

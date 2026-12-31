@@ -6,49 +6,52 @@ extends Control
 ## 오늘 최저·최고·날씨 코드를 받아 엔트리판과 같은 한국어 하늘(맑음·구름조금·흐림·비·눈비·눈)로 바꾼다.
 
 const WEEK := "일월화수목금토"
-const CITY := "서울"
-const URL := "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FSeoul&forecast_days=1"
-const REFRESH := 600.0
+const SEOUL := 0
 
 var time_label: Label
 var date_label: Label
 var sky_label: Label
 var temp_label: Label
-var weather := {}            # {"sky", "min", "max"}, 비면 정보 없음
-var _http: HTTPRequest
+## 화면 찍기·시험에서 보기 값을 넣을 때만 씀. 비어 있으면 날씨 서비스 값
+var weather := {}
+var _glass: Array[Control] = []
 
 
 func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	# 엔트리판 theme.json widgets: clock (150, 88, 150×62), weather (150, 34, 150×40) — 가운데 기준
-	var clock := _card(preload("res://assets/icons/widget_clock.png"), UI.entry(150, 88))
-	time_label = _text(clock, Vector2(0, 10), 48, UI.TEXT, true)
-	date_label = _text(clock, Vector2(0, 76), 20, UI.DIM, true)
-	var wcard := _card(preload("res://assets/icons/widget_weather.png"), UI.entry(150, 34))
-	sky_label = _text(wcard, Vector2(0, 8), 22, UI.TEXT, true)
-	temp_label = _text(wcard, Vector2(0, 42), 20, UI.DIM, false)
-	sky_label.text = CITY + " 날씨"
+	var back := BackBufferCopy.new()
+	back.copy_mode = BackBufferCopy.COPY_MODE_VIEWPORT
+	add_child(back)
+	var clock := _card(preload("res://assets/icons/widget_clock.png"), UI.portrait_pick(UI.entry(150, 88), UI.entry(0, 195)))
+	time_label = _text(clock, Vector2(0, 10), 48, UI.ON_DARK, true)
+	date_label = _text(clock, Vector2(0, 76), 20, UI.ON_DARK_DIM, true)
+	var wcard := _card(preload("res://assets/icons/widget_weather.png"), UI.portrait_pick(UI.entry(150, 34), UI.entry(0, 141)))
+	sky_label = _text(wcard, Vector2(0, 8), 22, UI.ON_DARK, true)
+	temp_label = _text(wcard, Vector2(0, 42), 20, UI.ON_DARK_DIM, false)
+	sky_label.text = "서울 날씨"
 	_tick()
+	_show_weather()
 	var t := Timer.new()
 	t.wait_time = 0.5
 	t.autostart = true
 	t.timeout.connect(_tick)
 	add_child(t)
-	_http = HTTPRequest.new()
-	_http.timeout = 10.0
-	_http.request_completed.connect(_on_weather)
-	add_child(_http)
-	var wt := Timer.new()
-	wt.wait_time = REFRESH
-	wt.autostart = true
-	wt.timeout.connect(fetch_weather)
-	add_child(wt)
-	fetch_weather()
+	Weather.updated.connect(_on_weather_updated)
+	Weather.fetch(SEOUL)
 	visible = UI.widgets_enabled
 	UI.widgets_toggled.connect(_on_toggle)
 
 
 func _card(tex: Texture2D, center: Vector2) -> TextureRect:
+	# 카드 뒤 바탕을 흐리게 (반투명 유리, ROADMAP UI 다듬기)
+	var glass := ColorRect.new()
+	glass.size = tex.get_size() - Vector2(4, 4)
+	glass.position = center - glass.size / 2.0
+	glass.material = preload("res://scripts/glass.tres")
+	glass.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(glass)
+	_glass.append(glass)
 	var c := TextureRect.new()
 	c.texture = tex
 	c.size = tex.get_size()
@@ -77,49 +80,20 @@ func _text(parent: Control, at: Vector2, px: int, col: Color, bold: bool) -> Lab
 func _tick() -> void:
 	var t := Time.get_datetime_dict_from_system()
 	time_label.text = UI.clock_text(t)
-	date_label.text = "%d월 %d일 %s요일" % [t.month, t.day, WEEK[t.weekday]]
-	_show_weather()
-
-
-func fetch_weather() -> void:
-	if _http.get_http_client_status() == HTTPClient.STATUS_DISCONNECTED:
-		if _http.request(URL) != OK:
-			weather = {}
-
-
-func _on_weather(result: int, code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
-	weather = {}
-	if result == HTTPRequest.RESULT_SUCCESS and code == 200:
-		var data = JSON.parse_string(body.get_string_from_utf8())
-		if data is Dictionary and data.has("daily"):
-			var d: Dictionary = data["daily"]
-			weather = {"sky": sky_from_code(int(d["weather_code"][0])),
-				"min": roundi(d["temperature_2m_min"][0]), "max": roundi(d["temperature_2m_max"][0])}
+	date_label.text = I18n.date_text(t)
 	_show_weather()
 
 
 func _show_weather() -> void:
-	if weather.is_empty():
+	var w := weather
+	if w.is_empty() and not Weather.days(SEOUL).is_empty():
+		w = Weather.days(SEOUL)[0]
+	if w.is_empty():
 		sky_label.text = "날씨 정보 없음"
 		temp_label.text = "인터넷에 연결되면 보여요"
 	else:
-		sky_label.text = "%s · %s" % [CITY, weather.sky]
-		temp_label.text = "최저 %d° / 최고 %d°" % [weather.min, weather.max]
-
-
-## WMO 날씨 코드 → 엔트리판 하늘 글
-static func sky_from_code(c: int) -> String:
-	if c == 0:
-		return "맑음"
-	if c <= 2:
-		return "구름조금"
-	if c == 3 or c == 45 or c == 48:
-		return "흐림"
-	if c in [56, 57, 66, 67]:
-		return "눈비"
-	if (c >= 71 and c <= 77) or c == 85 or c == 86:
-		return "눈"
-	return "비"   # 51–65 이슬비·비, 80–82 소나기, 95–99 뇌우
+		sky_label.text = "%s · %s" % [tr("서울"), tr(w.sky)]
+		temp_label.text = tr("최저 %d° / 최고 %d°") % [w.min, w.max]
 
 
 func _on_toggle(on: bool) -> void:
@@ -135,3 +109,13 @@ func _on_toggle(on: bool) -> void:
 	t.tween_property(self, "modulate:a", 1.0 if on else 0.0, 0.13)
 	if not on:
 		t.tween_callback(hide)
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and sky_label:
+		_show_weather()
+
+
+func _on_weather_updated(city: int) -> void:
+	if city == SEOUL:
+		_show_weather()
