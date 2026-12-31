@@ -1,0 +1,3 @@
+62cc9cbfd74cfc840590da84d5b7cf2195f6ffd4e62a876498fed3bbef9186be  HigraOSg-v1.5.0g-arm64.apk
+c2b353ab2063abcc152533624944599a6482933223bd387cdb7719c2d1338afe  HigraOSg-v1.5.0g-armv7.apk
+6ccd4838f59708e9468b365bf0eedaf5bf414a0debcdec0c03687203486d5df2  HigraOSg-v1.5.0g-web.zip
