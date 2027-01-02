@@ -1125,19 +1125,18 @@ func _refresh(_k: String) -> void:
 		var sw: Button = _switches[key]
 		sw.text = "● 켜짐" if on else "○ 꺼짐"
 		var c := UI.SWITCH_ON if on else UI.SWITCH_OFF
-		sw.add_theme_stylebox_override("normal", UI.box(c, 14))
-		sw.add_theme_stylebox_override("hover", UI.box(c.lightened(0.12), 14))
+		UI.style_button(sw, c, 14)
 	for id in _mutes:
 		var on: bool = not UI.app_muted(id)
 		var b: Button = _mutes[id]
 		var quiet := on and UI.app_silent(id)
 		b.text = tr("◐ 조용히") if quiet else (tr("● 켜짐") if on else tr("○ 꺼짐"))
-		b.add_theme_stylebox_override("normal", UI.box(UI.BUTTON_OP if quiet else (UI.SWITCH_ON if on else UI.SWITCH_OFF), 14))
+		UI.style_button(b, UI.BUTTON_OP if quiet else (UI.SWITCH_ON if on else UI.SWITCH_OFF), 14)
 	for w in _widget_sw:
 		var on2: bool = UI.extra_widgets.has(w)
 		var b2: Button = _widget_sw[w]
 		b2.text = "● 켜짐" if on2 else "○ 꺼짐"
-		b2.add_theme_stylebox_override("normal", UI.box(UI.SWITCH_ON if on2 else UI.SWITCH_OFF, 14))
+		UI.style_button(b2, UI.SWITCH_ON if on2 else UI.SWITCH_OFF, 14)
 	for key in _options:
 		var o: OptionButton = _options[key][0]
 		o.selected = maxi(0, (_options[key][1] as Array).find(UI.get(key)))

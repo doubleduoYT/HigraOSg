@@ -1080,17 +1080,24 @@ static func button(text: String, color := Color.TRANSPARENT, px := 18, radius :=
 	b.text = text
 	b.focus_mode = Control.FOCUS_ALL if UI.keyboard_nav else Control.FOCUS_NONE
 	b.add_theme_font_size_override("font_size", UI.font_px(px))
-	var tc: Color = UI.text_on(color)
-	b.add_theme_color_override("font_color", tc)
-	b.add_theme_color_override("font_hover_color", tc)
-	b.add_theme_color_override("font_pressed_color", tc)
-	b.add_theme_color_override("font_disabled_color", Color(tc, 0.5))
-	b.add_theme_stylebox_override("normal", box(color, radius))
-	b.add_theme_stylebox_override("hover", box(color.lightened(0.12), radius))
-	b.add_theme_stylebox_override("pressed", box(color.darkened(0.18), radius))
-	b.add_theme_stylebox_override("disabled", box(color.darkened(0.35), radius))
+	style_button(b, color, radius)
 	b.add_theme_stylebox_override("focus", UI.focus_ring(radius) if UI.keyboard_nav else StyleBoxEmpty.new())
 	return b
+
+
+static func style_button(b: Button, color: Color, radius: int) -> void:
+	var hover := color.lightened(0.12)
+	var pressed := color.darkened(0.18)
+	b.add_theme_color_override("font_color", UI.text_on(color))
+	b.add_theme_color_override("font_focus_color", UI.text_on(color))
+	b.add_theme_color_override("font_hover_color", UI.text_on(hover))
+	b.add_theme_color_override("font_pressed_color", UI.text_on(pressed))
+	b.add_theme_color_override("font_hover_pressed_color", UI.text_on(pressed))
+	b.add_theme_color_override("font_disabled_color", Color(UI.text_on(color.darkened(0.35)), 0.5))
+	b.add_theme_stylebox_override("normal", box(color, radius))
+	b.add_theme_stylebox_override("hover", box(hover, radius))
+	b.add_theme_stylebox_override("pressed", box(pressed, radius))
+	b.add_theme_stylebox_override("disabled", box(color.darkened(0.35), radius))
 
 
 ## 키보드 포커스 테두리 (강조색 3px)
@@ -1224,8 +1231,14 @@ func font_px(px: int) -> int:
 ## 단추 바탕색에 맞는 글색: 밝은 바탕이면 진한 글
 func text_on(bg: Color) -> Color:
 	if bg.a < 0.3:
-		return TEXT
-	return Color("#1b2433") if bg.get_luminance() > 0.6 else Color.WHITE
+		# 흰 반투명 단추는 잠금 화면·알림 등 어두운 판에 놓인다.
+		return ON_DARK if bg.a > 0.0 else TEXT
+	# sRGB를 선형으로 변환해 일반 글자 대비 4.5:1을 확보한다.
+	var luminance := bg.srgb_to_linear().get_luminance()
+	var ink := Color("#1b2433")
+	if (luminance + 0.05) >= 4.5 * (ink.srgb_to_linear().get_luminance() + 0.05):
+		return ink
+	return Color.BLACK if luminance >= 0.175 else Color.WHITE
 
 
 ## 앱 바탕: 여백 있는 세로 상자

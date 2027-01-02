@@ -21,7 +21,6 @@ func _ready() -> void:
 	var bg := Panel.new()
 	_bg = bg
 	bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	bg.add_theme_stylebox_override("panel", UI.box(UI.DOCK, 29))
 	UI.settings_changed.connect(_on_setting)
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
@@ -36,7 +35,6 @@ func _ready() -> void:
 		b.size = Vector2(40, 40)
 		b.modulate.a = 0.0
 		b.visible = false
-		b.add_theme_color_override("font_color", Color("#123a7a"))
 		b.add_theme_font_size_override("font_size", 18)
 		b.pressed.connect(item[1])
 		add_child(b)
@@ -56,7 +54,9 @@ func _ready() -> void:
 	_badge.position = Vector2(size.x - 16, -8)
 	_badge.visible = false
 	_badge.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_badge.add_theme_color_override("font_color", UI.text_on(UI.CLOSE))
 	add_child(_badge)
+	_on_setting("theme")
 	Audio.music_changed.connect(_on_music)
 	_tick()
 	var t := Timer.new()
@@ -79,14 +79,25 @@ func _label(at: Vector2, px: int) -> Label:
 	l.size = Vector2(132, px + 6)
 	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	l.add_theme_font_size_override("font_size", px)
-	l.add_theme_color_override("font_color", UI.ON_DARK)
 	add_child(l)
 	return l
 
 
 func _on_setting(k: String) -> void:
 	if k == "theme":
-		_bg.add_theme_stylebox_override("panel", UI.box(UI.DOCK, 29))
+		# 반투명 판은 글자와 같은 색의 바탕화면에서 대비가 가장 낮다.
+		var ink := UI.text_on(UI.DOCK)
+		var backdrop := Color.WHITE if ink == Color.WHITE else Color.BLACK
+		var panel := UI.DOCK
+		while panel.a < 1.0 and UI.text_on(backdrop.blend(panel)) != ink:
+			panel.a = minf(1.0, panel.a + 0.02)
+		_bg.add_theme_stylebox_override("panel", UI.box(panel, 29))
+		for l in [_time, _date]:
+			l.add_theme_color_override("font_color", ink)
+		for b in _music:
+			for state in ["normal", "hover", "pressed", "hover_pressed"]:
+				b.add_theme_stylebox_override(state, UI.box(Color(backdrop.inverted(), 0.08 if state != "normal" else 0.0), 20))
+				b.add_theme_color_override("font_color" if state == "normal" else "font_" + state + "_color", ink)
 
 
 var _app_open := false

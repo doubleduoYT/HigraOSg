@@ -994,6 +994,24 @@ func _v09_misc() -> void:
 	check((UI.label("x") as Label).get_theme_color("font_color") == UI.TEXT, "label follows theme text")
 	check(UI.wlabel("x").get_theme_color("font_color") == UI.ON_DARK, "wallpaper labels stay white")
 	check(UI.text_on(UI.BUTTON) != Color.WHITE, "light button gets dark text")
+	check(UI.text_on(Color(1, 1, 1, 0.14)) == Color.WHITE, "PIN stays visible on dark overlay")
+	var toggle := UI.button("", UI.SWITCH_ON)
+	check(toggle.get_theme_color("font_color") != Color.WHITE, "green switch uses dark text")
+	UI.style_button(toggle, UI.SWITCH_OFF, 14)
+	check(toggle.get_theme_color("font_color") == Color.WHITE, "switch updates after toggle")
+	toggle.free()
+	var contrast_tray := Tray.new()
+	add_child(contrast_tray)
+	for theme_id in UI.THEMES.size():
+		UI.theme = theme_id
+		var panel: Color = contrast_tray._bg.get_theme_stylebox("panel").bg_color
+		var ink := contrast_tray._time.get_theme_color("font_color")
+		check(ink == contrast_tray._date.get_theme_color("font_color") and ink == contrast_tray._play.get_theme_color("font_color"), "tray follows theme %d" % theme_id)
+		for wallpaper in [Color.BLACK, Color.WHITE]:
+			var bg_lum: float = wallpaper.blend(panel).srgb_to_linear().get_luminance()
+			var fg_lum := ink.srgb_to_linear().get_luminance()
+			check((maxf(bg_lum, fg_lum) + 0.05) / (minf(bg_lum, fg_lum) + 0.05) >= 4.5, "tray contrast %d" % theme_id)
+	contrast_tray.queue_free()
 	UI.theme = 0
 	check(not UI.is_light() and UI.TEXT == Color.WHITE, "dark theme back")
 	var dim := UI.DIM

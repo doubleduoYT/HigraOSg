@@ -205,10 +205,7 @@ func _fill_week(evs: Array, todos: Array = []) -> void:
 		b.text = "%s %d/%d  %s" % [tr(Cal.WEEK[i]), p.month, p.day, ", ".join(parts) if not parts.is_empty() else "·"]
 		b.add_theme_font_size_override("font_size", UI.font_px(14))
 		var col := UI.BUTTON_OP if date == selected else (UI.BUTTON if date == Cal.today() else UI.DISPLAY)
-		b.add_theme_stylebox_override("normal", UI.box(col, 8))
-		b.add_theme_stylebox_override("hover", UI.box(col.lightened(0.1), 8))
-		b.add_theme_color_override("font_color", UI.text_on(col))
-		b.add_theme_color_override("font_hover_color", UI.text_on(col))
+		UI.style_button(b, col, 8)
 		b.focus_mode = Control.FOCUS_NONE
 		b.pressed.connect(select.bind(date))
 		week_box.add_child(b)
