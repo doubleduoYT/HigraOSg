@@ -24,7 +24,8 @@ func _ready() -> void:
 	var v := UI.app_root(self, 10, 6)
 	var top := HBoxContainer.new()
 	v.add_child(top)
-	var prev := UI.button("◀", UI.BUTTON, 16, 10)
+	var prev := UI.button("", UI.BUTTON, 16, 12)
+	ControlIcon.apply(prev, "left", tr("이전"))
 	prev.name = "Prev"
 	prev.pressed.connect(shift_month.bind(-1))
 	top.add_child(prev)
@@ -43,7 +44,8 @@ func _ready() -> void:
 	view_btn.tooltip_text = tr("주 보기 / 달 보기")
 	view_btn.pressed.connect(toggle_view)
 	top.add_child(view_btn)
-	var next := UI.button("▶", UI.BUTTON, 16, 10)
+	var next := UI.button("", UI.BUTTON, 16, 12)
+	ControlIcon.apply(next, "right", tr("다음"))
 	next.name = "Next"
 	next.pressed.connect(shift_month.bind(1))
 	top.add_child(next)

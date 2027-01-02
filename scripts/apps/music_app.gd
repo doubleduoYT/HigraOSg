@@ -52,10 +52,11 @@ func _ready() -> void:
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	row.add_theme_constant_override("separation", 14)
 	v.add_child(row)
-	for item in [["◀◀", Audio.prev, "Prev"], ["▶", Audio.toggle, "Play"], ["▶▶", Audio.next, "Next"]]:
-		var b := UI.button(item[0], UI.BUTTON_OP if item[2] == "Play" else UI.BUTTON, 20, 24)
+	for item in [["prev", Audio.prev, "Prev"], ["play", Audio.toggle, "Play"], ["next", Audio.next, "Next"]]:
+		var b := UI.button("", UI.BUTTON_OP if item[2] == "Play" else UI.BUTTON, 20, 24)
 		b.name = item[2]
 		b.custom_minimum_size = Vector2(72 if item[2] == "Play" else 56, 48)
+		ControlIcon.apply(b, item[0], {"prev": tr("이전 곡"), "next": tr("다음 곡"), "play": tr("재생")}[item[0]])
 		b.pressed.connect(item[1])
 		row.add_child(b)
 		if item[2] == "Play":
@@ -135,7 +136,7 @@ func _update() -> void:
 	artist.text = Audio.artist()
 	if Audio.waiting() and Audio.fetching == Audio.index:
 		artist.text = tr("곡을 받는 중… %d%%") % int(Audio.fetch_frac * 100)
-	play_btn.text = "Ⅱ" if Audio.playing else "▶"
+	ControlIcon.apply(play_btn, "pause" if Audio.playing else "play", tr("일시 정지") if Audio.playing else tr("재생"))
 	progress.max_value = Audio.length()
 	repeat_btn.text = tr({"all": "⇆ 전체", "one": "⇆ 한 곡", "off": "→ 끔"}[Audio.repeat])
 	repeat_btn.tooltip_text = tr({"all": "목록 반복", "one": "한 곡 반복", "off": "반복 안 함"}[Audio.repeat])

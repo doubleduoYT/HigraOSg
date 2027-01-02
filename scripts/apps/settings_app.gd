@@ -54,6 +54,7 @@ func _ready() -> void:
 	nav_scroll.add_child(_nav)
 	for s in SECTIONS:
 		var b := UI.button(s[1], Color.TRANSPARENT, 15, 8)
+		ControlIcon.apply(b, s[0], "", 17)
 		b.name = "Nav_" + s[0]
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		b.custom_minimum_size.y = 36

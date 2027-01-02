@@ -18,7 +18,8 @@ func _ready() -> void:
 	var top := HBoxContainer.new()
 	top.add_theme_constant_override("separation", 6)
 	v.add_child(top)
-	var prev := UI.button("◀", UI.BUTTON, 14, 10)
+	var prev := UI.button("", UI.BUTTON, 14, 12)
+	ControlIcon.apply(prev, "left", tr("이전"))
 	prev.name = "Prev"
 	prev.pressed.connect(func(): set_date(Cal.add_days(date, -1)))
 	top.add_child(prev)
@@ -28,7 +29,8 @@ func _ready() -> void:
 	date_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	date_label.custom_minimum_size.x = 120
 	top.add_child(date_label)
-	var nxt := UI.button("▶", UI.BUTTON, 14, 10)
+	var nxt := UI.button("", UI.BUTTON, 14, 12)
+	ControlIcon.apply(nxt, "right", tr("다음"))
 	nxt.name = "Next"
 	nxt.pressed.connect(func(): set_date(Cal.add_days(date, 1)))
 	top.add_child(nxt)

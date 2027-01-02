@@ -10,7 +10,7 @@ const MAX_LEN := 6
 var code := ""
 ## 낮은 화면(가로 540)에서 단추를 낮게
 var compact := false
-var _dots: Label
+var _dots: HBoxContainer
 var _title: Label
 
 
@@ -20,7 +20,15 @@ func _ready() -> void:
 	focus_mode = Control.FOCUS_ALL
 	_title = UI.wlabel("", 17, UI.ON_DARK, HORIZONTAL_ALIGNMENT_CENTER)
 	add_child(_title)
-	_dots = UI.wlabel("", 20 if compact else 26, UI.ON_DARK, HORIZONTAL_ALIGNMENT_CENTER)
+	_dots = HBoxContainer.new()
+	_dots.alignment = BoxContainer.ALIGNMENT_CENTER
+	_dots.custom_minimum_size.y = 20 if compact else 26
+	_dots.add_theme_constant_override("separation", 8)
+	for i in MAX_LEN:
+		var dot := Panel.new()
+		dot.custom_minimum_size = Vector2(12, 12)
+		dot.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		_dots.add_child(dot)
 	add_child(_dots)
 	var grid := GridContainer.new()
 	grid.columns = 3
@@ -29,7 +37,7 @@ func _ready() -> void:
 	grid.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	add_child(grid)
 	for k in ["1", "2", "3", "4", "5", "6", "7", "8", "9", "←", "0", "✓"]:
-		var b := UI.button(k, UI.BUTTON_OP if k == "✓" else Color(1, 1, 1, 0.14), 20, 26)
+		var b := UI.button(k, UI.BUTTON_OP if k == "✓" else Color(1, 1, 1, 0.14), 20, 16)
 		b.name = "Key_" + ("ok" if k == "✓" else ("back" if k == "←" else k))
 		b.custom_minimum_size = Vector2(56, 36) if compact else Vector2(58, 50)
 		b.pressed.connect(press.bind(k))
@@ -65,7 +73,10 @@ func press(k: String) -> void:
 
 
 func _refresh() -> void:
-	_dots.text = "●".repeat(code.length()) + "○".repeat(maxi(0, MIN_LEN - code.length()))
+	for i in MAX_LEN:
+		var dot := _dots.get_child(i)
+		dot.visible = i < maxi(MIN_LEN, code.length())
+		dot.add_theme_stylebox_override("panel", UI.box(UI.ACCENT if i < code.length() else Color.TRANSPARENT, 6, UI.ON_DARK, 1))
 
 
 func _unhandled_key_input(e: InputEvent) -> void:

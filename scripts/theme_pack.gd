@@ -87,6 +87,8 @@ static func apply(data: PackedByteArray) -> String:
 
 
 static func _icon_ok(n: String) -> bool:
+	if n.begins_with("ui_") and ControlIcon.PATHS.has(n.trim_prefix("ui_")):
+		return true
 	for id in Apps.LIST:
 		if Apps.LIST[id].get("icon", Apps.LIST[id].get("tex", "")) == n:
 			return true

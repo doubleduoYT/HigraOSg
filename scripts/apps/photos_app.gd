@@ -29,7 +29,8 @@ func _ready() -> void:
 	var v := UI.app_root(self, 10, 6)
 	var top := HBoxContainer.new()
 	v.add_child(top)
-	var back := UI.button("◀ 모두", UI.BUTTON, 14, 10)
+	var back := UI.button("모두", UI.BUTTON, 14, 10)
+	ControlIcon.apply(back, "left")
 	back.name = "Back"
 	back.pressed.connect(show_grid)
 	top.add_child(back)
@@ -100,8 +101,12 @@ func _ready() -> void:
 	bar.add_theme_constant_override("v_separation", 6)
 	bar.visible = false
 	v.add_child(bar)
-	for a in [["◀", func(): step(-1), "Prev"], ["▶", func(): step(1), "Next"], ["바탕화면으로", set_wallpaper, "Wall"], ["앨범에 넣기", _show_album_menu, "AddAlbum"], ["보내기", share_current, "Share"], ["편집", start_edit, "Edit"], ["지우기", delete_current, "Delete"]]:
+	for a in [["", func(): step(-1), "Prev"], ["", func(): step(1), "Next"], ["바탕화면으로", set_wallpaper, "Wall"], ["앨범에 넣기", _show_album_menu, "AddAlbum"], ["보내기", share_current, "Share"], ["편집", start_edit, "Edit"], ["지우기", delete_current, "Delete"]]:
 		var b := UI.button(a[0], UI.BUTTON_CLEAR if a[2] == "Delete" else UI.BUTTON, 14, 10)
+		if a[2] == "Prev":
+			ControlIcon.apply(b, "left", tr("이전"))
+		elif a[2] == "Next":
+			ControlIcon.apply(b, "right", tr("다음"))
 		b.name = a[2]
 		b.pressed.connect(a[1])
 		bar.add_child(b)

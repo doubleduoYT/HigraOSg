@@ -82,7 +82,7 @@ func _ready() -> void:
 	var nav := HBoxContainer.new()
 	nav.add_theme_constant_override("separation", 10)
 	root.add_child(nav)
-	_back = UI.button("뒤로", UI.BUTTON, 16, 10)
+	_back = UI.button("뒤로", UI.BUTTON, 16, 12)
 	_back.name = "Back"
 	_back.custom_minimum_size = Vector2(100, 42)
 	_back.pressed.connect(back)
@@ -90,12 +90,12 @@ func _ready() -> void:
 	var gap := Control.new()
 	gap.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	nav.add_child(gap)
-	var skip := UI.button("건너뛰기", UI.BUTTON, 16, 10)
+	var skip := UI.button("건너뛰기", UI.BUTTON, 16, 12)
 	skip.name = "Skip"
 	skip.custom_minimum_size = Vector2(100, 42)
 	skip.pressed.connect(next)
 	nav.add_child(skip)
-	_next = UI.button("다음", UI.BUTTON_OP, 16, 10)
+	_next = UI.button("다음", UI.BUTTON_OP, 16, 12)
 	_next.name = "Next"
 	_next.custom_minimum_size = Vector2(110, 42)
 	_next.pressed.connect(confirm)
@@ -172,7 +172,7 @@ func _update_dots(animate := false) -> void:
 		var d: Panel = _dots.get_child(i)
 		var on := i == step
 		var c: Color = UI.ACCENT if i <= step else Color(UI.ON_DARK_DIM, 0.6)
-		d.add_theme_stylebox_override("panel", UI.box(c, 4))
+		d.add_theme_stylebox_override("panel", UI.box(c, 4, Color(1, 1, 1, 0.18), 1))
 		var w := 22.0 if on else 8.0
 		if animate and UI.fancy():
 			create_tween().tween_property(d, "custom_minimum_size:x", w, UI.anim_time(0.2)).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
@@ -222,7 +222,7 @@ func _choice_row(items: Array, selected: int, on_pick: Callable, prefix: String)
 	row.add_theme_constant_override("h_separation", 8)
 	row.add_theme_constant_override("v_separation", 8)
 	for i in items.size():
-		var b := UI.button(items[i], UI.BUTTON_OP if i == selected else UI.BUTTON, 15, 10)
+		var b := UI.button(items[i], UI.BUTTON_OP if i == selected else UI.BUTTON, 15, 12)
 		b.name = prefix + str(i)
 		b.custom_minimum_size = Vector2(96, 40)
 		b.pressed.connect(func():
@@ -271,8 +271,8 @@ func _step_wallpaper() -> void:
 		b.custom_minimum_size = Vector2(128, 72)
 		b.tooltip_text = tr(w[0])
 		var sel := i == UI.wallpaper
-		b.add_theme_stylebox_override("normal", UI.box(UI.NIGHT, 8, UI.ACCENT if sel else Color(1, 1, 1, 0.2), 3 if sel else 1))
-		b.add_theme_stylebox_override("hover", UI.box(UI.NIGHT.lightened(0.1), 8, UI.ACCENT, 2))
+		b.add_theme_stylebox_override("normal", UI.box(UI.NIGHT, 16, UI.ACCENT if sel else Color(1, 1, 1, 0.2), 3 if sel else 1))
+		b.add_theme_stylebox_override("hover", UI.box(UI.NIGHT.lightened(0.1), 16, UI.ACCENT, 2))
 		if w[1] != "":
 			var tr_ := TextureRect.new()
 			tr_.texture = load(w[1])

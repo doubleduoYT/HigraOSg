@@ -24,7 +24,8 @@ func _ready() -> void:
 	var top := HBoxContainer.new()
 	top.add_theme_constant_override("separation", 6)
 	v.add_child(top)
-	var prev := UI.button("◀", UI.BUTTON, 14, 10)
+	var prev := UI.button("", UI.BUTTON, 14, 12)
+	ControlIcon.apply(prev, "left", tr("이전"))
 	prev.name = "Prev"
 	prev.pressed.connect(func(): set_month(Budget.shift_month(month, -1)))
 	top.add_child(prev)
@@ -34,7 +35,8 @@ func _ready() -> void:
 	month_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	month_label.custom_minimum_size.x = 110
 	top.add_child(month_label)
-	var nxt := UI.button("▶", UI.BUTTON, 14, 10)
+	var nxt := UI.button("", UI.BUTTON, 14, 12)
+	ControlIcon.apply(nxt, "right", tr("다음"))
 	nxt.name = "Next"
 	nxt.pressed.connect(func(): set_month(Budget.shift_month(month, 1)))
 	top.add_child(nxt)

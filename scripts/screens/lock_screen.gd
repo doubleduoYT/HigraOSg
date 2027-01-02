@@ -154,7 +154,7 @@ func _ready() -> void:
 	# 음악 (재생한 적 있으면): 제목과 이전·재생·다음
 	_music = PanelContainer.new()
 	_music.name = "Music"
-	var ms := UI.box(Color(0.05, 0.08, 0.18, 0.55), 18)
+	var ms := UI.box(Color(0.08, 0.11, 0.19, 0.55), 20, Color(1, 1, 1, 0.18), 1)
 	for side in ["left", "right"]:
 		ms.set("content_margin_" + side, 14)
 	ms.content_margin_top = 6
@@ -169,16 +169,15 @@ func _ready() -> void:
 	_m_title.clip_text = true
 	_m_title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	mh.add_child(_m_title)
-	for item in [["◀◀", Audio.prev], ["▶", Audio.toggle], ["▶▶", Audio.next]]:
-		var b := Button.new()
-		b.text = item[0]
-		b.flat = true
+	for item in [["prev", Audio.prev], ["play", Audio.toggle], ["next", Audio.next]]:
+		var b := UI.button("", Color(1, 1, 1, 0.12), 16, 12)
 		b.focus_mode = Control.FOCUS_NONE
 		b.custom_minimum_size = Vector2(40, 36)
 		b.add_theme_font_size_override("font_size", 16)
+		ControlIcon.apply(b, item[0], {"prev": tr("이전 곡"), "next": tr("다음 곡"), "play": tr("재생")}[item[0]])
 		b.pressed.connect(item[1])
 		mh.add_child(b)
-		if item[0] == "▶":
+		if item[0] == "play":
 			_m_play = b
 	add_child(_music)
 	Audio.music_changed.connect(_refresh_music)
@@ -318,12 +317,12 @@ func _show_auth() -> void:
 	var row := HBoxContainer.new()
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	row.add_theme_constant_override("separation", 10)
-	var cancel := UI.button("취소", UI.BUTTON, 14, 10)
+	var cancel := UI.button("취소", UI.BUTTON, 14, 12)
 	cancel.name = "Cancel"
 	cancel.custom_minimum_size = Vector2(96, 36)
 	cancel.pressed.connect(_cancel_auth)
 	row.add_child(cancel)
-	var forgot := UI.button("잊었어요", UI.BUTTON, 14, 10)
+	var forgot := UI.button("잊었어요", UI.BUTTON, 14, 12)
 	forgot.custom_minimum_size = Vector2(96, 36)
 	forgot.pressed.connect(func(): _auth_msg.text = tr("PIN·패턴을 잊었으면 HigraOSg 데이터를 지워야 해요 (앱 정보 › 저장공간 또는 브라우저 사이트 데이터)"))
 	row.add_child(forgot)
@@ -411,7 +410,7 @@ func _build_ask() -> void:
 	add_child(ask_button)
 	_ask_panel = PanelContainer.new()
 	_ask_panel.name = "AskPanel"
-	var st := UI.box(Color(0.05, 0.08, 0.18, 0.85), 14)
+	var st := UI.box(Color(0.08, 0.11, 0.19, 0.85), 20, Color(1, 1, 1, 0.18), 1)
 	for side in ["left", "right", "top", "bottom"]:
 		st.set("content_margin_" + side, 10)
 	_ask_panel.add_theme_stylebox_override("panel", st)
@@ -498,7 +497,7 @@ func _refresh_agenda() -> void:
 func _refresh_music() -> void:
 	_music.visible = UI.lock_music and Audio.playing
 	_m_title.text = "♪ %s · %s" % [Audio.title(), Audio.artist()]
-	_m_play.text = "Ⅱ" if Audio.playing else "▶"
+	ControlIcon.apply(_m_play, "pause" if Audio.playing else "play", tr("일시 정지") if Audio.playing else tr("재생"))
 
 
 func _refresh_notes() -> void:
@@ -510,7 +509,7 @@ func _refresh_notes() -> void:
 	for i in range(new.size() - 1, maxi(-1, new.size() - 4), -1):
 		var n: Dictionary = new[i]
 		var p := PanelContainer.new()
-		var st := UI.box(Color(0.05, 0.08, 0.18, 0.6), 12)
+		var st := UI.box(Color(0.08, 0.11, 0.19, 0.6), 20, Color(1, 1, 1, 0.18), 1)
 		for side in ["left", "right", "top", "bottom"]:
 			st.set("content_margin_" + side, 8)
 		p.add_theme_stylebox_override("panel", st)

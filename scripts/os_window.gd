@@ -77,6 +77,9 @@ func setup(id: int, body: Control) -> void:
 		_title.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 		_title.text = "%s %d" % [tr(Apps.app_name(id)), id / 100 + 1]
 	_title.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_title.offset_right = -176
+	_title.clip_text = true
+	_title.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	_title.add_theme_font_size_override("font_size", 24)
@@ -84,14 +87,17 @@ func setup(id: int, body: Control) -> void:
 	_title.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	bar.add_child(_title)
 
-	var close := _button("CloseButton", "×", UI.CLOSE, -44)
+	var close := _button("CloseButton", "close", UI.CLOSE, -44)
 	close.pressed.connect(func(): close_requested.emit(self))
 	bar.add_child(close)
-	var mini := _button("MinButton", "–", UI.MIN, -88)
+	var mini := _button("MinButton", "minimize", UI.MIN, -132)
 	mini.pressed.connect(func(): minimize_requested.emit(self))
 	bar.add_child(mini)
+	var zoom := _button("MaxButton", "maximize", UI.TITLE.lightened(0.08), -88)
+	zoom.pressed.connect(func(): maximize_requested.emit(self))
+	bar.add_child(zoom)
 	# ⋯ 창 메뉴 (v1.4.0g)
-	var more := _button("MoreButton", "⋯", UI.TITLE.lightened(0.08), -132)
+	var more := _button("MoreButton", "⋯", UI.TITLE.lightened(0.08), -176)
 	more.add_theme_color_override("font_color", UI.TEXT)
 	more.tooltip_text = tr("창 메뉴")
 	more.pressed.connect(open_menu)
@@ -177,7 +183,11 @@ func set_on_top(on: bool) -> void:
 func _button(node_name: String, label: String, color: Color, x: float) -> Button:
 	var b := Button.new()
 	b.name = node_name
-	b.text = label
+	if label == "⋯":
+		b.text = label
+	else:
+		b.add_theme_color_override("font_color", UI.text_on(color))
+		ControlIcon.apply(b, label, {"close": tr("닫기"), "minimize": tr("최소화"), "maximize": tr("최대화 / 복원")}[label])
 	b.focus_mode = Control.FOCUS_NONE
 	b.set_anchors_preset(Control.PRESET_TOP_RIGHT)
 	b.offset_left = x
@@ -187,7 +197,7 @@ func _button(node_name: String, label: String, color: Color, x: float) -> Button
 	b.add_theme_font_size_override("font_size", 26)
 	for state in ["normal", "hover", "pressed"]:
 		var c := color if state == "normal" else (color.lightened(0.15) if state == "hover" else color.darkened(0.15))
-		var s := UI.box(c, 0)
+		var s := UI.box(c, 12)
 		if node_name == "CloseButton":
 			s.corner_radius_top_right = UI.RADIUS
 		b.add_theme_stylebox_override(state, s)
