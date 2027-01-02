@@ -8,7 +8,7 @@ HigraOSg is the Godot edition of HigraOS, the open-source operating system simul
 
 ## Status
 
-**v1.5.0g.** 23 apps (shell, music, phone, messages, HGAI, settings, calculator, clock, notes, files, weather, paint, calendar, photos, to-do, recorder, budget, contacts, diary and more), floating windows with split screen and virtual desktops, a command bar, notifications (also as real Android notifications), multiple users, and HGAI with the on-device HGAIM model. Korean, English, Japanese and Chinese. See [CHANGELOG.md](CHANGELOG.md).
+**v1.6.0g.** 23 apps (shell, music, phone, messages, HGAI, settings, calculator, clock, notes, files, weather, paint, calendar, photos, to-do, recorder, budget, contacts, diary and more), floating windows with split screen and virtual desktops, a command bar, notifications (also as real Android notifications), multiple users, and HGAI with the on-device HGAIM model. Korean, English, Japanese and Chinese. See [CHANGELOG.md](CHANGELOG.md).
 
 Builds (Android APK and web) are attached to the [releases](../../releases).
 

@@ -4,7 +4,7 @@ config_version=5
 [application]
 
 config/name="HigraOSg"
-config/version="v1.5.0g"
+config/version="v1.6.0g"
 run/main_scene="res://scenes/main.tscn"
 config/quit_on_go_back=false
 config/features=PackedStringArray("4.3", "GL Compatibility")

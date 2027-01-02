@@ -4,7 +4,7 @@ extends Node
 ## 여기서는 2배로 키우고 왼쪽 위 원점으로 바꾼다: entry(x, y) → (480 + 2x, 270 − 2y).
 
 const STAGE := Vector2(960, 540)
-const VERSION := "v1.5.0g"  # g = Godot (엔트리판은 0.5.0e). project.godot config/version과 같게
+const VERSION := "v1.6.0g"  # g = Godot (엔트리판은 0.5.0e). project.godot config/version과 같게
 
 ## 창 색은 설정 › 테마·강조색으로 바뀐다 (새로 그리는 창·단추부터)
 var BODY := Color("#1b2433")
