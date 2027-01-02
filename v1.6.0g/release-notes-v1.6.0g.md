@@ -4,3 +4,5 @@
 기본 음악은 Luminous — Roa 한 곡입니다.
 
 Android APK는 기존 앱과 별도로 설치되는 **HigraOSg Test**입니다. 기존 앱의 데이터는 자동으로 옮겨지지 않습니다.
+
+Windows 64비트에서는 ZIP을 풀고 `HigraOSg.exe`를 실행하세요. `HigraOSg.pck`는 같은 폴더에 두세요.
